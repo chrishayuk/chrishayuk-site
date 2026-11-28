@@ -229,6 +229,13 @@ export const publicationLegibility: Record<string, Legibility> = {
   description: "Lovelace’s Note G has a result choose between two courses. Read as a cycle a result ends, or as a step forward past Babbage’s 1837 backing card, it makes the engine general, proved in Lean given Minsky’s theorem. Her Bernoulli program runs as printed (−95/126) and corrected (−1/30) in your browser.",
   concepts: ["Ada Lovelace", "Note G", "Bernoulli numbers", "Charles Babbage", "Analytical Engine", "first computer program", "Lean", "formal verification", "Minsky machines", "Turing completeness", "history of computing", "WebAssembly"],
  },
+ "N-BABBAGE-MILL": {
+  subject: "Babbage’s multiplication without table of 11 January 1836 (BAB/F/018–020): figure wheels turned tooth by tooth from his chart, his bolting labels read as choosing the giving wheel, and a provisional controller that sets its own bands from the multiplier",
+  question: "Could the January 1836 mill have chosen its own additions, and with which part?",
+  searchTitle: "Making Babbage’s 1836 Mill Multiply: From Mechanical Instructions to Figure-Wheel Arithmetic",
+  description: "Babbage’s chart of 11 January 1836 multiplies 1028 by 201. Turned tooth by tooth, its figure wheels give the products he wrote (the last from its words); a counter of the kind his notebooks describe sets the bands from the multiplier. Give it two whole numbers in your browser.",
+  concepts: ["Charles Babbage", "Analytical Engine", "mechanical notation", "Series F", "figure wheels", "carriage", "multiplication", "simulation", "history of computing"],
+ },
  "N-BABBAGE-SERIES-F": {
   subject: "Babbage’s mechanical notation of January 1836 (Series F of the Babbage Papers): his B and U labels read as bolting parts to travelling platforms, tested by predictions frozen before the motion marks of held-out sheets were read, and executed by a stateful simulator",
   question: "If Babbage’s timing charts describe which parts are connected to which motions, and for how long, can the arithmetic be recovered by running them?",

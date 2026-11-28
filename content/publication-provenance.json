@@ -3547,5 +3547,36 @@
         "note": "The predictions, transcriptions, scorer, results and simulator."
       }
     ]
+  },
+  {
+    "id": "N-BABBAGE-MILL",
+    "version": "1.0",
+    "recordHash": "d08a69c02385363f208a769d0420b5bc72ab82412c73c81196a963976700dbc3",
+    "revision": {
+      "kind": "initial",
+      "summary": "First publication, after a fact-check against analytical-engine 2e8d75a: F/020's sequence given in full with its first step, its five label contradictions (four in block 3, one in the multiplicand) and the multiplier chosen to fit it; December 1835 placed before the chart; F/013's R-wheel note dated 6 February 1836 and quoted for R and R1; the engagement scores kept apart (21/29 frozen, 28/34 supplementary, 33/34 re-read) and the D-C stepped wheel left unsettled; the proof stated as of a Lean model, its match to the Python argued not proved; three rules ablated, not all; the Vol II pages and their reading notes listed."
+    },
+    "sources": [
+      {
+        "title": "Babbage Papers, BAB/F/018–020: Multiplication without table, 11 January 1836, and Bolting plates, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+        "note": "Read from the Science Museum Group’s images at full resolution: F/018 (aa110000502), F/019 (aa110000503), F/020 (aa110000504). The image in this note is from F/018."
+      },
+      {
+        "title": "Babbage Papers, Scribbling Book Vol. II (BAB/S/1/02, 1835–1837), Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+        "note": "p. 24 (5 Dec 1835), p. 42 (21–23 Dec 1835), p. 68 (about 18–20 Feb 1836), p. 84 (7 March 1836), p. 88 (11 March 1836); also pp. 92, 94. Read in sources/notes/bolting-plates-sources.md, repetition-count-1836-1842.md and counting-running-up-1836.md."
+      },
+      {
+        "title": "Babbage Papers, BAB/F/021–032: division, square root and the ordinary cycle, January 1836, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505",
+        "note": "The held-out sheets of the engagement test; the link is to F/021, sheet 1 of 4 of division."
+      },
+      {
+        "title": "C. Hay, analytical-engine (GitHub)",
+        "url": "https://github.com/chrishayuk/analytical-engine",
+        "note": "The rules, runs, controller, checks and results."
+      }
+    ]
   }
 ]
