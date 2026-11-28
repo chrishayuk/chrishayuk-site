@@ -33,7 +33,7 @@ export function BabbageMillNotebook({ record }: { record: PublicationRecord }) {
       <StudyMeasures label="VER BOLTED TO PLATFORM 5: N.º 1 GIVES OFF; TO 6: N.º 2" items={[
         { label: "WHICH WHEEL, HELD-OUT SHEETS", value: "6 / 6", detail: "Only where the rule names a wheel and the marks show one." },
         { label: "WHICH WHEEL, SEEN", value: "5 / 5" },
-        { label: "WHETHER IT GIVES OFF", value: "21 / 29", detail: "Fails on square root’s D-C axis." },
+        { label: "WHETHER IT GIVES OFF", value: "21 / 29", detail: "As frozen; 33 / 34 with square root’s D-C cells re-read." },
         { label: "WHICH WAY A STEP GOES", value: "UNTESTED" },
       ]} note="A correlation between labels and marks, not a mechanism."/>
     </> },
@@ -48,7 +48,7 @@ export function BabbageMillNotebook({ record }: { record: PublicationRecord }) {
         { label: "EXHAUSTIVE", value: "110,000", detail: "Multiplicands 0–999 × multipliers of one or two figures." },
         { label: "RANDOM", value: "2,000", detail: "Up to twenty figures each, seed 1836." },
         { label: "FAILURES", value: "0" },
-        { label: "BANDS", value: "p + Σ dᵢ", detail: "The multiplier’s figures plus their sum." },
+        { label: "PROVED", value: "ALL OPERANDS", detail: "In Lean, within the wheels’ capacity; bands p + Σ dᵢ." },
       ]} note="Correctness of the controller, not evidence about the engine of 1836."/>
     </> },
     { label: "What is not reconstructed", children: <>{act(6)}{act(7)}</> },
