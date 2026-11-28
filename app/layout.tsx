@@ -33,6 +33,7 @@ import "./atlas-autocode-demo.css";
 import "./babbage-demo.css";
 import "./absys-demo.css";
 import "./q-systems-demo.css";
+import "./attention-demo.css";
 import "./nine-chapters-demo.css";
 import "./iplv-demo.css";
 import "./turing-ace-demo.css";
