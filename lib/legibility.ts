@@ -233,7 +233,7 @@ export const publicationLegibility: Record<string, Legibility> = {
   subject: "Babbage’s multiplication without table of 11 January 1836 (BAB/F/018–020): figure wheels turned tooth by tooth from his chart, his bolting labels read as choosing the giving wheel, and a provisional controller that sets its own bands from the multiplier",
   question: "Could the January 1836 mill have chosen its own additions, and with which part?",
   searchTitle: "Making Babbage’s 1836 Mill Multiply: From Mechanical Instructions to Figure-Wheel Arithmetic",
-  description: "Babbage’s chart of 11 January 1836 multiplies 1028 by 201. Turned tooth by tooth, its figure wheels give the products he wrote; a counter of the kind his notebooks describe sets the bands from the multiplier. Give it two whole numbers in your browser.",
+  description: "Babbage’s chart of 11 January 1836 multiplies 1028 by 201. Turned tooth by tooth, its figure wheels give the products he wrote (the last from its words); a counter of the kind his notebooks describe sets the bands from the multiplier. Give it two whole numbers in your browser.",
   concepts: ["Charles Babbage", "Analytical Engine", "mechanical notation", "Series F", "figure wheels", "carriage", "multiplication", "simulation", "history of computing"],
  },
  "N-BABBAGE-SERIES-F": {
