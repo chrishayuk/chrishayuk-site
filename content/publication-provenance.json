@@ -3582,10 +3582,10 @@
   {
     "id": "N-BABBAGE-MILL",
     "version": "1.1",
-    "recordHash": "e532352d3664a916b5d42cfeac839243641858e58ae963c36e36e047f675c3a4",
+    "recordHash": "1f88871492f62cb114e702345d6d819e9a91159b9c8a122fb616dd1a3eefd595",
     "revision": {
       "kind": "interpretation",
-      "summary": "Babbage's own description of multiplication without table, Vol II p 46, 31 December 1835 (eleven days before the chart), found after the controller was built and its band count proved: the same order (highest figure first, the figure taken to a wheel below, one addition per tooth, until every figure is used). Vol II p 24 (5 December 1835) times it as S + n turns of the 16-row cycle, the controller's band count and the chart's six bands; the 31 December time has one turn more, left open. The source corroborates the sequence, not the controller's count-down, running up and reset. Division repeating until a running up from 30 November 1835 added.",
+      "summary": "Babbage's own description of multiplication without table, Vol II p 46, 31 December 1835 (eleven days before the chart), read after the controller was built and its band count proved: the same order (highest figure first, the figure taken to a wheel below, one addition per tooth, until every figure is used). Vol II p 24 (5 December 1835), transcribed two hours after the controller for another question and compared with it later, times it as S + n turns of the 16-row cycle, the controller's band count and the chart's six bands; the 31 December time has one turn more, left open. The source corroborates the sequence, not the controller's count-down, running up and reset. Division repeating until a running up from 30 November 1835 added.",
       "previous": "1.0"
     },
     "sources": [

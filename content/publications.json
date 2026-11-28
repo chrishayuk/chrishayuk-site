@@ -14059,7 +14059,7 @@
             },
             {
               "label": "The transcription of F/018–020",
-              "url": "https://github.com/chrishayuk/analytical-engine/blob/4969dfc/sources/notes/F018.md"
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/3debbd8/sources/notes/F018.md"
             }
           ]
         },
@@ -14070,11 +14070,11 @@
           "references": [
             {
               "label": "The rules, committed before the run",
-              "url": "https://github.com/chrishayuk/analytical-engine/blob/4969dfc/docs/f-mill-rules.md"
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/3debbd8/docs/f-mill-rules.md"
             },
             {
               "label": "The run, band by band, with the ablations",
-              "url": "https://github.com/chrishayuk/analytical-engine/blob/4969dfc/docs/f-mill-f018.md"
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/3debbd8/docs/f-mill-f018.md"
             }
           ]
         },
@@ -14085,38 +14085,38 @@
           "references": [
             {
               "label": "The rules, committed before the test",
-              "url": "https://github.com/chrishayuk/analytical-engine/blob/4969dfc/docs/f-engage-rules.md"
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/3debbd8/docs/f-engage-rules.md"
             },
             {
               "label": "The result, every case",
-              "url": "https://github.com/chrishayuk/analytical-engine/blob/4969dfc/docs/f-engage-result.md"
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/3debbd8/docs/f-engage-result.md"
             },
             {
               "label": "The square-root cells re-read",
-              "url": "https://github.com/chrishayuk/analytical-engine/blob/4969dfc/sources/notes/F027-F029-dc-wheels.md"
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/3debbd8/sources/notes/F027-F029-dc-wheels.md"
             }
           ]
         },
         {
           "kind": "observation",
           "label": "04 / THE MULTIPLIER SETS THE BANDS",
-          "text": "Nothing on the chart counts the additions. A controller was built to count them, and only afterwards was Babbage’s own description of this operation found, written eleven days before the chart. On 31 December 1835, under “To mult.y without table”: “Put A on a Register and stepping axis … Set Register feeler on highest digit of A / Step up which conveys highest digit to mult. app.s below / Gather up the mult. wh. below and at each tooth add Mult.d over to Product / Continue untill all the fig of Mult.er are used”. The order is the controller’s: highest figure first, the figure taken off the multiplier onto a wheel below, one addition for each tooth of it, until every figure is used. Other notebooks describe related counts: on 5 December 1835, in a cycle for multiplication by table, “Step up multiplier which reduces its first figure to zero and sets lifters”; on 7 March 1836, a count “put on an axis having a carriage”, “a register axis subtr.g unity previous each operation”, and “a running up will take place at end and thus the op.n be suspended”; four days later, on one page, he writes “R” after exactly those additions and subtractions whose result passes through 0000 or 9999. The controller gives the multiplier’s top figure, as it steps out of its axis, onto a counter; turns the counter back a tooth before each addition; and when it runs up, steps. It writes each band’s bolting, the bolting chooses the gearing, the gearing turns the wheels. From the multiplier 201 it gives the chart’s six bands, the labels Babbage wrote on the columns it models in all six, and the six products. It was written knowing the chart, and before the page of 31 December was read; that page corroborates its order and its one addition per tooth, but not how it counts: Babbage “gathers up” the wheel, where the controller turns a counter back until it runs up and resets it.",
+          "text": "Nothing on the chart counts the additions. A controller was built to count them, and only afterwards was Babbage’s own description of this operation found, written eleven days before the chart. On 31 December 1835, under “To mult.y without table”: “Put A on a Register and stepping axis … Set Register feeler on highest digit of A / Step up which conveys highest digit to mult. app.s below / Gather up the mult. wh. below and at each tooth add Mult.d over to Product / Continue untill all the fig of Mult.er are used”. The order is the controller’s: highest figure first, the figure taken off the multiplier onto a wheel below, one addition for each tooth of it, until every figure is used. Other notebooks describe related counts: on 5 December 1835, in a cycle for multiplication by table, “Step up multiplier which reduces its first figure to zero and sets lifters”; on 7 March 1836, a count “put on an axis having a carriage”, “a register axis subtr.g unity previous each operation”, and “a running up will take place at end and thus the op.n be suspended”; four days later, on one page, he writes “R” after exactly those additions and subtractions whose result passes through 0000 or 9999. The controller gives the multiplier’s top figure, as it steps out of its axis, onto a counter; turns the counter back a tooth before each addition; and when it runs up, steps. It writes each band’s bolting, the bolting chooses the gearing, the gearing turns the wheels. From the multiplier 201 it gives the chart’s six bands, the labels Babbage wrote on the columns it models in all six, and the six products. It was written knowing the chart, and before the page of 31 December was read; that page corroborates its order and its one addition per tooth (the time of 5 December had been transcribed, for another question, two hours after the controller and its proof, and was compared with them only later the same day), but not how it counts: Babbage “gathers up” the wheel, where the controller turns a counter back until it runs up and resets it.",
           "references": [
             {
               "label": "Vol II pp 46–47, 31 December 1835, and the early pages read",
-              "url": "https://github.com/chrishayuk/analytical-engine/blob/4969dfc/sources/notes/next-running-up-1836-1837.md"
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/3debbd8/sources/notes/next-running-up-1836-1837.md"
             },
             {
               "label": "The controller’s band count against Babbage’s times",
-              "url": "https://github.com/chrishayuk/analytical-engine/blob/4969dfc/docs/f-mill-time-1835.md"
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/3debbd8/docs/f-mill-time-1835.md"
             },
             {
               "label": "The controller, and three claims kept apart",
-              "url": "https://github.com/chrishayuk/analytical-engine/blob/4969dfc/docs/f-control-result.md"
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/3debbd8/docs/f-control-result.md"
             },
             {
               "label": "Counting and running up, February–March 1836",
-              "url": "https://github.com/chrishayuk/analytical-engine/blob/4969dfc/sources/notes/counting-running-up-1836.md"
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/3debbd8/sources/notes/counting-running-up-1836.md"
             }
           ]
         },
@@ -14127,7 +14127,7 @@
           "references": [
             {
               "label": "F/020 as one run: every contradiction",
-              "url": "https://github.com/chrishayuk/analytical-engine/blob/4969dfc/docs/f020-schedule.md"
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/3debbd8/docs/f020-schedule.md"
             },
             {
               "label": "BAB/F/020, Bolting plates to multiply without table (Science Museum Group)",
@@ -14142,15 +14142,15 @@
           "references": [
             {
               "label": "The checks",
-              "url": "https://github.com/chrishayuk/analytical-engine/blob/4969dfc/docs/f-control-tests.md"
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/3debbd8/docs/f-control-tests.md"
             },
             {
               "label": "The controller (scripts/f_control.py)",
-              "url": "https://github.com/chrishayuk/analytical-engine/blob/4969dfc/scripts/f_control.py"
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/3debbd8/scripts/f_control.py"
             },
             {
               "label": "The proof (formal/Babbage/Mill.lean)",
-              "url": "https://github.com/chrishayuk/analytical-engine/blob/4969dfc/formal/Babbage/Mill.lean"
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/3debbd8/formal/Babbage/Mill.lean"
             }
           ]
         },
@@ -14164,15 +14164,15 @@
           "text": "Every rule, run, check and miss is in the repository.",
           "links": [
             {
-              "href": "https://github.com/chrishayuk/analytical-engine/blob/4969dfc/docs/f-mill-f018.md",
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/3debbd8/docs/f-mill-f018.md",
               "label": "The wheels on F/018–019"
             },
             {
-              "href": "https://github.com/chrishayuk/analytical-engine/blob/4969dfc/docs/f-engage-result.md",
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/3debbd8/docs/f-engage-result.md",
               "label": "Bolting and gearing on the held-out sheets"
             },
             {
-              "href": "https://github.com/chrishayuk/analytical-engine/blob/4969dfc/docs/f-control-result.md",
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/3debbd8/docs/f-control-result.md",
               "label": "The controller"
             },
             {
@@ -14223,7 +14223,7 @@
       ],
       "published": "2026-11-28"
     },
-    "hash": "e532352d3664a916b5d42cfeac839243641858e58ae963c36e36e047f675c3a4",
+    "hash": "1f88871492f62cb114e702345d6d819e9a91159b9c8a122fb616dd1a3eefd595",
     "algorithm": "sha256"
   }
 ]
