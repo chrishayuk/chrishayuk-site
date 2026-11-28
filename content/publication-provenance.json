@@ -3582,10 +3582,10 @@
   {
     "id": "N-BABBAGE-MILL",
     "version": "1.1",
-    "recordHash": "1f88871492f62cb114e702345d6d819e9a91159b9c8a122fb616dd1a3eefd595",
+    "recordHash": "62dacadcf135c535d69bd234baf0c25392a027a047dcf0e66d46b8783d0d90c5",
     "revision": {
       "kind": "interpretation",
-      "summary": "Babbage's own description of multiplication without table, Vol II p 46, 31 December 1835 (eleven days before the chart), read after the controller was built and its band count proved: the same order (highest figure first, the figure taken to a wheel below, one addition per tooth, until every figure is used). Vol II p 24 (5 December 1835), transcribed two hours after the controller for another question and compared with it later, times it as S + n turns of the 16-row cycle, the controller's band count and the chart's six bands; the 31 December time has one turn more, left open. The source corroborates the sequence, not the controller's count-down, running up and reset. Division repeating until a running up from 30 November 1835 added.",
+      "summary": "Babbage's own description of multiplication without table, Vol II p 46, 31 December 1835 (eleven days before the chart), read after the controller was built and its band count proved (the page had been skimmed at preview the day before): the same order (highest figure first, the figure taken to a wheel below, one addition of the multiplicand per tooth, until every figure is used). p 24's time formula (5 December 1835), transcribed after the controller and proof for another question and compared that evening, gives 'simple' multiplication S + n turns of a cycle of 16, the controller's band count under the project's reading of S and n; the 31 December time is one turn more, left open. Retrospective corroboration of the order, not a blind test, and not of the controller's count-down, running up and reset. Division repeating until a running up from about 30 November 1835 added. Fact-checked against the images.",
       "previous": "1.0"
     },
     "sources": [
@@ -3597,7 +3597,7 @@
       {
         "title": "Babbage Papers, Scribbling Book Vol. II (BAB/S/1/02, 1835–1837), Science Museum Group",
         "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
-        "note": "p. 24 (5 Dec 1835: “Simple Mult.n … S + n = time”), pp. 14–15 (30 Nov 1835), pp. 46–47 (31 Dec 1835: “To mult.y without table”), p. 42 (21–23 Dec 1835), p. 68 (about 18–20 Feb 1836), p. 84 (7 March 1836), p. 88 (11 March 1836); also pp. 92, 94. Read in sources/notes/bolting-plates-sources.md, repetition-count-1836-1842.md, counting-running-up-1836.md, running-up-designs-1836.md and next-running-up-1836-1837.md."
+        "note": "p. 24 (5 Dec 1835: “Simple Mult … S + n = time”), pp. 14–15 (30 Nov 1835), pp. 46–47 (31 Dec 1835: “To mult.y without table”), p. 42 (21–23 Dec 1835), p. 68 (about 18–20 Feb 1836), p. 84 (7 March 1836), p. 88 (11 March 1836); also pp. 92, 94. Read in sources/notes/bolting-plates-sources.md, repetition-count-1836-1842.md, counting-running-up-1836.md, running-up-designs-1836.md and next-running-up-1836-1837.md."
       },
       {
         "title": "Babbage Papers, BAB/F/021–032: division, square root and the ordinary cycle, January 1836, Science Museum Group",

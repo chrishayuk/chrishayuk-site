@@ -44,7 +44,7 @@ export function BabbageMillNotebook({ record }: { record: PublicationRecord }) {
         { label: "THE CHART, 11 JAN 1836", value: "6", detail: "Bands of 16 rows." },
         { label: "5 DEC 1835", value: "S + n = 6", detail: "“turns whose Cycle is 16”." },
         { label: "31 DEC 1835", value: "1 + p + S = 7", detail: "One turn more; what it is, is open." },
-      ]} note="The controller and its count were made before either page was read."/>
+      ]} note="The controller and its count were made before either passage was read: p 24’s time was transcribed after the proof, for another question; p 46 had only been skimmed at preview. Retrospective, not a blind test."/>
       <BabbageMillSimulator/>
     </> },
     { label: "A schedule that repeats itself", kind: "evidence", children: <>{act(4)}</> },
