@@ -59,7 +59,7 @@ export function BabbageMillSimulator() {
   const checked = BigInt(a) * BigInt(m);
   const ok = BigInt(run.product) === checked;
   return <figure className="babbage-explorer mill-sim">
-    <figcaption className="record-voice">THE PROVISIONAL CONTROLLER / GIVE IT TWO NUMBERS</figcaption>
+    <figcaption className="record-voice">THE PROVISIONAL CONTROLLER / GIVE IT TWO WHOLE NUMBERS</figcaption>
     <div className="babbage-explorer-dates" role="radiogroup" aria-label="Operands">
       {PRESETS.map(p => <button key={p.label} type="button" role="radio" aria-checked={a === p.a && m === p.m}
         className={a === p.a && m === p.m ? "on" : undefined}

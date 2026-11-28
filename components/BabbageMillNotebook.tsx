@@ -42,7 +42,7 @@ export function BabbageMillNotebook({ record }: { record: PublicationRecord }) {
       <BabbageMillSimulator/>
     </> },
     { label: "A schedule that repeats itself", kind: "evidence", children: <>{act(4)}</> },
-    { label: "Any two numbers", kind: "evidence", children: <>
+    { label: "Numbers the chart never held", kind: "evidence", children: <>
       {act(5)}
       <StudyMeasures label="EVERY BAND CHECKED, NOT ONLY THE ANSWER" items={[
         { label: "EXHAUSTIVE", value: "110,000", detail: "Multiplicands 0–999 × multipliers of one or two figures." },
