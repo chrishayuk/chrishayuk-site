@@ -1,7 +1,7 @@
 import { AttentionPlayground } from "@/components/AttentionPlayground";
 import { pageMetadata } from "@/lib/metadata";
 
-export const metadata = { ...pageMetadata("Finding is not reading: attention, in the browser", "Attention built by hand, a language model with no neural network that needed the same split, and recorded runs of GPT-2 small: where a head looks and what it reads are separate, and each can be changed on its own.", "/demos/attention"), robots: { index: false, follow: true } };
+export const metadata = { ...pageMetadata("Finding is not reading: attention, in the browser", "Attention built by hand, a language model with no neural network that needed the same split, and recorded runs of GPT-2 small: where a head looks and what it reads are separate operations, and each can be changed separately.", "/demos/attention"), robots: { index: false, follow: true } };
 
 const REPO = "https://github.com/chrishayuk/transformer-series/tree/main/studies/01-attention";
 
@@ -10,7 +10,7 @@ export default function Page() {
     <header className="index-intro">
       <p className="kicker record-voice">CHRIS HAY / DO LANGUAGE MODELS NEED NEURAL NETWORKS? / STUDY 01</p>
       <h1>Finding is not reading,<br/><em>attention by hand.</em></h1>
-      <p className="dek">Attention does two jobs. Queries scored against keys decide where to look; values decide what is read from there. Change one and the other stays put.</p>
+      <p className="dek">Attention does two jobs. Queries scored against keys decide where to look; values decide what is read from there. They can be changed separately. Change a value and only what is read changes. Change a key and the weights move, so what is read can change too.</p>
       <p>Start with three facts and change the query, a key or a value. Then a sentence, searched by one thing and read by another. Then <strong>Q-LM</strong>, a language model that learns by counting, not by gradient descent: type your own sentence and step through each pass with <strong>←</strong> and <strong>→</strong>. Last, GPT-2 small: change what five of its heads read, or where one of them looks, and see what it predicts. Under each panel is the code that runs it.</p>
       <div className="inline-links"><a className="text-link" href={REPO}>SOURCE ↗</a><a className="text-link" href={`${REPO}/experiments`}>THE EXPERIMENTS AND THEIR PROTOCOLS ↗</a><a className="text-link" href="https://github.com/chrishayuk/qlm">Q-LM ↗</a><a className="text-link" href="https://github.com/chrishayuk/larql">LARQL ↗</a></div>
     </header>
