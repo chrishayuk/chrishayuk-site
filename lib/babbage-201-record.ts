@@ -6,7 +6,7 @@ import type { PublicationRecord } from "./types.ts";
  * sensitivity analysis and its limits. Not a finding about his testing
  * methodology. Every number is from the linked repository, as of BLOB. */
 const REPO = "https://github.com/chrishayuk/analytical-engine";
-const BLOB = `${REPO}/blob/5c9655b`;
+const BLOB = `${REPO}/blob/266b21d`;
 const SMG = "https://collection.sciencemuseumgroup.org.uk/documents";
 
 export const babbage201Record: PublicationRecord = {
