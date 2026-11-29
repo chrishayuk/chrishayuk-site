@@ -76,3 +76,8 @@
 .mill-gives{border-color:#b3261e;box-shadow:inset 0 0 0 1px #b3261e}
 .mill-retains,.mill-adds,.mill-receives{border-color:#1d4e89;box-shadow:inset 0 0 0 1px #1d4e89}
 .mill-label{display:inline-block;margin-right:12px;white-space:nowrap}
+
+/* The arithmetic panel: its state and count tables scroll sideways on narrow screens rather than being cut off. */
+.mill-sim .babbage-deck-out{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.mill-sim .babbage-deck-out table{min-width:100%;width:max-content}
+.mill-sim .babbage-deck-out td,.mill-sim .babbage-deck-out th{white-space:nowrap}

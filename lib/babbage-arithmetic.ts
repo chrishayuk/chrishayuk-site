@@ -229,3 +229,17 @@ export function check(op: Op, a: string, d: string | null, r: Run, figures: numb
   while (hi - lo > BigInt(1)) { const m = (lo + hi) / BigInt(2); if (m * m <= A) lo = m; else hi = m; }
   return { q, rem, ok: q === lo && rem === A - lo * lo && lost === BigInt(0) };
 }
+
+/** The chart's states matched in order, as the repository scores them (f_compare.subsequence_hits):
+ * each chart state is looked for after the last match; a miss consumes nothing. `at[i]` is the chart
+ * band (1-based) that state i of the run was matched to, or 0. */
+export function alignChart(states: State[], chart: string[]): { hits: number; at: number[] } {
+  const at = new Array(states.length).fill(0);
+  let j = 0, hits = 0;
+  chart.forEach((want, band) => {
+    let k = j;
+    while (k < states.length && states[k][1] !== want) k++;
+    if (k < states.length) { hits++; at[k] = band + 1; j = k + 1; }
+  });
+  return { hits, at };
+}

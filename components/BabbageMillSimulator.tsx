@@ -23,7 +23,8 @@ const PRESETS: { a: string; m: string; label: string; cages?: number }[] = [
 /** Babbage's products, written in "Figures upon Axis B" after each band of F/018–019. */
 const RECORDED = ["000000", "001028", "002056", "020560", "205600", "206628"];
 
-const clean = (s: string) => s.replace(/[^0-9]/g, "").slice(0, 12);
+/** Whole numbers written in figures only; anything else is refused, not silently changed. */
+const invalid = (s: string) => !s ? "empty" : !/^\d+$/.test(s) ? `“${s}” is not a whole number written in figures` : s.length > 12 ? "more than 12 figures" : "";
 
 function Wheel({ name, figs, role }: { name: string; figs: string; role: string }) {
   return <div className={`mill-wheel mill-${role.split(" ")[0]}`}>
@@ -49,9 +50,13 @@ export function BabbageMillSimulator() {
   const [m, setM] = useState("201");
   const [cages, setCages] = useState<number | undefined>(6);
   const [i, setI] = useState(0);
-  const run = useMemo(() => (a && m ? multiply(a, m, cages) : null), [a, m, cages]);
+  const bad = invalid(a) || invalid(m);
+  const run = useMemo(() => (bad ? null : multiply(a, m, cages)), [a, m, cages, bad]);
   const historical = a === "1028" && m === "201";
-  if (!run) return <p className="babbage-deck-idle">Write a multiplicand and a multiplier.</p>;
+  if (!run) return <figure className="babbage-explorer mill-sim"><div className="mill-inputs">
+      <label>MULTIPLICAND <input inputMode="numeric" value={a} onChange={e => { setA(e.target.value.trim()); setCages(undefined); setI(0); }}/></label>
+      <label>MULTIPLIER <input inputMode="numeric" value={m} onChange={e => { setM(e.target.value.trim()); setCages(undefined); setI(0); }}/></label>
+    </div><p className="babbage-deck-idle">Refused: {bad}. Write a multiplicand and a multiplier in figures.</p></figure>;
   const n = run.bands.length;
   const k = Math.min(i, Math.max(n - 1, 0));
   const b = run.bands[k];
@@ -68,8 +73,8 @@ export function BabbageMillSimulator() {
       </button>)}
     </div>
     <div className="mill-inputs">
-      <label>MULTIPLICAND <input inputMode="numeric" value={a} onChange={e => { setA(clean(e.target.value)); setCages(undefined); setI(0); }}/></label>
-      <label>MULTIPLIER <input inputMode="numeric" value={m} onChange={e => { setM(clean(e.target.value)); setCages(undefined); setI(0); }}/></label>
+      <label>MULTIPLICAND <input inputMode="numeric" value={a} onChange={e => { setA(e.target.value.trim()); setCages(undefined); setI(0); }}/></label>
+      <label>MULTIPLIER <input inputMode="numeric" value={m} onChange={e => { setM(e.target.value.trim()); setCages(undefined); setI(0); }}/></label>
     </div>
     {n === 0 ? <p>No bands.</p> : <>
       <div className="babbage-deck-bar">
