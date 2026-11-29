@@ -44,7 +44,10 @@
 .babbage-status-tested{color:#1d4e89}
 .babbage-status-argued{color:#8a5a00}
 .babbage-status-open{color:var(--muted)}
+.babbage-status-not-examined{color:var(--muted);border-style:dashed}
+.drum-replay{margin:0 0 8px;opacity:.75}
 .babbage-lean{font-size:12px;white-space:nowrap}
+.babbage-explorer-verdict .babbage-lean{white-space:normal;overflow-wrap:anywhere}
 .babbage-explorer-note{font-size:13px;color:var(--muted);margin-top:14px}
 
 /* The Series F note: the chart-driven simulator. */
@@ -81,3 +84,25 @@
 .mill-sim .babbage-deck-out{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .mill-sim .babbage-deck-out table{min-width:100%;width:max-content}
 .mill-sim .babbage-deck-out td,.mill-sim .babbage-deck-out th{white-space:nowrap}
+
+/* Before the Punched Card: the drums, the lever, the counter machine. */
+.babbage-status-does-not-hold{color:#b3261e}
+.drum-conditional{margin:0 0 32px;padding:18px 20px;border:1px solid currentColor;font-size:15px;line-height:1.5}
+.drum-conditional .record-voice{display:block;font-size:10px;margin:0 0 8px}
+.drum-conditional p{margin:0 0 10px}
+.drum-conditional p:last-child{margin:0}
+.drum-store{display:inline-flex;flex-wrap:wrap;gap:4px 12px;font:12px/1.5 var(--mono, ui-monospace, monospace)}
+.drum-store .on{font-weight:700;text-decoration:underline}
+.drum-scroll{overflow-x:auto;max-height:520px;overflow-y:auto}
+.drum-scroll table{min-width:560px}
+.drum-steps{max-height:260px}
+.drum-steps table{min-width:0}
+.drum-now td,.drum-now th{background:color-mix(in srgb, currentColor 7%, transparent)}
+.drum-hit{font-weight:700;text-decoration:underline}
+.drum-line{display:block}
+.drum-where{font-size:10px;margin:12px 0}
+.drum-stepper{margin:12px 0}
+.drum-stepper input[type=range]{flex:1 1 160px;min-width:120px}
+.drum-decks{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.drum-decks button{font:inherit;font-size:12px;padding:6px 10px;border:1px solid var(--rule);background:none;color:inherit;cursor:pointer}
+.drum-decks button.on{border-color:currentColor;box-shadow:inset 0 0 0 1px currentColor}

@@ -236,6 +236,13 @@ export const publicationLegibility: Record<string, Legibility> = {
   description: "Babbage charted a multiplication, a division and a square root in one week of January 1836. The same few figure-wheel primitives give the states he wrote, and Lean proves models of the controllers correct, division and root given H-OD; whether his mill decided overshoots this way is not known.",
   concepts: ["Charles Babbage", "Analytical Engine", "mechanical notation", "Series F", "division", "square root", "carriage", "Lean", "formal verification", "history of computing"],
  },
+ "N-BABBAGE-DRUMS": {
+  subject: "The drums that were to order Babbage’s Analytical Engine in 1835–1836, their replacement by punched cards in mid-1836, and the card sets and lever of July 1836: what the Scribbling Books state, dated models of each, and Lean proofs about the models, including a conditional universality theorem for the March 1836 drums",
+  question: "Were the March 1836 drums universal without Model D, or with repetition counts from number cards only?",
+  searchTitle: "Before the Punched Card: How Powerful Was Babbage’s Engine?",
+  description: "Babbage’s drums of 1835–36 ran a fixed cycle and recommenced, as his first cards did. In Lean, for an idealised model, the March 1836 drums simulate any counter machine if repetition counts come from the store and a failed operation ends the run (Model D, an assumption no page states), given unbounded numbers and store and Minsky’s theorem; not a claim that Babbage designed a universal computer.",
+  concepts: ["Charles Babbage", "Analytical Engine", "punched cards", "Jacquard loom", "drums", "card sets", "indexed addressing", "Lean", "formal verification", "Minsky machines", "Turing completeness", "history of computing"],
+ },
  "N-BABBAGE-201": {
   subject: "Whether Babbage chose the operands of his January 1836 charts (multiplier, quotient and root 201) to exercise the mill’s control paths: a survey of his worked examples, 1835–1839, with a sensitivity analysis",
   question: "Did Babbage choose worked examples for what they would make the mill do?",
