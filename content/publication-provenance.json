@@ -3610,5 +3610,72 @@
         "note": "The rules, runs, controller, checks and results."
       }
     ]
+  },
+  {
+    "id": "N-BABBAGE-ARITHMETIC",
+    "version": "1.0",
+    "recordHash": "a165ac7fd4f97de44e5f8865f8d935d3141abbd30c91fc5011e9ae304d950698",
+    "revision": {
+      "kind": "initial",
+      "summary": "First edition after an independent fact-check against analytical-engine 7d8e681: division's 12 bands (11 compared), the remainder two places up, H-OD named wherever division and root are said to be proved, the 1834-35 compare-first and trial-on-a-copy plans excepted, Babbage's March 1835 history of contrivances for division"
+    },
+    "sources": [
+      {
+        "title": "Babbage Papers, BAB/F/018–020: Multiplication without table, 11 January 1836, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+        "note": "Read from the Science Museum Group’s images at full resolution."
+      },
+      {
+        "title": "Babbage Papers, BAB/F/021–029: Division without table, 13 January 1836, and Square root, 15 January 1836, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505",
+        "note": "The link is to F/021, sheet 1 of 4 of division."
+      },
+      {
+        "title": "Babbage Papers, Scribbling Book Vol. XIII (BAB/S/1/13), Sketch of the history of the new calculating engine, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110069630",
+        "note": "History images 89–94: the 1834 feelers (image 91), the comparison of two numbers of 7 March 1835 (p 22), foreseeing carriage (image 92); pp 30–31, “History of contrivances for Division”, 13 March 1835. Read in sources/notes/carriage-drawings-and-chart-method-1834-1836.md and carriage-drawings-2-1834-1835.md."
+      },
+      {
+        "title": "Babbage Papers, Scribbling Book Vol. II (BAB/S/1/02, 1835–1837), Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+        "note": "pp. 14–15 (30 Nov 1835) and 46–47 (31 Dec 1835): division by subtracting until a running up; p. 50 (1 Jan 1836): a subtraction written “without Car.” with its pending carriages 11110."
+      },
+      {
+        "title": "C. Hay, analytical-engine (GitHub)",
+        "url": "https://github.com/chrishayuk/analytical-engine",
+        "note": "The controllers, checks, proofs and results."
+      }
+    ]
+  },
+  {
+    "id": "N-BABBAGE-201",
+    "version": "1.0",
+    "recordHash": "d5b7e0e39166975afc14051f849d2583b569801f93073453a331918958004c27",
+    "revision": {
+      "kind": "initial",
+      "summary": "First edition, an open investigation, after an independent fact-check against analytical-engine 7d8e681: the 999999 sensitivity analysis (2 of 3, p about 0.29) in the dek, abstract and body; the backwards construction qualified; the later notations' covers read only in their title regions"
+    },
+    "sources": [
+      {
+        "title": "Babbage Papers, BAB/F/018–029: Multiplication, division and square root without table, 11–15 January 1836, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+        "note": "Covers of F/018 and F/021 read for their operands; the square root’s radicand decoded from the table."
+      },
+      {
+        "title": "Babbage Papers, BAB/F/007: Extraction of square root, 8 April 1835, with a pasted working, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000014",
+        "note": "The link is to Series F; the cover image 216/388 was read at full resolution in part."
+      },
+      {
+        "title": "Babbage Papers, Scribbling Books Vols. II–IV (BAB/S/1/02–04), Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+        "note": "The hand-worked examples, 1835–1839; the link is to Vol. II."
+      },
+      {
+        "title": "C. Hay, analytical-engine (GitHub)",
+        "url": "https://github.com/chrishayuk/analytical-engine",
+        "note": "The survey, its readings and its counts."
+      }
+    ]
   }
 ]

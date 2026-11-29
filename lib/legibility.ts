@@ -229,6 +229,20 @@ export const publicationLegibility: Record<string, Legibility> = {
   description: "Lovelace’s Note G has a result choose between two courses. Read as a cycle a result ends, or as a step forward past Babbage’s 1837 backing card, it makes the engine general, proved in Lean given Minsky’s theorem. Her Bernoulli program runs as printed (−95/126) and corrected (−1/30) in your browser.",
   concepts: ["Ada Lovelace", "Note G", "Bernoulli numbers", "Charles Babbage", "Analytical Engine", "first computer program", "Lean", "formal verification", "Minsky machines", "Turing completeness", "history of computing", "WebAssembly"],
  },
+ "N-BABBAGE-ARITHMETIC": {
+  subject: "The arithmetic of Babbage’s January 1836 charts of multiplication, division and square root (BAB/F/018–029): shared figure-wheel primitives, one loop for division and root, three ways of ending a repeated subtraction, and machine-checked models of the controllers",
+  question: "How did the January 1836 charts know, in the band itself, that a subtraction had overshot?",
+  searchTitle: "Reconstructing Babbage’s 1836 Arithmetic Processor",
+  description: "Babbage charted a multiplication, a division and a square root in one week of January 1836. The same few figure-wheel primitives give the states he wrote, and Lean proves models of the controllers correct, division and root given H-OD; whether his mill decided overshoots this way is not known.",
+  concepts: ["Charles Babbage", "Analytical Engine", "mechanical notation", "Series F", "division", "square root", "carriage", "Lean", "formal verification", "history of computing"],
+ },
+ "N-BABBAGE-201": {
+  subject: "Whether Babbage chose the operands of his January 1836 charts (multiplier, quotient and root 201) to exercise the mill’s control paths: a survey of his worked examples, 1835–1839, with a sensitivity analysis",
+  question: "Did Babbage choose worked examples for what they would make the mill do?",
+  searchTitle: "Why Did Babbage Keep Using the Number 201?",
+  description: "In one week of January 1836 Babbage multiplied by 201, divided to 201 and extracted a root of 201. A survey of his other worked examples is suggestive and inconclusive, and a root of 999999 points another way.",
+  concepts: ["Charles Babbage", "Analytical Engine", "mechanical notation", "Series F", "test cases", "history of computing"],
+ },
  "N-BABBAGE-MILL": {
   subject: "Babbage’s multiplication without table of 11 January 1836 (BAB/F/018–020): figure wheels turned tooth by tooth from his chart, his bolting labels read as choosing the giving wheel, and a provisional controller that sets its own bands from the multiplier",
   question: "Could the January 1836 mill have chosen its own additions, and with which part?",

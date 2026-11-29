@@ -14225,5 +14225,401 @@
     },
     "hash": "62dacadcf135c535d69bd234baf0c25392a027a047dcf0e66d46b8783d0d90c5",
     "algorithm": "sha256"
+  },
+  {
+    "record": {
+      "id": "N-BABBAGE-ARITHMETIC",
+      "slug": "reconstructing-babbages-1836-arithmetic-processor",
+      "kind": "notebook",
+      "title": "Reconstructing Babbage’s 1836 Arithmetic Processor",
+      "dek": "In one week of January 1836 Babbage charted a multiplication, a division and a square root. Figure-wheel primitives give the states he wrote; Lean models of the controllers are correct, division and root given H-OD. Whether his mill decided overshoots this way is not known.",
+      "abstract": "A note about three of Babbage’s mechanical notations of January 1836 at the Science Museum: multiplication without table (BAB/F/018–020, 11 January, 1028 × 201), division without table (F/021–024, 13 January, 9889 ÷ 49) and square root (F/026–029, 15 January, √40601). Built from a handful of primitives — give off and retain, subtraction or addition with or without carriage, a step of one cage, a counter that runs up — one controller regenerates the multiplication’s bands and products, and one subtract / test / carry-or-restore loop regenerates the 11 compared states of the division and the 11 of the square root, the two differing only in what is subtracted and how it moves. Lean models of the controllers are proved correct and terminating: multiplication within capacity; division and square root conditional on H-OD, this project’s rule for deciding an overshoot before the borrows are made. The charts write “Carriage prevented” on exactly the overshooting subtractions, and their intermediate states are those of subtraction without carriage; set beside Babbage’s 1834 proposal to compare the numbers first and his late-1835 practice of subtracting until a running up and adding back, only that reading writes every compared state on the sheets. The arithmetic is established for the models. The mechanism of January 1836 is not.",
+      "created": "2026-11-29",
+      "version": "1.0",
+      "status": "OPEN",
+      "publication": "published",
+      "authors": [
+        "Chris Hay"
+      ],
+      "lineage": "THREE CHARTS → SHARED PRIMITIVES → ONE LOOP → CARRIAGE PREVENTED → THREE WAYS TO STOP → WHAT IS PROVED",
+      "concepts": [
+        "source-authority",
+        "verification",
+        "programming-languages"
+      ],
+      "related": [
+        "N-BABBAGE-MILL",
+        "N-BABBAGE-SERIES-F",
+        "N-BABBAGE",
+        "N-BABBAGE-CONTROL",
+        "N-BABBAGE-201"
+      ],
+      "media": [],
+      "body": [
+        {
+          "kind": "observation",
+          "label": "01 / THREE CHARTS IN ONE WEEK",
+          "text": "On 11, 13 and 15 January 1836 Babbage drew timing charts of three operations of the mill, each without a table of multiples. Multiplication: “1028 × 201” on the cover, six bands, the product written after each, ending 206628. Division: “Divide 9889 by 49” on the cover, twelve bands across four sheets, the remainder reaching 04000 — 40, standing two places up — and the quotient 2, 0, 1, before a last band steps both up a cage. Square root: no radicand on the cover; the table starts from 040601 and ends with the root 2, 0, 1 and the remainder 020000, which is 200. Every number on the division and root sheets is a correct result. The number columns of the division sheets and the first root sheet, read at full resolution, are a clean fair copy: operands at the head, results at the band ends, no working.",
+          "references": [
+            {
+              "label": "BAB/F/018, Multiplication without table (Science Museum Group)",
+              "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502"
+            },
+            {
+              "label": "BAB/F/021, Division without table, sheet 1 of 4 (Science Museum Group)",
+              "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505"
+            },
+            {
+              "label": "The division sheets decoded",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/f-div-f021.md"
+            },
+            {
+              "label": "The square root sheets decoded",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/f-div-track.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "02 / A FEW PRIMITIVES",
+          "text": "Nothing in the reconstruction adds, multiplies or divides numbers. Figure wheels turn one tooth at a time. Giving off turns a wheel back to zero while another receives the teeth; retaining keeps a copy on a second wheel. A wheel passing from 9 to 0 (or 0 to 9 in subtraction) leaves a warning, and carriage acts on the warnings afterwards — or is prevented. A step moves every figure one cage up, multiplying by ten. A counter turned back a tooth before each repetition ends it by running up. Multiplication uses give off and retain, addition with carriage, the step and the counter. Division and square root use subtraction with or without carriage, addition without carriage, and the step. The same primitives, at tooth level, are in the earlier note on multiplication.",
+          "references": [
+            {
+              "label": "The wheel rules, committed before the multiplication run",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/f-mill-rules.md"
+            },
+            {
+              "label": "The division rules",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/f-div-rules.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "03 / ONE LOOP FOR DIVISION AND SQUARE ROOT",
+          "text": "For each figure of the result: subtract, test, and either carry the borrows and count one more, or undo the subtraction and step up. Division subtracts the divisor, 49, set at a fixed cage while the remainder steps up beneath it. Square root subtracts an odd number that grows by two after each success — 1, 3, 5, then 41, then 401, 403 on the sheets — and comes down one cage at each new figure as the remainder steps up one, taking two figures of the radicand per figure of the root. With nothing else changed, the loop writes the 11 states of F/021–024 up to the last restore (the twelfth band, a final step, is not compared) and the 11 scored states of F/026–029, in order, and on 3,000 random dividends and radicands, checked afterwards, gives the right quotient or root and exact remainder every time. The number of figures and the first alignment are told to it, not found; Babbage’s notebooks describe a digit-counting apparatus for that, which is not rebuilt.",
+          "references": [
+            {
+              "label": "The shared loop, band by band, with its audit",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/f-srt.md"
+            },
+            {
+              "label": "The controller (scripts/f_srt.py)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/scripts/f_srt.py"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "04 / “CARRIAGE PREVENTED”",
+          "text": "In the division and root charts, six subtractions overshoot: the divisor or odd number is larger than what remains. On exactly those six, and on none of the other six, Babbage wrote “Carriage prevented”, and the next band returns the subtrahend without carriage. A mill that prevents carriage there must know the subtraction has overshot before the borrows are made. This project’s rule for that, H-OD, reads it from the wheels after a subtraction without carriage: a borrow would leave the top exactly when some warned cage has only unwarned zeros above it. It chooses as the charts do in 12 of 12, and is proved equal to the comparison of the two numbers. But it is a hypothesis, not a reading. Apart from Babbage’s 1834–35 plans to compare first or to try the subtraction on a copy, which the charts do not follow (05), every source of 1834 to early 1836 read learns of an overshoot from the running up — the borrow leaving the top — and repairs it afterwards. How the charts could write “Carriage prevented” in the same band is not explained.",
+          "references": [
+            {
+              "label": "H-OD, its checks, and the archive readings",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/f-overshoot-hypothesis.md"
+            },
+            {
+              "label": "Overshoot detection in the sources, 1834 – early 1836",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/sources/notes/overshoot-detection-1834-1836.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "05 / THREE WAYS TO STOP A FIGURE",
+          "text": "Babbage’s own papers give two other ways. His history records that in November–December 1834 he proposed “that feelers should try the 1st fig. both of Div.r and dividend if the former were smallest subtract … if the latter advance one fig to the right … If the 1st fig of each are equal feel the 2nd and so on untill an inequality take place” — comparing before subtracting. On 13 March 1835 he wrote a “History of contrivances for Division”: five methods in turn, among them feelers that, when the first figures were equal, “caused much loss of time by making in many cases 10 subtr.ns instead of one”, and a trial subtraction on a subsidiary axis that would tell an overshoot before the dividend was touched. The method he kept subtracts from the dividend itself and learns of the overshoot from “the running up of 999 &c”; its stated advantage is that it needs only the two axes and “only two carriage”, “therefore two divisions or even three might be carried on together”. In his own words, then, less machinery per division meant several divisions at once: a trade-off between method, mechanism and concurrent working, stated in 1835. Whether it is discussed in earlier scholarship was not checked. The trial on a subsidiary axis is a fourth strategy, not modelled here. His notebook of 30 November 1835 still subtracts “untill a running up when add complement”. Run on the same wheels, all three give correct quotients and roots on 3,000 random operands, if equal numbers are subtracted; read strictly, “if the former were smallest subtract” gets 83 of them wrong, every case where a remainder equals the subtrahend, so the passage needs an equality rule it does not state. Only the carriage-prevented reading writes every compared state on the January charts, 11 of 11: subtracting with carriage leaves tens’ complements such as 95189 where the chart writes 06189, 8 of 11; comparing first never makes the failed subtraction, 5 of 11. Measured in this model, comparing first writes 30% fewer states and turns 34% fewer teeth, at the cost of reading two axes against each other at every try; subtract-and-restore makes 2.4 times the carriage turns of carriage prevented. These are properties of the model, not Babbage’s reasons; his own stated criterion in March 1835 was axes and carriages, and what fewer of them allowed. The order of the documents is not shown to be a line of development.",
+          "references": [
+            {
+              "label": "The three ways, run side by side",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/f-comparator-1834.md"
+            },
+            {
+              "label": "The 1834 passage, read on the image",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/sources/notes/carriage-drawings-and-chart-method-1834-1836.md"
+            },
+            {
+              "label": "The “History of contrivances for Division”, 13 March 1835",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/sources/notes/carriage-drawings-2-1834-1835.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "06 / WHAT IS PROVED",
+          "text": "Lean models of the three controllers, accepted at commit 1809fcc with no unfinished proofs and only Lean’s standard axioms. Multiplication: giving off and retaining keeps the number, an addition band is exact, a step multiplies by ten, a counter set to d gives d additions, and the controller ends with the product in as many bands as the multiplier’s figures plus their sum. Subtraction and addition without carriage restore every wheel exactly. H-OD equals the comparison, and executing the borrows gives the exact difference or, after an overshoot, the tens’ complement. Division and square root: modelled as the actual band loop with the overshoot decision as a parameter; given H-OD and a valid alignment, each figure ends within ten subtractions and is at most 9, the figures read as the quotient or integer root, and the remainder stands exactly as the charts write it. The warnings the decision reads are derived from individual tooth turns. The chart cases 9889 ÷ 49 and √40601 are computed in Lean.",
+          "references": [
+            {
+              "label": "The milestone: what is proved and what it is evidence of",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/arithmetic-milestone.md"
+            },
+            {
+              "label": "Multiplication (formal/Babbage/Mill.lean)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/formal/Babbage/Mill.lean"
+            },
+            {
+              "label": "Overshoot (formal/Babbage/Overshoot.lean)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/formal/Babbage/Overshoot.lean"
+            },
+            {
+              "label": "Division and square root (formal/Babbage/SRT.lean)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/formal/Babbage/SRT.lean"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "07 / CORRECTNESS IS NOT IMPLEMENTATION",
+          "text": "The proofs say the models compute correctly. They do not say Babbage’s mill did. Division and square root are proved conditional on H-OD, which no source supports as his mechanism. The Lean and Python controllers are not proved equivalent: Lean takes each row cage by cage, Python in sequence, and the match is argued, not checked by a run. The bolting that chooses which wheel gives off, and the gearing, are not in the proofs. The number of figures of a quotient or root is supplied. And the transcriptions every comparison rests on are readings by a coding agent (an AI model) from the Science Museum Group’s images, not verified by a person."
+        },
+        {
+          "kind": "connection",
+          "text": "Every rule, run, proof and miss is in the repository.",
+          "links": [
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/arithmetic-milestone.md",
+              "label": "The milestone"
+            },
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/f-srt.md",
+              "label": "The shared loop"
+            },
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/f-comparator-1834.md",
+              "label": "Three ways to stop a figure"
+            },
+            {
+              "href": "/notebook/making-babbages-1836-mill-multiply",
+              "label": "The earlier note: making the 1836 mill multiply"
+            },
+            {
+              "href": "/notebook/why-did-babbage-keep-using-the-number-201",
+              "label": "A related question: why 201?"
+            }
+          ]
+        },
+        {
+          "kind": "refusal",
+          "title": "WHAT THIS DOES NOT SHOW",
+          "lines": [
+            "That Babbage’s mill of January 1836 decided overshoots by H-OD, or by any mechanism acting before the borrows. The charts write the decision; the sources read do not say how it was made.",
+            "Why Babbage moved from comparing first in 1834 to subtracting and restoring in 1835–36, beyond his March 1835 note that the method kept needed fewer axes and carriages. The measured trade-offs belong to this model.",
+            "That the Python and Lean controllers are the same program.",
+            "That the transcriptions are final. They are readings by a coding agent (an AI model) from the Science Museum Group’s images; no person has verified them against the images or the originals."
+          ],
+          "principle": "Prove what the model computes; say separately what the machine was."
+        },
+        {
+          "kind": "question",
+          "text": "How did the January 1836 charts know, in the band itself, that a subtraction had overshot?",
+          "status": "OPEN",
+          "detail": "Open here: a detection mechanism of late 1835 not yet found (the trial on a copy of March 1835 was passed over); a running up felt before the borrows were all made; or charts written knowing the arithmetic, as specifications of machinery still to be designed. The carriage drawings of 1834–35 read so far show none."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Babbage Papers, BAB/F/018–020: Multiplication without table, 11 January 1836, Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+          "note": "Read from the Science Museum Group’s images at full resolution."
+        },
+        {
+          "title": "Babbage Papers, BAB/F/021–029: Division without table, 13 January 1836, and Square root, 15 January 1836, Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505",
+          "note": "The link is to F/021, sheet 1 of 4 of division."
+        },
+        {
+          "title": "Babbage Papers, Scribbling Book Vol. XIII (BAB/S/1/13), Sketch of the history of the new calculating engine, Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110069630",
+          "note": "History images 89–94: the 1834 feelers (image 91), the comparison of two numbers of 7 March 1835 (p 22), foreseeing carriage (image 92); pp 30–31, “History of contrivances for Division”, 13 March 1835. Read in sources/notes/carriage-drawings-and-chart-method-1834-1836.md and carriage-drawings-2-1834-1835.md."
+        },
+        {
+          "title": "Babbage Papers, Scribbling Book Vol. II (BAB/S/1/02, 1835–1837), Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+          "note": "pp. 14–15 (30 Nov 1835) and 46–47 (31 Dec 1835): division by subtracting until a running up; p. 50 (1 Jan 1836): a subtraction written “without Car.” with its pending carriages 11110."
+        },
+        {
+          "title": "C. Hay, analytical-engine (GitHub)",
+          "url": "https://github.com/chrishayuk/analytical-engine",
+          "note": "The controllers, checks, proofs and results."
+        }
+      ],
+      "published": "2026-11-29"
+    },
+    "hash": "a165ac7fd4f97de44e5f8865f8d935d3141abbd30c91fc5011e9ae304d950698",
+    "algorithm": "sha256"
+  },
+  {
+    "record": {
+      "id": "N-BABBAGE-201",
+      "slug": "why-did-babbage-keep-using-the-number-201",
+      "kind": "notebook",
+      "title": "Why Did Babbage Keep Using the Number 201?",
+      "dek": "In one week of January 1836 Babbage multiplied by 201, divided to a quotient of 201 and extracted a root of 201. Its figures drive three different paths through the mill. A survey of his other worked examples is inconclusive; admitting a root of 999999 weakens it further.",
+      "abstract": "An open question, not a result. Babbage’s charts of 11, 13 and 15 January 1836 (BAB/F/018–029) multiply 1028 by 201, divide 9889 by 49 (quotient 201) and extract the square root of 40601 (root 201). In each, the figure 2 takes the repetition twice, 0 not at all and 1 once: three control paths of the same operation. Did he choose the operands to exercise them? A survey of every set of operands found in his notations and Scribbling Books of 1835–1839 finds two independent mechanical examples whose figures can be determined (F/001’s multiplier 1021, and the January cluster counted once): both mix 0, 1 and a figure above 1, against 1 of 6 hand-worked examples of three or more figures. Fisher’s exact test gives p ≈ 0.11, for a hypothesis formed after its two supporting observations were seen. A worked root pasted on F/007 (April 1835), root 999999 (inferred), takes the maximum nine repetitions at every figure; if it is admitted as a mechanical observation, which is undetermined, the count is 2 of 3 and p ≈ 0.29. The contrast is confounded with date, operation and length. The note documents an inconclusive result and two possible testing strategies, varied paths and maximum repetition, neither shown to be intended.",
+      "created": "2026-11-29",
+      "version": "1.0",
+      "status": "OPEN",
+      "publication": "published",
+      "authors": [
+        "Chris Hay"
+      ],
+      "lineage": "201 THREE TIMES → THREE PATHS → THE SURVEY → THE COUNTS → 999999 → WHAT IT CANNOT SHOW",
+      "concepts": [
+        "source-authority",
+        "verification"
+      ],
+      "related": [
+        "N-BABBAGE-ARITHMETIC",
+        "N-BABBAGE-MILL",
+        "N-BABBAGE-SERIES-F"
+      ],
+      "media": [],
+      "body": [
+        {
+          "kind": "observation",
+          "label": "01 / 201, THREE TIMES IN FIVE DAYS",
+          "text": "Multiplication without table, 11 January 1836: “1028 × 201” on the cover of F/018. Division without table, 13 January: “Divide 9889 by 49” on the cover of F/021; the quotient is 201, remainder 40. Square root, 15 January: no radicand on the cover, but the table starts from 040601, whose root is 201, remainder 200. Earlier, on F/001 (about 1835), Babbage wrote “Multiply a, b, c, d, by 1021.” No other occurrence of 1028, 9889 or 40601 was found in anything transcribed; 201 recurs once, as the tail of 043201 in a signed addition of 1839, probably by chance.",
+          "references": [
+            {
+              "label": "BAB/F/018, Multiplication without table (Science Museum Group)",
+              "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502"
+            },
+            {
+              "label": "BAB/F/021, Division without table, sheet 1 of 4 (Science Museum Group)",
+              "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505"
+            },
+            {
+              "label": "The hypothesis as opened, before the survey",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/h-201.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "02 / WHAT 2, 0 AND 1 MAKE THE MILL DO",
+          "text": "In multiplication by repeated addition, each figure of the multiplier sets how many times the multiplicand is added before a step: 2 adds twice, 0 steps with no addition, 1 adds once. In division and square root by repeated subtraction, each figure of the result is how many subtractions succeed before one overshoots and is undone: 2 succeeds twice, 0 overshoots at once, 1 succeeds once. So 201 drives the repetition more than once, not at all, and exactly once, in all three operations. Carriage and overshoot do not distinguish it: almost any multiplication carries, and every figure of a division ends with one overshoot whatever its value. The figure 0 is the path an ordinary example tends to miss.",
+          "references": [
+            {
+              "label": "The survey, §3.6",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/h-201-survey.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "03 / BACKWARDS FROM 201?",
+          "text": "9889 is 49 × 201 + 40, and 40601 is 201² + 200. That is consistent with Babbage having chosen 201 and built the division and the root from it. It is also simply what any division or root whose answer is 201 looks like, so the arithmetic does not show how he selected them. He did build a traced division backwards in March 1835, multiplying out 2314 × 436 before tracing the division of the product: the practice existed. Whether he used it in January 1836 is not recorded. The three January examples are counted here as one observation, because they share their result and fall within five days, not because of how they were made.",
+          "references": [
+            {
+              "label": "The March 1835 working (Vol XIII pp 22–24)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/sources/notes/carriage-drawings-and-chart-method-1834-1836.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "04 / THE SURVEY",
+          "text": "Every set of operands for multiplication, division or square root found in the transcribed notations and Scribbling Books of 1835–1839, and in the covers of later notations: 25 rows, 13 distinct sets whose controlling figures can be determined. Prediction, written before the survey but after the January sheets suggested it: the operands of the mechanical notations will mix a figure above 1, a 0 and a 1 more often than hand-worked examples. Among controlling numbers of three or more figures, the mechanical side has 2 of 2 (1021; 201), where random figures would give about 0.11 hits; the hand-worked side has 1 of 6 (10225, from a division of December 1835), about what chance would give (0.49 hits). Fisher’s exact test: p ≈ 0.11. Multiplication alone: 2 of 2 against 0 of 2.",
+          "references": [
+            {
+              "label": "The survey: every row, the counts, the confounds",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/h-201-survey.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "05 / 999999, THE OTHER KIND OF TEST",
+          "text": "Pasted on the cover of F/007, “Ex.ⁿ of Sq.ʳ Root, 8 April 1835”, is a hand working of a square root by subtraction of odd numbers: 19981, 19983 … 19997 subtracted, then “19999 Sign changes”, “Added”; the same with 199981 … and 1999981 …, ending in zeros. The odd numbers give the root as 999999 and the radicand as 999998000001 — inferred, because the start of the working is not on the part read. Every figure is 9: each stage takes the largest possible number of subtractions before its overshoot. If any of these examples was chosen as a test, they test different things: 1021 and 201 vary the control path, 999999 takes the maximum repetition. Neither is shown to have been chosen as a test.",
+          "references": [
+            {
+              "label": "The F/007 reading (survey §1, row 3a)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/h-201-survey.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "06 / THE COUNT DEPENDS ON ONE EXAMPLE",
+          "text": "The survey first counted 999999 as hand-worked. It is the one example that fails the prediction, so it cannot be left off the mechanical side without an independent reason, and none is decisive. For admitting it: it is pasted on a mechanical notation of the same operation, from the same weeks, and may be the example the chart was drawn for. Against: it is a hand working, not a chart; F/007’s own operand was not read; its root is inferred. Admitted, the mechanical count is 2 of 3 and Fisher’s p ≈ 0.29; random figures would give about 0.29 hits among the three. Counting a slip in Babbage’s own writing (he wrote the quotient 10225 as 11225, which has no 0) moves p to 0.04 or 0.11, depending on 999999. No version is evidence of intention: the smallest p needs two choices that both favour the hypothesis, and every test here is of a hypothesis formed after its supporting observations.",
+          "references": [
+            {
+              "label": "The sensitivity analysis (survey §3.8)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/h-201-survey.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "07 / WHAT THE CORPUS CANNOT SEPARATE",
+          "text": "Every mechanical example with known operands dates from April 1835 to January 1836; the hand-worked examples run to 1839, through two redesigns. The tables of the later notations, from March 1836 on, were not read for operands — only the title regions of eight of their covers, which carry none; from 1838 those covers name cases in words (“Standard Case”, “36 variations”), and whether the sheets also carry numerical examples is not known. The hand-worked side comes from notebook pages read for other questions. The one passage found in which Babbage says how to choose test values, on 27 July 1836, is about verifying a set of cards against a known answer — “assuming such constants that the coeff. of the series may all be some very simple numbers” — not about exercising the mill.",
+          "references": [
+            {
+              "label": "The corpus and its limits (survey §3.9, §5, §6)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/h-201-survey.md"
+            }
+          ]
+        },
+        {
+          "kind": "connection",
+          "text": "The survey, every row and every reading, is in the repository.",
+          "links": [
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/h-201-survey.md",
+              "label": "The survey"
+            },
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/h-201.md",
+              "label": "The hypothesis and its status"
+            },
+            {
+              "href": "/notebook/reconstructing-babbages-1836-arithmetic-processor",
+              "label": "The arithmetic the three charts perform"
+            }
+          ]
+        },
+        {
+          "kind": "refusal",
+          "title": "WHAT THIS DOES NOT SHOW",
+          "lines": [
+            "That Babbage chose 201, 1021 or 999999 as tests, or chose them for what they make the mill do. Small numbers with a zero are also easy to work and check.",
+            "That the January division and root were constructed backwards from 201. Their arithmetic is consistent with it.",
+            "A difference between mechanical and hand-worked examples. Two or three observations cannot establish one, and the comparison is confounded with date, operation and length.",
+            "That the readings are final. They are by a coding agent (an AI model) from the Science Museum Group’s images; no person has verified them."
+          ],
+          "principle": "Report the inconclusive result as found; do not drop the example that does not fit."
+        },
+        {
+          "kind": "question",
+          "text": "Did Babbage choose worked examples for what they would make the mill do?",
+          "status": "OPEN",
+          "detail": "Open here: the operands in the tables of the later notations (F/034 on), the operand of F/007’s own chart, and any page in which Babbage says why he chose an example."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Babbage Papers, BAB/F/018–029: Multiplication, division and square root without table, 11–15 January 1836, Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+          "note": "Covers of F/018 and F/021 read for their operands; the square root’s radicand decoded from the table."
+        },
+        {
+          "title": "Babbage Papers, BAB/F/007: Extraction of square root, 8 April 1835, with a pasted working, Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000014",
+          "note": "The link is to Series F; the cover image 216/388 was read at full resolution in part."
+        },
+        {
+          "title": "Babbage Papers, Scribbling Books Vols. II–IV (BAB/S/1/02–04), Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+          "note": "The hand-worked examples, 1835–1839; the link is to Vol. II."
+        },
+        {
+          "title": "C. Hay, analytical-engine (GitHub)",
+          "url": "https://github.com/chrishayuk/analytical-engine",
+          "note": "The survey, its readings and its counts."
+        }
+      ],
+      "published": "2026-11-29"
+    },
+    "hash": "d5b7e0e39166975afc14051f849d2583b569801f93073453a331918958004c27",
+    "algorithm": "sha256"
   }
 ]
