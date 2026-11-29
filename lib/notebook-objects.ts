@@ -42,6 +42,8 @@ export const notebookObjectSelections: Record<string, number[]> = {
  'N-BABBAGE-NOTE-G': [1, 3, 4, 6],
  'N-BABBAGE-SERIES-F': [1, 4, 5, 6],
  'N-BABBAGE-MILL': [1, 2, 3, 5],
+ 'N-BABBAGE-ARITHMETIC': [2, 3, 4, 5],
+ 'N-BABBAGE-201': [1, 3, 4, 5],
  'N-ABSYS': [1, 2, 3, 4],
  'N-Q-SYSTEMS': [2, 3, 4, 5],
  'N-Q-SYSTEMS-POSSIBILITIES': [1, 2, 3, 4],
