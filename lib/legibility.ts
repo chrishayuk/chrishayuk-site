@@ -240,7 +240,7 @@ export const publicationLegibility: Record<string, Legibility> = {
   subject: "Charles Babbage’s Analytical Engine from 1834 to 1843 as one collection: its dated designs on a timeline, what each note found, what each design could compute under which assumptions, and what is open",
   question: "Which of the open readings — the count of 7 March 1836, the ending of a run, the July 1836 mechanism — did Babbage intend?",
   searchTitle: "The Evolution of Programmable Computation: Babbage’s Analytical Engine, 1834–1843",
-  description: "Babbage’s Analytical Engine, 1834–1843, on one timeline: drums, then cards, a mill that divides by running up, the first programs, a result that chooses. Eight notes, executable models and Lean proofs, with the historical record, the reconstructions, the mathematics and the open questions kept apart.",
+  description: "Babbage’s Analytical Engine, 1834–1843, on one timeline: drums, then cards, a mill that divides by running up, two of the earliest programs, a result that chooses. Eight notes, executable models and Lean proofs, with the historical record, the reconstructions, the mathematics and the open questions kept apart.",
   concepts: ["Charles Babbage", "Analytical Engine", "history of computing", "punched cards", "programmable computation", "mechanical notation", "Lean", "formal verification", "Ada Lovelace"],
  },
  "N-BABBAGE-DRUMS": {

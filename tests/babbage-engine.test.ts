@@ -15,7 +15,7 @@ test('every Lean name on the collection page is declared in the module it links 
  assert.equal(L.commit, PIN);
  const cited: [string, string][] = [];
  for (const s of STAGES) if (s.proof) for (const n of s.proof.names) cited.push([s.proof.module, n]);
- for (const r of LADDER) if (r.fixed) for (const m of [true, false]) { const f = r.fixed(m); for (const n of f.names) cited.push([f.module, n]); }
+ for (const r of LADDER) if (r.fixed) for (const m of [true, false]) for (const st of [true, false]) { const f = r.fixed(m, st); for (const n of f.names) cited.push([f.module, n]); }
  assert.ok(cited.length >= 15);
  for (const [m, n] of cited) assert.ok(L.modules[m]?.includes(n), `${n} is not declared in ${m}.lean at ${PIN}`);
  for (const n of ['trace_equiv', 'unroll_equiv', 'no_two_pow_1837_empty', 'tower_halts', 'divide_correct_HOD']) assert.ok(babbageEngineRecord.body.some(a => JSON.stringify(a).includes(n)) || STAGES.some(s => JSON.stringify(s).includes(n)) || n === 'tower_halts', n);

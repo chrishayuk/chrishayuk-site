@@ -54,7 +54,7 @@ export function BabbageEngineNotebook({ record }: { record: PublicationRecord })
     { label: "What ordered the engine", kind: "operate", children: <><NextCard/>{act(2)}</> },
     { label: "The mill", kind: "evidence", children: <>
       <StudyMeasures label="MEASURED AGAINST THE SHEETS" items={MEASURES.map(m => ({ value: m.value, label: m.label, detail: m.detail }))}
-        note="Counts from this project’s models run against the AI agent’s transcriptions of the sheets; the models were written knowing the charts."/>
+        note="Counts from this project’s models run against the AI agent’s transcriptions of the sheets. The arithmetic models were written knowing the charts; the Series F predictions were frozen first."/>
       {act(3)}
     </> },
     { label: "How powerful was each design?", kind: "operate", children: <><Ladder/>{act(4)}</> },

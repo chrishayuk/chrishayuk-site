@@ -102,13 +102,13 @@ export function EngineTimeline() {
 type Step = { card: number; note: string; end?: string };
 type Regime = { key: string; date: string; label: string; detail: string; cards: string[]; seq: () => Step[] };
 const REGIMES: Regime[] = [
-  { key: "drum", date: "1835 – 36", label: "A drum", detail: "One step per operation; after the last, “backs and recommences”. Nothing ends it but the person watching.", cards: ["+", "×", "−", "÷"],
+  { key: "drum", date: "1835 – 36", label: "A drum", detail: "One step per operation; after the last, “backs and recommences”. Nothing in the drum ends it; how a run was stopped is not on the pages read.", cards: ["+", "×", "−", "÷"],
     seq: () => [...Array.from({ length: 12 }, (_, i): Step => ({ card: i % 4, note: i % 4 === 3 ? "last step: the drum backs and recommences" : `step ${i % 4 + 1}` })), { card: 0, note: "… and so on, without end", end: "never ends" }] },
   { key: "repeat", date: "7 Mar 1836", label: "A repeated operation", detail: "One operation done “a given ⟨variable⟩ number” of times, then the cycle goes on. Here the number is 3; where it comes from, the page does not say.", cards: ["+", "× ×3", "−", "÷"],
     seq: () => { const out: Step[] = []; for (let c = 0; c < 2; c++) { out.push({ card: 0, note: "step 1" }); for (let r = 1; r <= 3; r++) out.push({ card: 1, note: `repeated: ${r} of 3` }); out.push({ card: 2, note: "step 3" }, { card: 3, note: "last step: back to the first" }); } out.push({ card: 0, note: "… without end", end: "never ends" }); return out; } },
-  { key: "sets", date: "31 Jul 1836", label: "Card sets", detail: "A set of cards passes once, then twice, then three times, as No 5 is written. The run is still a fixed sequence: it could be written out card by card.", cards: ["a", "b", "c", "next"],
-    seq: () => { const out: Step[] = []; for (let p = 1; p <= 3; p++) { for (let k = 1; k <= p; k++) for (let c = 0; c < 3; c++) out.push({ card: c, note: `pass ${p}: set ${k} of ${p}` }); out.push({ card: 3, note: `pass ${p} done` }); } out.push({ card: 3, note: "the schedule ends", end: "a fixed sequence" }); return out; } },
-  { key: "backing", date: "Dec 1837", label: "Counted backing", detail: "The last card backs to the first; wheels count the backings. When the count runs out, the last card is passed and the run halts.", cards: ["+", "×", "−", "back"],
+  { key: "sets", date: "31 Jul 1836", label: "Card sets", detail: "A set of cards passes once, then twice, then three times, as No 5 is written. The run is still a fixed sequence: it could be written out card by card. That it ends when the sets are used up is the model’s choice; how a run ended is not found.", cards: ["a", "b", "c", "next"],
+    seq: () => { const out: Step[] = []; for (let p = 1; p <= 3; p++) { for (let k = 1; k <= p; k++) for (let c = 0; c < 3; c++) out.push({ card: c, note: `pass ${p}: set ${k} of ${p}` }); out.push({ card: 3, note: `pass ${p} done` }); } out.push({ card: 3, note: "the schedule is used up", end: "a fixed sequence (its end a modelling choice)" }); return out; } },
+  { key: "backing", date: "Dec 1837", label: "Counted backing", detail: "The last card backs to the first; wheels count the backings. When the count runs out, the last card is passed and, in the model, the run halts.", cards: ["+", "×", "−", "back"],
     seq: () => { const out: Step[] = []; for (let w = 3; w >= 1; w--) { for (let c = 0; c < 3; c++) out.push({ card: c, note: `wheels read ${w}` }); out.push({ card: 3, note: w > 1 ? `back to the first; wheels ${w} → ${w - 1}` : "wheels read 0: pass the last card" }); } out.push({ card: 3, note: "halts", end: "halts" }); return out; } },
   { key: "choose", date: "1842 – 43", label: "A result chooses", detail: "A result of the mill decides which way the cards go. In this sketch the cards go back while V₁₀ is positive and on when it is not; Note G is read in two ways, and its own program is in the Note G note.", cards: ["V₁₀ − 1", "×", "+", "V₁₀ > 0 ?"],
     seq: () => { const out: Step[] = []; for (let v = 2; v >= 0; v--) { out.push({ card: 0, note: `V₁₀ becomes ${v}` }, { card: 1, note: "" }, { card: 2, note: "" }, { card: 3, note: v > 0 ? `V₁₀ = ${v} > 0: back` : "V₁₀ = 0: go on" }); } out.push({ card: 3, note: "halts", end: "halts, when a result says so" }); return out; } },
@@ -172,7 +172,7 @@ export function Ladder() {
     <ol className="engine-rungs">
       {LADDER.map(r => {
         const got: { status: string; text: string; names: string[]; href: (name: string) => string }[] = r.fixed
-          ? [(f => ({ ...f, href: () => leanUrl(f.module) }))(r.fixed(s.modelD))]
+          ? [(f => ({ ...f, href: () => leanUrl(f.module) }))(r.fixed(s.modelD, s.store))]
           : r.topics.map(t => { const l = lines[t]; return { status: l.status, text: l.text, names: l.names, href: drumsLean }; });
         return <li key={r.design} className="engine-rung">
           <div className="engine-rung-head"><Glyph g={r.glyph} size={34}/><div><p className="record-voice">{r.date}</p><h4>{r.design}</h4><p className="engine-ends">Ends: {r.ends}</p></div></div>
