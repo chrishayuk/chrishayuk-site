@@ -233,7 +233,7 @@ export const publicationLegibility: Record<string, Legibility> = {
   subject: "The arithmetic of Babbage’s January 1836 charts of multiplication, division and square root (BAB/F/018–029): shared figure-wheel primitives, one loop for division and root, three ways of ending a repeated subtraction, and machine-checked models of the controllers",
   question: "How did the January 1836 charts know, in the band itself, that a subtraction had overshot?",
   searchTitle: "Reconstructing Babbage’s 1836 Arithmetic Processor",
-  description: "Babbage charted a multiplication, a division and a square root in one week of January 1836. The same few figure-wheel primitives give every state he wrote, and Lean proves the controllers correct; whether his mill decided overshoots this way is not known.",
+  description: "Babbage charted a multiplication, a division and a square root in one week of January 1836. The same few figure-wheel primitives give the states he wrote, and Lean proves models of the controllers correct, division and root given H-OD; whether his mill decided overshoots this way is not known.",
   concepts: ["Charles Babbage", "Analytical Engine", "mechanical notation", "Series F", "division", "square root", "carriage", "Lean", "formal verification", "history of computing"],
  },
  "N-BABBAGE-201": {
