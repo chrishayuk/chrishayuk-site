@@ -6,7 +6,7 @@ import type { PublicationRecord } from "./types.ts";
  * sensitivity analysis and its limits. Not a finding about his testing
  * methodology. Every number is from the linked repository, as of BLOB. */
 const REPO = "https://github.com/chrishayuk/analytical-engine";
-const BLOB = `${REPO}/blob/266b21d`;
+const BLOB = `${REPO}/blob/7d8e681`;
 const SMG = "https://collection.sciencemuseumgroup.org.uk/documents";
 
 export const babbage201Record: PublicationRecord = {
@@ -14,7 +14,7 @@ export const babbage201Record: PublicationRecord = {
   slug: "why-did-babbage-keep-using-the-number-201",
   kind: "notebook",
   title: "Why Did Babbage Keep Using the Number 201?",
-  dek: "In one week of January 1836 Babbage multiplied by 201, divided to a quotient of 201 and extracted a root of 201. Its figures drive three different paths through the mill. A survey of his other worked examples is suggestive, inconclusive, and has a counter-example.",
+  dek: "In one week of January 1836 Babbage multiplied by 201, divided to a quotient of 201 and extracted a root of 201. Its figures drive three different paths through the mill. A survey of his other worked examples is inconclusive; admitting a root of 999999 weakens it further.",
   abstract: "An open question, not a result. Babbage’s charts of 11, 13 and 15 January 1836 (BAB/F/018–029) multiply 1028 by 201, divide 9889 by 49 (quotient 201) and extract the square root of 40601 (root 201). In each, the figure 2 takes the repetition twice, 0 not at all and 1 once: three control paths of the same operation. Did he choose the operands to exercise them? A survey of every set of operands found in his notations and Scribbling Books of 1835–1839 finds two independent mechanical examples whose figures can be determined (F/001’s multiplier 1021, and the January cluster counted once): both mix 0, 1 and a figure above 1, against 1 of 6 hand-worked examples of three or more figures. Fisher’s exact test gives p ≈ 0.11, for a hypothesis formed after its two supporting observations were seen. A worked root pasted on F/007 (April 1835), root 999999 (inferred), takes the maximum nine repetitions at every figure; if it is admitted as a mechanical observation, which is undetermined, the count is 2 of 3 and p ≈ 0.29. The contrast is confounded with date, operation and length. The note documents an inconclusive result and two possible testing strategies, varied paths and maximum repetition, neither shown to be intended.",
   created: "2026-11-29",
   version: "0.1",
