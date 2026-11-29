@@ -1,0 +1,82 @@
+import type { PublicationRecord } from "./types.ts";
+import { REPO, BLOB, PIN } from "./babbage-engine.ts";
+
+/** The entry to the Analytical Engine collection: the dated designs of
+ * 1834–1843, what each note found, and the four kinds of claim kept apart.
+ * It reports the notes' results and adds none of its own. Manuscript
+ * readings are an AI agent's, unchecked by a person. */
+const SMG = "https://collection.sciencemuseumgroup.org.uk/documents";
+
+export const babbageEngineRecord: PublicationRecord = {
+  id: "N-BABBAGE-ENGINE",
+  slug: "the-evolution-of-programmable-computation-babbages-analytical-engine-1834-1843",
+  kind: "notebook",
+  title: "The Evolution of Programmable Computation: Babbage’s Analytical Engine, 1834–1843",
+  dek: "Nine years of one machine, from Babbage’s manuscripts: a drum that ran one fixed cycle, cards that replaced it, a mill that divided by subtracting until it ran up, the first programs, and a result that chooses the course. Eight notes, executable models and Lean proofs, with what the pages say, what was rebuilt, what was proved about the models and what is open kept apart. Manuscript readings are an AI agent’s, unchecked by a person; no priority is claimed.",
+  abstract: "The entry to a collection of notes on Charles Babbage’s Analytical Engine. It sets the engine’s dated designs from 1834 to 1843 on one timeline: the great drum of July 1835, the store and mill drums of February 1836, the repeated operation of March 1836, the cards proposed on 30 June 1836, the card sets of July 1836, the programs of August 1837, the combinatorial cards of December 1837, and the conditional course of the 1842–43 accounts; and the mill’s multiplication, division and square root of January 1836. For each it shows the page, the model built from it, what is proved about the model in Lean and on what assumptions, and what is still open. It keeps four kinds of claim apart: the historical record, as read by an AI agent from the Science Museum Group’s scans and unchecked by a person; this project’s computational reconstructions; mathematics about idealised models, for which no priority is claimed; and open questions. It adds no result of its own.",
+  created: "2026-11-29",
+  version: "0.1",
+  status: "OPEN",
+  publication: "draft",
+  authors: ["Chris Hay"],
+  lineage: "THE DRUM → THE MILL → THE CARDS → THE PROGRAMS → THE CONDITIONAL → WHAT EACH COULD COMPUTE → WHAT IS OPEN",
+  concepts: ["source-authority", "verification", "programming-languages"],
+  related: ["N-BABBAGE-DRUMS", "N-BABBAGE-CONTROL", "N-BABBAGE-NOTE-G", "N-BABBAGE-ARITHMETIC", "N-BABBAGE-MILL", "N-BABBAGE-SERIES-F", "N-BABBAGE-201", "N-BABBAGE"],
+  media: [],
+  share: {
+    x: "Babbage’s Analytical Engine, 1834–1843, on one timeline: a drum, then cards, a mill that divides by running up, the first programs, a result that chooses. What the pages say, what was rebuilt, what was proved about the models, what is open — kept apart.",
+    xReply: "Eight notes, the models to run and the proofs to check →",
+  },
+  body: [
+    { kind: "observation", label: "01 / NINE YEARS, ONE MACHINE", text: "Between 1834 and 1843 Charles Babbage designed a machine that was never built and kept changing how it would be ordered. First a great drum that stepped once per operation and, after the last, “backs and recommences” (July 1835). Then small drums for the store and the mill (February 1836), an operation repeated “a given ⟨variable⟩ number” of times (March 1836), and Jacquard’s cards “as a substitute for the Drums” (30 June 1836). Card sets passed once, twice, three times (July 1836); programs written out for the engine (August 1837); backing to the first card, counted on wheels (December 1837); and, in the accounts of 1842–43, a result of the mill that chooses which cards come next. Alongside ran the mill, whose January 1836 charts multiply, divide and extract a root a tooth at a time. Each note in this collection takes one stretch of that history, rebuilds it from the pages, and asks what it could compute.", references: [
+      { label: "The chronology, source by source", url: `${BLOB}/docs/chronology.md` },
+    ] },
+    { kind: "observation", label: "02 / FOUR KINDS OF CLAIM", text: "Every statement here is one of four kinds, and each is marked. The historical record: what the pages and the historians say; every manuscript reading is an AI agent’s, from the Science Museum Group’s scans, unchecked by a person. Computational reconstruction: machines built from those pages and run against them, their choices said where no page makes them. Mathematics about the models: theorems in Lean 4 about idealised machines with unbounded numbers and store, each with its assumptions; the techniques are standard and their application here was not found elsewhere, which is not a claim of priority. Open: what the sources do not settle.", references: [
+      { label: "Prior work, and what is not claimed", url: `${BLOB}/docs/priority-register.md` },
+    ] },
+    { kind: "observation", label: "03 / WHAT ORDERED THE ENGINE", text: "On the pages read, the drums of 1835–36 and the first cards of mid-1836 run one fixed cycle and recommence; in models built from those pages they order exactly the same programs. Nothing at drum level was found to depend on a result: inside an operation the mill’s barrels respond to results by November–December 1835, when division repeats “untill a running up”, but the order of operations is fixed. The card sets of July 1836 make a program shorter without adding power. December 1837 adds a counted backing that lets a deck halt by passing its last card; the accounts of 1842–43 add a result that chooses the course. What each step adds depends on readings the pages leave open: where the count of 7 March 1836 comes from, and how a run ends.", references: [
+      { label: "The drums: sources, readings, model", url: `${BLOB}/docs/super-barrels.md` },
+      { label: "The dated card configurations", url: `${BLOB}/docs/expressiveness.md` },
+    ] },
+    { kind: "observation", label: "04 / THE MILL", text: "In one week of January 1836 Babbage charted a multiplication (1028 × 201), a division (9889 ÷ 49) and a square root (of 40601), each without a table, band by band. Read as figure wheels turned a tooth at a time, the same few primitives regenerate the states he wrote: 5 of 5 products, 11 of 11 division states, 11 of 11 root states. Lean proves models of the controllers correct and terminating — division and root given H-OD, this project’s rule for knowing an overshoot before carriage, which no source supports as his mechanism. The B and U labels of the same charts, read as bolting a part until it is unbolted, predicted held-out sheets. All three answers are 201; whether he chose them as tests is open.", references: [
+      { label: "The arithmetic milestone", url: `${BLOB}/docs/arithmetic-milestone.md` },
+    ] },
+    { kind: "observation", label: "05 / HOW POWERFUL WAS EACH DESIGN?", text: "“Was it universal?” is not one question. The answer for each dated design depends on how a run ends (passing the last card, a trap, or never), where repetition counts come from (a number card or the store), and where the input stands (the store, the wheels, or both). Under the readings most favourable to it, the March 1836 drum is already general; under others, December 1837 is bounded by towers of fixed height; and with the input in the store alone and counts from number cards, it cannot compute 2ⁿ. The ladder sets the designs against each other with the assumptions each result needs.", references: [
+      { label: "Where the input stands (§3.6.1)", url: `${BLOB}/docs/card-sets-1836.md` },
+      { label: "The closing record of the drum phase", url: `${BLOB}/docs/pre-punched-card-milestone.md` },
+    ] },
+    { kind: "observation", label: "06 / RUN IT, CHECK IT", text: "Everything here can be run or checked. The Rust machines in the repository run every dated configuration and every deck; the notes replay their traces and let the reader change the assumptions. Every theorem named is in Lean 4 core, with no sorry, admit or added axiom; CI prints the axioms of the main theorems (propext, Quot.sound, and for some Classical.choice). The Lean models and the Rust and Python machines are tested against each other on decks, not proved equal.", references: [
+      { label: "The repository", url: REPO },
+      { label: "The Lean proofs", url: `${BLOB}/formal/Babbage` },
+    ] },
+    { kind: "evidence", items: [
+      { label: "The January 1836 charts regenerated by figure-wheel models", status: "SUPPORTED", detail: "5 of 5 products, 11 of 11 division and 11 of 11 root states; correctness proved for the models, division and root given H-OD. Not established as Babbage’s mechanism." },
+      { label: "Drums and first cards order the same programs", status: "SUPPORTED", detail: "trace_equiv, for models built from the pages read; a consequence of that reading, not an independent historical finding." },
+      { label: "The March 1836 drums simulate any counter machine", status: "PARTIALLY SUPPORTED", detail: "Proved under four conditions: counts read from the store, Model D (a project assumption no page states), unbounded store, and Minsky’s theorem (cited). With counts from number cards, open. Not a claim that Babbage designed a universal computer." },
+      { label: "The July 1836 card sets add no power", status: "SUPPORTED", detail: "unroll_equiv: every run unrolls to a straight deck. The lever separates only with the whole store as the input." },
+      { label: "Where the input stands changes what December 1837 can compute", status: "SUPPORTED", detail: "With n on its wheels as well as in the store, December 1837 computes 2ⁿ and 2↑↑n where July 1836 cannot; with n in the store alone and counts from number cards, not 2ⁿ (no_two_pow_1837_empty)." },
+    ] },
+    { kind: "connection", text: "The notes, the repository, and the sources.", links: [
+      { href: REPO, label: "Source: the machines, the decks, the Lean proofs" },
+      { href: `${BLOB}/docs/chronology.md`, label: "The chronology" },
+      { href: `${BLOB}/docs/priority-register.md`, label: "Prior work, and what is not claimed" },
+      { href: "/demos/babbage", label: "The Analytical Engine playground" },
+    ] },
+    { kind: "refusal", title: "WHAT THIS DOES NOT SHOW", lines: [
+      "That Babbage designed, or saw, a universal computer before 1842. The general results for the drums and for December 1837 hold for idealised models and need assumptions no page states.",
+      "That any model is how the engine worked. The models regenerate what the sheets show; the mechanisms behind several steps — how the mill knew of an overshoot, which part counted — are not reconstructed.",
+      "Historical priority, for Babbage or for this project. The mathematics is standard; its application here was not found elsewhere, which does not mean it does not exist.",
+      "That the readings are final. They are an AI agent’s, from the Science Museum Group’s scans; no person has checked them against the images or the originals.",
+    ], principle: "Say which page, which reading, and which assumption. The answer changes with each." },
+    { kind: "question", text: "Which of the open readings — the count of 7 March 1836, the ending of a run, the July 1836 mechanism — did Babbage intend?", status: "OPEN", detail: "Each changes what a dated design could compute. The pages read do not settle them." },
+  ],
+  sources: [
+    { title: "C. Babbage, Scribbling Books Vol. II (BAB/S/1/02) and Vol. XIII (BAB/S/1/13), the Babbage Papers, Science Museum Group", url: `${SMG}/aa110001323`, note: "Read by an AI agent from the Museum’s scans; not checked by a person." },
+    { title: "C. Babbage, notations BAB/F/013–033 (January–March 1836) and BAB/F/061x–064x (July 1836); programs BAB/L/001 (August 1837), the Babbage Papers, Science Museum Group", url: `${SMG}/aa110069630` },
+    { title: "L. F. Menabrea, “Sketch of the Analytical Engine”, translated with notes by A. A. Lovelace, Scientific Memoirs 3, 1843, pp 666–731" },
+    { title: "A. G. Bromley, “Charles Babbage’s Analytical Engine, 1838”, Annals of the History of Computing 4(3), 1982, pp 196–217; and “Difference and Analytical Engines”, in W. Aspray (ed.), Computing Before Computers, 1990" },
+    { title: "R. Rojas, on the programs of BAB/L/001 (2017, 2023), and on the engine’s universality given a conditional backing (2024, arXiv 2408.03334)", url: "https://arxiv.org/abs/2408.03334" },
+    { title: "M. L. Minsky, Computation: Finite and Infinite Machines, Prentice-Hall, 1967", note: "Counter machines are universal. Cited, not formalised." },
+    { title: `chrishayuk/analytical-engine, commit ${PIN}`, url: `${REPO}/tree/${PIN}` },
+  ],
+};

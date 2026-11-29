@@ -1,0 +1,178 @@
+[
+  {
+    "file": "1835-03-13-history-of-contrivances-for-division.jpg",
+    "width": 1600,
+    "height": 320,
+    "moment": "13 Mar 1835 (written by)",
+    "shelfmark": "Scribbling Book Vol. XIII (BAB/S/1/13), p 30 (image 17)",
+    "zoom_path": "228/978/Babbage_Papers_S19__Scribbling_Book_Volume_XIII.ptif",
+    "region": [
+      80,
+      40,
+      2400,
+      480
+    ],
+    "what_it_shows": "Head of p 30: \"History of contrivances for Division\" / \"Feelers & Snails —\" / [margin] \"1\" \"Feel on all snails in succession / and back feelers if necessary / very complicated with curious movements / but not fully contrived —\". The date 13 March 1835 is at the foot of p 31, not in this crop. Method 1 of the five only.",
+    "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110069630/scribbling-book-volume-xiii-sketch-of-the-history-of-the-new-calculating-engine"
+  },
+  {
+    "file": "1835-07-24-great-drum-told-to-move.jpg",
+    "width": 1600,
+    "height": 327,
+    "moment": "24 July 1835",
+    "shelfmark": "Scribbling Book Vol. XIII (BAB/S/1/13), p 140 (image 75)",
+    "zoom_path": "229/36/Babbage_Papers_S19__Scribbling_Book_Volume_XIII.ptif",
+    "region": [
+      20,
+      720,
+      2450,
+      500
+    ],
+    "what_it_shows": "Foot of the \"G.t Drum\" grid (column numbers 1-10), then: \"Each Vertical space / is an operation / Each operation at its end tells the / G.t Drum to move\"; the top of the next line (\"Each operation at its commencement\") is cut at the foot. The date \"24 July\" and the heading \"G.t Drum\" are above this crop.",
+    "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110069630/scribbling-book-volume-xiii-sketch-of-the-history-of-the-new-calculating-engine"
+  },
+  {
+    "file": "1836-01-11-mult-without-table-cover.jpg",
+    "width": 1280,
+    "height": 640,
+    "moment": "11 Jan 1836",
+    "shelfmark": "BAB/F/018, cover (Multiplication without Table, sheet 1 of 2)",
+    "zoom_path": "216/270/Babbage_Papers__Multiplication_without_Table_1836_Jan_11.ptif",
+    "region": [
+      1620,
+      860,
+      1280,
+      640
+    ],
+    "what_it_shows": "\"Mult.n without Table / 11 Jan 1836 / 1028 × 201\". The title is on the cover, not on the table sheet; see the companion crop of the table.",
+    "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502/multiplication-without-table-sheet-1-of-2"
+  },
+  {
+    "file": "1836-01-11-mult-without-table-band.jpg",
+    "width": 1600,
+    "height": 550,
+    "moment": "11 Jan 1836",
+    "shelfmark": "BAB/F/018, table (Multiplication without Table, sheet 1 of 2), second band",
+    "zoom_path": "216/271/Babbage_Papers__Multiplication_without_Table_1836_Jan_11.ptif",
+    "region": [
+      0,
+      2650,
+      4800,
+      1650
+    ],
+    "what_it_shows": "Left half of the table (Multiplicand block and start of the Product block), the second band of 16 rows: row numbers 1-14; \"Give off and retain\" (Multiplicand), \"Add to N.o one\" (Product), \"Zeros\" \"Figs\" under the Fig wheel columns, \"Carry\", \"Zeros\"; arrows with marks such as \"B5 ↑.4\", \"B3 ↑1.1\", \"↓1.1\", \"↑.45\". The block titles \"Multiplicand\" and \"Product\" are above this band, not in the crop.",
+    "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502/multiplication-without-table-sheet-1-of-2"
+  },
+  {
+    "file": "1836-01-13-division-carriage-prevented.jpg",
+    "width": 1600,
+    "height": 926,
+    "moment": "13 Jan 1836",
+    "shelfmark": "BAB/F/021, table (Division without Table, sheet 1 of 4), third band",
+    "zoom_path": "216/280/Babbage_Papers__Division_without_Table_1836_Jan_13.ptif",
+    "region": [
+      4250,
+      5150,
+      1900,
+      1100
+    ],
+    "what_it_shows": "Dividend block, third band (the 89 − 4900 overshoot): \"Suffer Subtraction\", \"Sign changed\", \"Carri / age / prevent / ed\" (written down the Carriage b column), \"Zeros\", \"U3 B3\", arrows \"↓1.1\", \"↑1.1\", \"↑.45\". The sheet's title is not in the crop.",
+    "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505/division-without-table-four-sheets-sheet-1-of-4"
+  },
+  {
+    "file": "1836-02-16-gave-up-great-central-drum.jpg",
+    "width": 1600,
+    "height": 249,
+    "moment": "16 Feb 1836",
+    "shelfmark": "Scribbling Book Vol. II (BAB/S/1/02), p 65 (image 35)",
+    "zoom_path": "322/991/Scribbling_Book_Volume_II__1835_November_1837_February.ptif",
+    "region": [
+      2560,
+      640,
+      2280,
+      355
+    ],
+    "what_it_shows": "\"About this time I gave up the gr.t / central Drum under the engine and / substituted small drums governed by one great / wheel. ⟨or by radial ones from a central wh.l⟩ each of the 4 div.ns of Mill having\". The date \"16 Feb\" is above the crop; the paragraph continues below.",
+    "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323/scribbling-book-volume-ii"
+  },
+  {
+    "file": "1836-03-07-terminated-after-variable-repetitions.jpg",
+    "width": 1500,
+    "height": 545,
+    "moment": "7 Mar 1836",
+    "shelfmark": "Scribbling Book Vol. II (BAB/S/1/02), p 84 (image 45; page unnumbered)",
+    "zoom_path": "323/1/Scribbling_Book_Volume_II__1835_November_1837_February.ptif",
+    "region": [
+      1040,
+      1170,
+      1500,
+      545
+    ],
+    "what_it_shows": "\"7 March\" / \"When any operation is to be terminated / ~~or at~~ after a given ⟨variable⟩ number of repetitions / let the number of rep.ns be put on an axis / having a carriage connected with it\"; the interlineation \"[?b]y a register axis\" and \"previous\" are partly visible at the foot. The paragraph continues below the crop.",
+    "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323/scribbling-book-volume-ii"
+  },
+  {
+    "file": "1836-06-30-jacquard-loom-for-drums.jpg",
+    "width": 1600,
+    "height": 218,
+    "moment": "30 June 1836",
+    "shelfmark": "Scribbling Book Vol. II (BAB/S/1/02), p 146 (image 78)",
+    "zoom_path": "323/34/Scribbling_Book_Volume_II__1835_November_1837_February.ptif",
+    "region": [
+      300,
+      2450,
+      2200,
+      300
+    ],
+    "what_it_shows": "\"30 June — Suggested Jacards loom as a substitute for / the Drums —\"; at the right, the foot of a sum (\"0 1 4 4\" [?]).",
+    "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323/scribbling-book-volume-ii"
+  },
+  {
+    "file": "1836-07-31-no5-notation-card-passes.jpg",
+    "width": 1600,
+    "height": 434,
+    "moment": "31 July 1836",
+    "shelfmark": "BAB/F/064x (catalogued under BAB/F/064), opened sheet, right half: notation \"No 5\"",
+    "zoom_path": "217/461/Babbage_Papers__Product_of_two_Polynomials_1836_Jul_31.ptif",
+    "region": [
+      3880,
+      0,
+      3983,
+      1080
+    ],
+    "what_it_shows": "Corner: \"31 July 1836 / To page 178 / N.o 5\". A bar with five holes, the first shaded (\"▮0 0 0 0 0\"); column heads \"Comp\", \"a b c d e\", \"C.A\", \"Comp\", \"Mult\"; the first group of 9 cards (rows 1-9): \"A⌐\", \"C.a\", \"0\", \"B\", \"C.A\", \"a\", \"A\", \"+a\", and so on; the start of group 2 (\"A⌐\") at the foot. Small writing; the corner is legible only when enlarged.",
+    "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000580/notation-of-locking-for-multiplication-and-division"
+  },
+  {
+    "file": "1836-07-31-first-set-passes-once-and-backs.jpg",
+    "width": 1600,
+    "height": 321,
+    "moment": "31 July 1836",
+    "shelfmark": "Scribbling Book Vol. II (BAB/S/1/02), p 179 (image 94)",
+    "zoom_path": "323/50/Scribbling_Book_Volume_II__1835_November_1837_February.ptif",
+    "region": [
+      2840,
+      600,
+      1720,
+      345
+    ],
+    "what_it_shows": "\"The first set passes ~~[?]~~ once and backs — / It then passes twice / —— thrice times / four\" (\"once\" written over another word; the long rule stands for \"It then passes\"). Edge of a sketch of cards at the left.",
+    "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323/scribbling-book-volume-ii"
+  },
+  {
+    "file": "1837-12-combinatorial-wheels-backing-card.jpg",
+    "width": 1600,
+    "height": 471,
+    "moment": "Dec 1837 (undated page; dated 11 Dec 1837 by history sheet N/004)",
+    "shelfmark": "Sketch Book Vol. III (BAB/S/1/03), p 162 (image 90)",
+    "zoom_path": "225/302/Babbage_Papers__Sketch_Book_Volume_III.ptif",
+    "region": [
+      170,
+      570,
+      2240,
+      660
+    ],
+    "what_it_shows": "\"of operation cards which are thus brought / to 0 or their commencing point; but, / this order becomes ineffective if the / combinatorial wheels have run up.\" (the card inserted between the first and second groups, which orders the backing of the operation cards).",
+    "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001324/sketch-book-volume-iii"
+  }
+]
