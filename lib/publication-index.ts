@@ -3,6 +3,9 @@ import { machineThread, agentEcologyThread, cell80Thread, mapThread } from "./th
 import { notebookSelection } from "./notebook-selection.ts";
 import type { PublicationRecord, Status } from "./types.ts";
 
+/** The Analytical Engine collection opens on its synthesis. */
+export const BABBAGE_ENGINE_PATH = "/notebook/the-evolution-of-programmable-computation-babbages-analytical-engine-1834-1843";
+
 /** Publication chronology; editorial order breaks same-day ties. Revisions do
  * not silently turn an older note into a new publication. */
 export const noteDate = (record: PublicationRecord) => record.published || record.created;
@@ -29,9 +32,12 @@ export const programmes = [
   { id: "learned-systems", title: "Learned systems", question: "How does a model find what it knows?",
     description: "Look inside a model’s memory. Trace how it builds an answer—and test what changes it.", href: mapThread.path,
     threads: [mapThread], extra: ["N-CONTEXT", "N-OPERATOR", "N-Q-LM-SCALE", "N-Q-LM-TRANSPLANT"], continuation: undefined },
+  { id: "analytical-engine", title: "Analytical Engine", question: "How did programmable computation evolve, 1834–1843?",
+    description: "Charles Babbage’s Analytical Engine, from the manuscripts: the drums and cards that ordered it, the mill that did its arithmetic, the programs written for it, and what each dated design could compute, with the models to run and the proofs to check.", href: BABBAGE_ENGINE_PATH,
+    threads: [], extra: ["N-BABBAGE-ENGINE", "N-BABBAGE", "N-BABBAGE-CONTROL", "N-BABBAGE-NOTE-G", "N-BABBAGE-SERIES-F", "N-BABBAGE-MILL", "N-BABBAGE-ARITHMETIC", "N-BABBAGE-201", "N-BABBAGE-DRUMS"], continuation: undefined },
   { id: "languages", title: "Languages", question: "What did the printed page actually say?",
     description: "Historical computational systems reconstructed from their original sources, tested against the surviving evidence, and made executable in your browser.", href: "/notebook?collection=languages",
-    threads: [], extra: ["N-MOUSE", "N-BASIC", "N-BOHM", "N-CPL", "N-JOSS", "N-LANING-ZIERLER", "N-TURING-ACE", "N-IPLV", "N-RHIND-PAPYRUS", "N-GEORGE", "N-ALGOL-60", "N-ATLAS-AUTOCODE", "N-BABBAGE", "N-BABBAGE-CONTROL", "N-BABBAGE-NOTE-G", "N-BABBAGE-SERIES-F", "N-BABBAGE-MILL", "N-BABBAGE-ARITHMETIC", "N-BABBAGE-201", "N-BABBAGE-DRUMS", "N-ABSYS", "N-Q-SYSTEMS", "N-Q-SYSTEMS-POSSIBILITIES", "N-Q-SYSTEMS-NEXT-TOKEN", "N-Q-LM", "N-NINE-CHAPTERS", "N-NINE-CHAPTERS-124", "N-TPK"], continuation: undefined,
+    threads: [], extra: ["N-MOUSE", "N-BASIC", "N-BOHM", "N-CPL", "N-JOSS", "N-LANING-ZIERLER", "N-TURING-ACE", "N-IPLV", "N-RHIND-PAPYRUS", "N-GEORGE", "N-ALGOL-60", "N-ATLAS-AUTOCODE", "N-ABSYS", "N-Q-SYSTEMS", "N-Q-SYSTEMS-POSSIBILITIES", "N-Q-SYSTEMS-NEXT-TOKEN", "N-Q-LM", "N-NINE-CHAPTERS", "N-NINE-CHAPTERS-124", "N-TPK"], continuation: undefined,
     play: [
       { label: "Mouse playground", href: "/demos/mouse", name: "Mouse", year: "1979", detail: "Peter Grogono’s single-character language, from the listing printed in BYTE." },
       { label: "BASIC playground", href: "/demos/basic", name: "BASIC", year: "1964", detail: "Dartmouth BASIC, typed in from its first instruction manual." },

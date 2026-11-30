@@ -236,6 +236,13 @@ export const publicationLegibility: Record<string, Legibility> = {
   description: "Babbage charted a multiplication, a division and a square root in one week of January 1836. The same few figure-wheel primitives give the states he wrote, and Lean proves models of the controllers correct, division and root given H-OD; whether his mill decided overshoots this way is not known.",
   concepts: ["Charles Babbage", "Analytical Engine", "mechanical notation", "Series F", "division", "square root", "carriage", "Lean", "formal verification", "history of computing"],
  },
+ "N-BABBAGE-ENGINE": {
+  subject: "Charles Babbage’s Analytical Engine from 1834 to 1843 as one collection: its dated designs on a timeline, what each note found, what each design could compute under which assumptions, and what is open",
+  question: "Which of the open readings — the count of 7 March 1836, the ending of a run, the July 1836 mechanism — did Babbage intend?",
+  searchTitle: "The Evolution of Programmable Computation: Babbage’s Analytical Engine, 1834–1843",
+  description: "Babbage’s Analytical Engine, 1834–1843, on one timeline: drums, then cards, a mill that divides by running up, two of the earliest programs, a result that chooses. Eight notes, executable models and Lean proofs, with the historical record, the reconstructions, the mathematics and the open questions kept apart.",
+  concepts: ["Charles Babbage", "Analytical Engine", "history of computing", "punched cards", "programmable computation", "mechanical notation", "Lean", "formal verification", "Ada Lovelace"],
+ },
  "N-BABBAGE-DRUMS": {
   subject: "The drums that were to order Babbage’s Analytical Engine in 1835–1836, their replacement by punched cards in mid-1836, and the card sets and lever of July 1836: what the Scribbling Books state, dated models of each, and Lean proofs about the models, including a conditional universality theorem for the March 1836 drums",
   question: "Were the March 1836 drums universal without Model D, or with repetition counts from number cards only?",

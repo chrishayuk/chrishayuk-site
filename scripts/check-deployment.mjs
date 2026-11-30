@@ -38,7 +38,8 @@ assert.deepEqual([...home.body.matchAll(/data-scene="([^"]+)"/g)].map(match => m
 for (const path of ["/thread/machines", "/thread/cell80", "/thread/the-map", "/thread/agent-ecology", "/work/larql", "/work/vindex3", "/work/hause"]) assert.ok(home.body.includes(`href="${path}"`));
 const { notebookNotes, researchNotes } = await import('../lib/publication-index.ts');
 const { homeResultProgrammes, researchProgrammes, programmeHighlight, programmeInvitations } = await import('../lib/publication-index.ts');
-assert.equal(homeResultProgrammes.length, 4);
+assert.equal(homeResultProgrammes.length, 5);
+assert.ok(homeResultProgrammes.some(programme => programme.id === "analytical-engine"), "the Analytical Engine collection is a research programme");
 for (const programme of researchProgrammes) assert.ok(home.body.includes(`href="${programme.href}"`), `${programme.id}: programme entrance`);
 assert.equal((home.body.match(/class="mm-card-results"/g) || []).length, 1, "Favour has one visual feature");
 const homeSelected = homeResultProgrammes.filter(programme => ["machines", "agent-ecology"].includes(programme.id));
