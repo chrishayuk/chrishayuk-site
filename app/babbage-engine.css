@@ -1,6 +1,6 @@
 /* The Analytical Engine collection: the timeline, the next-card schematic,
    the ladder of power, the notes as doors. Four kinds of claim, four inks. */
-.engine-notebook{--engine-record:#5b4a2e;--engine-model:#1d4e89;--engine-proof:#1b6b3a;--engine-open:#8a5a00}
+.engine-notebook,.babbage-notebook{--engine-record:#5b4a2e;--engine-model:#1d4e89;--engine-proof:#1b6b3a;--engine-open:#8a5a00}
 .engine-kind{display:inline-block;font-size:9px;letter-spacing:.12em;padding:2px 6px;border:1px solid currentColor;vertical-align:1px;white-space:nowrap}
 .engine-kind-record{color:var(--engine-record)}
 .engine-kind-model{color:var(--engine-model)}

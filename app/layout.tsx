@@ -32,6 +32,7 @@ import "./algol-60-demo.css";
 import "./atlas-autocode-demo.css";
 import "./babbage-demo.css";
 import "./babbage-engine.css";
+import "./babbage-drums-visual.css";
 import "./absys-demo.css";
 import "./q-systems-demo.css";
 import "./attention-demo.css";

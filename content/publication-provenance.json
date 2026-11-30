@@ -3764,5 +3764,53 @@
         "note": "The transcription and the run. Every result in this note can be rerun on the interactive study or with cargo test in the repository."
       }
     ]
+  },
+  {
+    "id": "N-BABBAGE-DRUMS",
+    "version": "1.1",
+    "recordHash": "73591f7bbf8032115254b14b429856bf23328d2bfc39404e70cbc5bfd8fb8ed0",
+    "revision": {
+      "kind": "clarification",
+      "summary": "Visual re-edit, no change of result: every chapter opens with Babbage's page (crops of the Science Museum Group's scans, read by an AI agent, unchecked), the question it raises and something to try — the great drum turning through a repository run, the p 129 sizing to change, the five endings, where the input stands, the N/003 entries moved a year, No 5's card counts — then a shorter account and RECORD, MODEL, PROOF and OPEN strips that carry every condition of 1.0; independently fact-checked (19 findings applied)",
+      "previous": "1.0"
+    },
+    "sources": [
+      {
+        "title": "C. Babbage, Scribbling Book Vol. XIII (BAB/S/1/13), pp 138–141 (23–24 July 1835), and the history of the engine, images 86–90, the Babbage Papers, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110069630",
+        "note": "The great drum; “backs and recommences”; the gains of cards. Read in sources/notes/super-barrels-1834-1836.md and super-barrels-2-1835-1836.md."
+      },
+      {
+        "title": "C. Babbage, Scribbling Book Vol. II (BAB/S/1/02, 1835–1837), pp 5, 65, 120, 128–129, 146–150, 178–179, the Babbage Papers, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+        "note": "The drums of 1836, the sizing of p 129, the cards, the lever and the sets. Read in the three surveys and sources/notes/card-sets-july-1836.md."
+      },
+      {
+        "title": "C. Babbage, notations BAB/F/061x (26 July 1836), F/062x (marked “1”, read as No 1) and F/063x (29 July 1836), F/064x “No 5” (31 July 1836), the Babbage Papers, Science Museum Group",
+        "note": "Read in sources/notes/f061-063-july-1836.md and card-sets-july-1836.md. That F/064x is the “No 5 Not.n” of p 178 is this project’s identification, unchecked by a person."
+      },
+      {
+        "title": "C. Babbage, history sheets BAB/N/002 and N/003, and the general arrangements A/018–A/020, A/026, A/027, the Babbage Papers, Science Museum Group",
+        "note": "Read in sources/notes/n003-dating-check.md and general-arrangements-drums-1835-1836.md."
+      },
+      {
+        "title": "A. G. Bromley, “Difference and Analytical Engines”, in W. Aspray (ed.), Computing Before Computers, 1990, p 76",
+        "note": "The “super barrels”. Bromley 1987 and his 1980 reports were not read."
+      },
+      {
+        "title": "M. L. Minsky, Computation: Finite and Infinite Machines, Prentice-Hall, 1967",
+        "note": "Counter machines are universal. Cited, not formalised."
+      },
+      {
+        "title": "R. Rojas, “How to make Zuse’s Z3 a universal computer”, IEEE Annals of the History of Computing 20(3), 1998, pp 51–54",
+        "url": "https://doi.org/10.1109/85.707574",
+        "note": "The technique: one loop of arithmetic ended by an operation the machine cannot do."
+      },
+      {
+        "title": "chrishayuk/analytical-engine, commit aec7f6c",
+        "url": "https://github.com/chrishayuk/analytical-engine/tree/aec7f6c",
+        "note": "src/drum.rs, src/cardsets.rs, src/minsky.rs, control/drum/, control/cardsets/, formal/Babbage/ (Drum, DrumTrap, CardSets, Straight, LeverFixed, Tower, Trap), docs/super-barrels.md, docs/card-sets-1836.md, docs/priority-register.md (C8)."
+      }
+    ]
   }
 ]
