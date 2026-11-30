@@ -1,0 +1,75 @@
+/* "Before the Punched Card", re-edited: Babbage's page, the question, something to try, what can be established. */
+.dv-pages{display:grid;gap:14px;margin:4px 0 20px}
+.dv-page{margin:0}
+.dv-page img{display:block;width:auto;max-width:100%;height:auto;max-height:300px;border:1px solid var(--rule)}
+.dv-page figcaption{display:flex;flex-direction:column;gap:4px;margin-top:8px}
+.dv-page-words{font-size:15px;line-height:1.45;font-style:italic}
+.dv-page figcaption .record-voice{font-size:9px;opacity:.8}
+.dv-pages-note{font-size:9px;opacity:.7;margin:0}
+.dv-question{font-size:clamp(22px,2.6vw,30px);line-height:1.15;margin:8px 0 18px;max-width:28ch}
+.dv-question .record-voice{display:block;font-size:10px;margin-bottom:8px}
+.dv-strips{margin:18px 0 0;display:grid;gap:10px;border-top:1px solid var(--rule);padding-top:14px}
+.dv-strip{display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:baseline;font-size:14px;line-height:1.5}
+.dv-strip dt,.dv-strip dd{margin:0}
+.dv-strip .babbage-lean{white-space:normal;overflow-wrap:anywhere}
+.dv-note{font-size:13px;color:var(--muted);margin:10px 0 0}
+.dv-small{font-size:11px;fill:currentColor;opacity:.75;font-family:var(--mono,ui-monospace,monospace)}
+
+.dv-drum,.dv-studs,.dv-bars,.dv-ends,.dv-input,.dv-late{margin:8px 0 24px}
+.dv-drum>figcaption,.dv-studs>figcaption,.dv-bars>figcaption,.dv-ends>figcaption,.dv-input>figcaption,.dv-late>figcaption{font-size:10px;margin-bottom:8px}
+.dv-drum-svg,.dv-studs-svg,.dv-input-svg,.dv-late svg{display:block;width:100%;height:auto;max-width:640px}
+.dv-drum-end{fill:var(--paper,#f4efe0);stroke:currentColor;stroke-width:1.2}
+.dv-drum-body{stroke:currentColor;stroke-width:1.2;fill:none}
+.dv-stud-col rect{fill:currentColor;opacity:.55;transition:opacity .25s}
+.dv-stud-col.is-back rect{opacity:.12}
+.dv-stud-col.is-on rect{opacity:1;fill:#8a5a00}
+.dv-reader{stroke:#8a5a00;stroke-width:1.5;stroke-dasharray:3 3}
+.dv-step{font-size:14px;fill:currentColor;opacity:.55;font-family:var(--mono,ui-monospace,monospace)}
+.dv-step.is-on{opacity:1;font-weight:700}
+.dv-back{fill:none;stroke:currentColor;stroke-dasharray:4 4}
+.dv-drum-state,.dv-drum-out{font-size:15px;margin:6px 0}
+.dv-drum-state .record-voice,.dv-drum-out .record-voice{font-size:10px;margin-right:8px}
+@media (prefers-reduced-motion:reduce){.dv-stud-col rect{transition:none}}
+
+.dv-studs-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:8px}
+.dv-studs-controls label{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center}
+.dv-studs-controls .record-voice{grid-column:1/-1;font-size:9px}
+.dv-studs-controls input{width:100%}
+.dv-ring{fill:none;stroke:currentColor;stroke-width:3;stroke-dasharray:1 5;stroke-linecap:round}
+.dv-person path,.dv-person circle{fill:none;stroke:currentColor;stroke-width:1.5}
+.dv-spiral{fill:none;stroke:currentColor;stroke-width:1;opacity:.7}
+.dv-drum-outline{fill:none;stroke:currentColor;stroke-width:1.2}
+.dv-studs-sum{font-size:15px;margin:8px 0 0}
+
+.dv-bars ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.dv-bars li{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:4px 12px;align-items:center;font-size:13px}
+.dv-bar{display:block;background:currentColor;height:22px;min-width:28px;position:relative}
+.dv-bar strong{position:absolute;right:6px;top:2px;color:var(--paper,#f4efe0);font-size:13px}
+.dv-bar-note{grid-column:2;font-size:12px;color:var(--muted)}
+
+.dv-ends-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.dv-ends-row button{display:flex;flex-direction:column;align-items:flex-start;gap:6px;font:inherit;font-size:13px;text-align:left;padding:10px;border:1px solid var(--rule);background:none;color:inherit;cursor:pointer}
+.dv-ends-row button.is-on{border-color:currentColor;box-shadow:inset 0 0 0 1px currentColor}
+.dv-ends-row svg path{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.dv-ends-detail{border-left:2px solid currentColor;padding:4px 0 4px 14px;margin-top:12px;font-size:15px;line-height:1.5}
+.dv-ends-detail .record-voice{font-size:9px;margin:0 0 4px}
+.dv-ends-detail p{margin:0}
+
+.dv-box{fill:none;stroke:currentColor;stroke-width:1.2}
+.dv-col{fill:var(--paper,#f4efe0);stroke:currentColor;stroke-width:1}
+.dv-wheel{fill:none;stroke:currentColor;stroke-width:1.2}
+.dv-n{font-size:20px;font-style:italic;fill:#8a5a00;font-family:Georgia,serif}
+.dv-input-verdict{font-size:14px;line-height:1.5;margin:10px 0 0}
+.dv-input-verdict .babbage-lean{white-space:normal;overflow-wrap:anywhere}
+
+.dv-late-from{fill:none;stroke:currentColor}
+.dv-late-to{fill:currentColor}
+.dv-late-arrow{stroke:currentColor;stroke-width:1.2}
+.dv-late-arrow.is-probable{stroke-dasharray:4 4}
+.dv-late-label{font-size:11px}
+.dv-late-lead{stroke:currentColor;stroke-width:.6;opacity:.35;stroke-dasharray:2 3}
+
+@media (max-width:640px){.dv-strip{grid-template-columns:1fr;gap:4px}.dv-bars li{grid-template-columns:1fr}.dv-bar-note{grid-column:1}}
+.dv-bars li.is-times .dv-bar{background:none;border:1.5px dashed currentColor}
+.dv-bars li.is-times .dv-bar strong{color:currentColor}
+.dv-late-list{margin:8px 0 0;padding-left:18px;font-size:13px;line-height:1.45;display:grid;gap:3px}

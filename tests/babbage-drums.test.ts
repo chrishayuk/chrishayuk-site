@@ -169,3 +169,23 @@ test('wherever the conditional theorem is summarised, its assumptions go with it
  assert.match(r.abstract, /low-legibility/);
  assert.doesNotMatch(JSON.stringify(r), /Babbage (had|built) a universal computer/i);
 });
+
+test('the re-edited folios: every crop exists with its source, and every name links to its Lean file', async () => {
+ const { FOLIOS } = await import('../lib/babbage-drums-visual.ts');
+ const { DCROPS } = await import('../lib/babbage-drums-crops.ts');
+ const { existsSync } = await import('node:fs');
+ for (const [key, f] of Object.entries(FOLIOS)) {
+  assert.ok(f.question.endsWith('?'), key);
+  for (const c of f.crops) {
+   assert.ok(DCROPS[c], `${key}: no crop ${c}`);
+   assert.ok(existsSync(new URL(`../public${DCROPS[c].src}`, import.meta.url)), DCROPS[c].src);
+   assert.ok(DCROPS[c].shelfmark && DCROPS[c].shows && DCROPS[c].url, c);
+  }
+  for (const s of f.strips) for (const n of s.names ?? []) assert.ok(n in NAME_FILE, `${key}: ${n} has no Lean file`);
+ }
+ // the conditional result keeps its conditions wherever it is stated
+ const general = JSON.stringify(FOLIOS.general);
+ for (const w of ['Model D', 'store', 'unbounded', 'Minsky', 'not a claim that Babbage designed']) assert.ok(general.includes(w), w);
+ assert.match(JSON.stringify(FOLIOS.studs), /interpretation/);
+ assert.match(JSON.stringify(FOLIOS.july), /whole unbounded store/);
+});
