@@ -3724,5 +3724,45 @@
         "note": "src/drum.rs, src/cardsets.rs, src/minsky.rs, control/drum/, control/cardsets/, formal/Babbage/ (Drum, DrumTrap, CardSets, Straight, LeverFixed, Tower, Trap), docs/super-barrels.md, docs/card-sets-1836.md, docs/priority-register.md (C8)."
       }
     ]
+  },
+  {
+    "id": "N-BABBAGE",
+    "version": "1.0",
+    "recordHash": "e465a48b39eaa349c1fe9c5f3ef45255c5bf82ed9616ec106555414dcb07c6b4",
+    "revision": {
+      "kind": "initial",
+      "summary": "First publication after an independent review: the title says what the remark records (an order kept to avoid losing about ten turns of the hand, not a reordering); the remark placed under the table, not in a margin; the transcription stated as an AI agent's, unchecked by a person; the literature read brought up to date (Bromley 1982 read, 1990 searched; Bromley 2000 and Rojas 2021 not read), with Bromley credited for destructive reading; the later run of Series L (2624 of 2673 statements at f01dd61) and the strict run of operation 12; repository links pinned to f01dd61"
+    },
+    "sources": [
+      {
+        "title": "C. Babbage, “Notations of Calculation”, No. 1 (4 August 1837) and No. 2 (5 August 1837), BAB/L/001, the Babbage Papers, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000065",
+        "note": "Three images: the cover, the opened sheet with both tables, and the back with the definition of the complement. Read at full resolution from the Museum’s image service."
+      },
+      {
+        "title": "Notations of calculations for the Analytical Engine, BAB/L, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000020/notations-of-calculations-for-the-analytical-engine",
+        "note": "“27 sets of notations consisting of 36 sheets”, 1836–1840. The catalogue’s titles are Allan Bromley’s."
+      },
+      {
+        "title": "R. Rojas, “The first computer program”, arXiv:2303.13740, 2023; Communications of the ACM, 2024",
+        "url": "https://arxiv.org/abs/2303.13740",
+        "note": "A reading of BAB/L/001. Read in its arXiv version."
+      },
+      {
+        "title": "R. Rojas, “Die Computerprogramme von C. Babbage”, Informatik-Spektrum 40(3), 2017",
+        "url": "https://www.mi.fu-berlin.de/inf/groups/ag-ki/publications/Computerprogramme-Babbage/Computer-Programme-von-Babbage.pdf",
+        "note": "The programs of Series L, listed by date, and the rules of the engine they show: destructive reading, complements, separate operation and variable cards."
+      },
+      {
+        "title": "chrishayuk/analytical-engine, commit f01dd61",
+        "url": "https://github.com/chrishayuk/analytical-engine/tree/f01dd61",
+        "note": "The transcription, the engine, the checks, a tutorial, a language server, the editor extension and the playground."
+      },
+      {
+        "title": "Reconstruction, 25 November 2026",
+        "note": "The transcription and the run. Every result in this note can be rerun on the interactive study or with cargo test in the repository."
+      }
+    ]
   }
 ]
