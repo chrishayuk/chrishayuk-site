@@ -35,6 +35,7 @@ import "./babbage-engine.css";
 import "./babbage-drums-visual.css";
 import "./babbage-arithmetic-visual.css";
 import "./babbage-control-visual.css";
+import "./babbage-series-f-visual.css";
 import "./absys-demo.css";
 import "./q-systems-demo.css";
 import "./attention-demo.css";
