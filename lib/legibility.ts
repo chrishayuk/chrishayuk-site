@@ -301,6 +301,12 @@ export const publicationLegibility: Record<string, Legibility> = {
   searchTitle: "Can You Transplant a Relationship Inside a Transformer? Activation Patching on Invented Facts",
   description: "In small four-block Llama-shaped models, after the first block, a relation component from one person’s prompt added to another’s retrieves the second person’s birth city in 51% of pairs, and the first person’s in none, meeting its criterion in 4 of 9 models. An edited table’s city vector changes a stated capital in 90%.",
   concepts: ["activation patching", "causal intervention", "mechanistic interpretability", "factual recall", "residual stream", "attention heads", "knowledge editing", "Llama", "LARQL", "Q-LM"],
+ }, "N-ATTENTION-RECONSTRUCTION": {
+  subject: "How attention works, investigated with Q-LM, a small language model whose attention was built without starting from the transformer, learned from TinyStories and taken apart stage by stage, with induction heads in GPT-2 small for comparison",
+  question: "Why doesn’t finding the relevant word guarantee using it?",
+  searchTitle: "Rebuilding Attention to Understand How It Works: Finding Is Not Reading",
+  description: "A small model’s attention, learned from children’s stories, learned where to look. Asked to recall a name it had clearly found, it couldn’t, even when made to look in exactly the right place. An investigation of how attention works, with GPT-2’s induction heads beside it.",
+  concepts: ["attention", "Q-LM", "language models", "transformers", "TinyStories", "induction heads", "GPT-2", "activation patching", "mechanistic interpretability", "LARQL"],
  }, "N-Q-SYSTEMS-POSSIBILITIES": {
   subject: "The Q-systems of Alain Colmerauer’s report of 1970, measured on graphs built to test them: what a phase costs on many strings at once, what its second phase loses, and two variants of the machine kept apart from the historical one",
   question: "Did any later Q-system merge equal arrows?",

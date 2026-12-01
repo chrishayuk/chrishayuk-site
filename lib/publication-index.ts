@@ -31,7 +31,7 @@ export const programmes = [
     threads: [cell80Thread], extra: [], continuation: undefined },
   { id: "learned-systems", title: "Learned systems", question: "How does a model find what it knows?",
     description: "Look inside a model’s memory. Trace how it builds an answer—and test what changes it.", href: mapThread.path,
-    threads: [mapThread], extra: ["N-CONTEXT", "N-OPERATOR", "N-Q-LM-SCALE", "N-Q-LM-TRANSPLANT"], continuation: undefined },
+    threads: [mapThread], extra: ["N-CONTEXT", "N-OPERATOR", "N-Q-LM-SCALE", "N-Q-LM-TRANSPLANT", "N-ATTENTION-RECONSTRUCTION"], continuation: undefined },
   { id: "analytical-engine", title: "Analytical Engine", question: "How did programmable computation evolve, 1834–1843?",
     description: "Charles Babbage’s Analytical Engine, from the manuscripts: the drums and cards that ordered it, the mill that did its arithmetic, the programs written for it, and what each dated design could compute, with the models to run and the proofs to check.", href: BABBAGE_ENGINE_PATH,
     threads: [], extra: ["N-BABBAGE-ENGINE", "N-BABBAGE", "N-BABBAGE-CONTROL", "N-BABBAGE-NOTE-G", "N-BABBAGE-SERIES-F", "N-BABBAGE-MILL", "N-BABBAGE-ARITHMETIC", "N-BABBAGE-201", "N-BABBAGE-DRUMS"], continuation: undefined },
