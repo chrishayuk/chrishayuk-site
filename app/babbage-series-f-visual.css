@@ -1,0 +1,31 @@
+/* "Babbage's 1836 Mechanical Notation", re-edited: platforms, two readings of one sheet, and the score. */
+.sf-platforms,.sf-readings,.sf-score{margin:8px 0 24px}
+.sf-platforms>figcaption,.sf-readings>figcaption,.sf-score>figcaption{font-size:10px;margin-bottom:10px}
+.sf-platforms svg{width:100%;max-width:560px;height:auto;display:block}
+.sf-zero{stroke:currentColor;stroke-width:1}
+.sf-plat{cursor:pointer}
+.sf-plat rect{fill:var(--rule,#c9bfa8)}
+.sf-plat.is-on rect{fill:var(--engine-model,#1d4e89)}
+.sf-plat text{font-family:var(--mono,ui-monospace,monospace);font-size:11px;fill:currentColor}
+.sf-plat .sf-plat-fig{font-size:9px}
+.sf-plat:focus{outline:none}.sf-plat:focus-visible rect{stroke:currentColor;stroke-width:2}
+.sf-grid-wrap{overflow-x:auto;margin:10px 0}
+.sf-grid{border-collapse:collapse;font-size:13px;min-width:420px}
+.sf-grid th,.sf-grid td{border:1px solid var(--rule);padding:4px 8px;text-align:left;vertical-align:top}
+.sf-grid thead th{font-size:9px}
+.sf-grid tbody th{font-family:var(--mono,ui-monospace,monospace);font-weight:400;white-space:nowrap}
+.sf-grid td span{display:block;font-family:var(--mono,ui-monospace,monospace)}
+.sf-label{font-size:11px;color:var(--muted)}
+.sf-pred{font-size:14px}
+.sf-seen{font-size:11px}
+.sf-grid td.sf-hit{background:color-mix(in srgb,var(--engine-model,#1d4e89) 12%,transparent)}
+.sf-grid td.sf-miss{background:color-mix(in srgb,var(--engine-open,#8a5a00) 22%,transparent);box-shadow:inset 3px 0 0 var(--engine-open,#8a5a00)}
+.sf-score-rows{margin:12px 0;display:grid;gap:8px}
+.sf-score-rows>div{display:grid;grid-template-columns:200px 1fr;gap:12px;align-items:center}
+.sf-score-rows dt .record-voice{font-size:10px}
+.sf-score-rows dd{margin:0;display:flex;gap:10px;align-items:center;font-family:var(--mono,ui-monospace,monospace)}
+.sf-bar{flex:1;max-width:320px;height:12px;border:1px solid var(--rule);display:block}
+.sf-bar span{display:block;height:100%;background:var(--engine-model,#1d4e89)}
+.sf-design{list-style:none;margin:6px 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px}
+.sf-design .record-voice{font-size:9px;margin-right:4px}
+@media (max-width:640px){.sf-score-rows>div{grid-template-columns:1fr}}

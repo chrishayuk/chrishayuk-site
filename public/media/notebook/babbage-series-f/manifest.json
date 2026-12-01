@@ -1,0 +1,121 @@
+[
+ {
+  "file": "1836-01-05-f013-twelve-platforms.jpg",
+  "width": 1600,
+  "height": 313,
+  "moment": "5 Jan 1836",
+  "shelfmark": "BAB/F/013, Table multiplication, 5 January 1836 (image 259), the heads of columns t31–t42",
+  "zoom_path": "216/259/Babbage_Papers__Table_Multiplication_1836_Jan_5.ptif",
+  "region": [
+   6100,
+   280,
+   2450,
+   480
+  ],
+  "rotated_180": false,
+  "what_it_shows": "Under a brace titled “Platforms”: “{Long time}” over N.o 1–2, “Short time” over the middle, “}{Long time}” over N.o 11–12; then “N.o 1” to “N.o 12”, and in the row beneath, the signed figures +1.1, +.6, +1.1, +.6, +.4, +.2, −.2, −.4, −.6, −1.1, −.6, −1.1. At the left edge the end of a “Lock” head; at the right, the start of “Bolt to platforms”.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000497"
+ },
+ {
+  "file": "1835-12-vol2-p42-lock-to-platforms.jpg",
+  "width": 1600,
+  "height": 1563,
+  "moment": "Dec 1835 (between 21 and 23 Dec)",
+  "shelfmark": "Scribbling Book Vol. II (BAB/S/1/02), p 42 (image 22), between 21 and 23 December 1835",
+  "zoom_path": "322/978/Scribbling_Book_Volume_II__1835_November_1837_February.ptif",
+  "region": [
+   380,
+   80,
+   2150,
+   2100
+  ],
+  "rotated_180": false,
+  "what_it_shows": "“For Mult.n ~~on~~ ⟨of A⟩ N.o [blotted figure] Mill / Receive from table / Lock — centre pinion ⟨to N.o 3⟩ — carr. pin.s — on platform N.o 1” [pencil, faint, at left: “Add to [?product]”] / “For Stepping up / Lock — ~~plat~~ Step. Ax. [?S] to Pl. 3 — Ad. Ax. to [?Pl. 5, overwritten] / Unlock — Cen. Pin from Pl. [figure struck or overwritten] Pl. 3 / Product is now on A 2 ⟨but⟩ on a cage higher / A1 is to rec. another from table / Lock — the 2 centre pin.ns to Pl. [?4, written over another figure] — Carr. pins to N.o 2 / For Step up from N.o 2 to N.o 1 / Lock — Step. Ax. [?S] to Pl. 4 — A2 to Pl. 6 / Unlock — the 2 cent. pinion from P[?l]. 2”. “23 Dec” at the foot, beside a sketch; sketches of a wheel at the top left.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323/scribbling-book-volume-ii"
+ },
+ {
+  "file": "1836-02-04-a029-bolting-to-platforms.jpg",
+  "width": 1600,
+  "height": 364,
+  "moment": "4 Feb 1836",
+  "shelfmark": "BAB/A/029, plan of the mill, 4 February 1836: the title",
+  "zoom_path": "212/677/Method_of_bolting_to_platforms_for_vertical_motion_of_Axes.ptif",
+  "region": [
+   3500,
+   6000,
+   2200,
+   500
+  ],
+  "rotated_180": false,
+  "what_it_shows": "“Method of bolting to platforms for vertical motion / of Axes. 4 Feb.y 1836.” A plan of the mill is above the title, outside the crop; the whole sheet has not been read at full resolution.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000163"
+ },
+ {
+  "file": "1836-01-13-f021-band1-left.jpg",
+  "width": 1600,
+  "height": 200,
+  "moment": "13 Jan 1836",
+  "shelfmark": "BAB/F/021, Division without table, sheet 1 of 4, 13 January 1836 (image 280), band 1, the columns from the row numbers to g1",
+  "zoom_path": "216/280/Babbage_Papers__Division_without_Table_1836_Jan_13.ptif",
+  "region": [
+   240,
+   880,
+   2160,
+   270
+  ],
+  "rotated_180": false,
+  "what_it_shows": "Band 1, rows 1/3, 2/3 and 1: “B 5” ↑ .4 (Axis A Ver), “B 3” ↑ 1.1 (″P), “B.4” ↑ .6 (ap), “B 4” ↑ .6 (g). pp and g1 are empty. The column heads are above the crop.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505"
+ },
+ {
+  "file": "1836-01-13-f021-band2-left.jpg",
+  "width": 1600,
+  "height": 207,
+  "moment": "13 Jan 1836",
+  "shelfmark": "BAB/F/021, Division without table, sheet 1 of 4, 13 January 1836 (image 280), band 2, the same columns",
+  "zoom_path": "216/280/Babbage_Papers__Division_without_Table_1836_Jan_13.ptif",
+  "region": [
+   240,
+   2570,
+   2160,
+   280
+  ],
+  "rotated_180": false,
+  "what_it_shows": "Band 2: “U5 B6” ↑ .2 (Axis A Ver); “U 3” over ″P, with no arrow; “B 4” ↑ .6 (pp); ↑ .6 in ap, with no label; “U 4” over g, with no arrow; “B 3” ↑ 1.1 (g1).",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505"
+ },
+ {
+  "file": "1836-01-13-f021-band1-right.jpg",
+  "width": 1240,
+  "height": 270,
+  "moment": "13 Jan 1836",
+  "shelfmark": "BAB/F/021, Division without table, sheet 1 of 4, 13 January 1836 (image 280), band 1, the columns ′P to T2 (shown at full resolution)",
+  "zoom_path": "216/280/Babbage_Papers__Division_without_Table_1836_Jan_13.ptif",
+  "region": [
+   4280,
+   880,
+   1240,
+   270
+  ],
+  "rotated_180": false,
+  "what_it_shows": "Band 1, row 1: “B 3” ↑ 1.1 (′P), “B 1” ↑ 1.1 (′g), and “B” with no number ↑ .45 (T2). ′p′p, Carriage b, ′g1 and O2 are empty.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505"
+ },
+ {
+  "file": "1836-01-13-f021-band2-right.jpg",
+  "width": 1240,
+  "height": 280,
+  "moment": "13 Jan 1836",
+  "shelfmark": "BAB/F/021, Division without table, sheet 1 of 4, 13 January 1836 (image 280), band 2, the same columns (shown at full resolution)",
+  "zoom_path": "216/280/Babbage_Papers__Division_without_Table_1836_Jan_13.ptif",
+  "region": [
+   4280,
+   2570,
+   1240,
+   280
+  ],
+  "rotated_180": false,
+  "what_it_shows": "Band 2, row 1: ↑ 1.1 (′P), ↑ 1.1 (′g) and ↑ .45 (T2), none of them labelled in this band. At the top, the double-headed down arrows that end band 1 in ′g and T2.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505"
+ }
+]
