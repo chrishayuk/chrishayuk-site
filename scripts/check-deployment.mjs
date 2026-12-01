@@ -311,6 +311,13 @@ for (const [slug, doc] of [["from-q-systems-to-q-lm","results-qlm-arch-001.md"],
  assert.equal(page.status,200,slug);
  assert.ok(page.body.includes(`https://github.com/chrishayuk/q-lm/blob/main/docs/${doc}`), `${slug} cites ${doc}`);
 }
+// Attention, with Q-LM as the instrument: the note cites the public results and links to the study page.
+{
+ const page=await request("/notebook/it-knew-where-to-look-but-not-what-to-read");
+ assert.equal(page.status,200,"the attention note");
+ assert.ok(page.body.includes("https://github.com/chrishayuk/q-lm/blob/main/docs/results/name-recall-002.md"), "the attention note cites NAME-RECALL-002");
+ assert.ok(page.body.includes('href="/demos/attention"'), "the attention note links to the study page");
+}
 // Laning and Zierler: the playground and its assets, and the note links to it.
 const lz=await request("/demos/laning-zierler");
 assert.equal(lz.status,200);
