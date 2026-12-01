@@ -87,7 +87,7 @@ export const attentionReconstructionRecord: PublicationRecord = {
     ] },
     { kind: "refusal", title: "WHAT THIS DOES NOT SHOW", lines: [
       "The model is an instrument for understanding attention, not an attempt to reproduce every design decision of a transformer, and not a competitive language model.",
-      "Every figure is a development result; confirm5 is sealed.",
+      "Every figure is a development result. A held-back confirmation set of sentences has not been used yet, so nothing here is confirmed on it.",
       "These are judgements by models, not people. Every model is sentence-level.",
       "It does not show whether the name’s identity is missing from its static word vector, or present but poorly decoded.",
       "Nothing here shows that more than one operation or layer is necessary.",
