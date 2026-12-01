@@ -3812,5 +3812,42 @@
         "note": "src/drum.rs, src/cardsets.rs, src/minsky.rs, control/drum/, control/cardsets/, formal/Babbage/ (Drum, DrumTrap, CardSets, Straight, LeverFixed, Tower, Trap), docs/super-barrels.md, docs/card-sets-1836.md, docs/priority-register.md (C8)."
       }
     ]
+  },
+  {
+    "id": "N-BABBAGE-ARITHMETIC",
+    "version": "1.1",
+    "recordHash": "fedba9c07bc582dbed41bb7703ca58f78f6d1a02e135ed669ab74ae3071ea028",
+    "revision": {
+      "kind": "clarification",
+      "summary": "Visual re-edit, no change of result: every chapter opens with Babbage's page (14 crops of the Science Museum Group's scans, 10 of them new, read by an AI agent, unchecked), the question it raises and something to try — the three charts of the week checked afterwards, the nine rows of teeth and carriage, the division and root charts state by state beside the reconstructed run under each of three ways to stop a figure, H-OD against all twelve subtractions and on any two numbers, and a ladder from wheels to the mill saying what each result rests on — then a shorter account and RECORD, MODEL, PROOF and OPEN strips that carry every condition of 1.0; independently fact-checked (12 findings applied)",
+      "previous": "1.0"
+    },
+    "sources": [
+      {
+        "title": "Babbage Papers, BAB/F/018–020: Multiplication without table, 11 January 1836, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+        "note": "Read from the Science Museum Group’s images at full resolution."
+      },
+      {
+        "title": "Babbage Papers, BAB/F/021–029: Division without table, 13 January 1836, and Square root, 15 January 1836, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505",
+        "note": "The link is to F/021, sheet 1 of 4 of division."
+      },
+      {
+        "title": "Babbage Papers, Scribbling Book Vol. XIII (BAB/S/1/13), Sketch of the history of the new calculating engine, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110069630",
+        "note": "History images 89–94: the 1834 feelers (image 91), the comparison of two numbers of 7 March 1835 (p 22), foreseeing carriage (image 92); pp 30–31, “History of contrivances for Division”, 13 March 1835. Read in sources/notes/carriage-drawings-and-chart-method-1834-1836.md and carriage-drawings-2-1834-1835.md."
+      },
+      {
+        "title": "Babbage Papers, Scribbling Book Vol. II (BAB/S/1/02, 1835–1837), Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+        "note": "pp. 14–15 (30 Nov 1835) and 46–47 (31 Dec 1835): division by subtracting until a running up; p. 50 (1 Jan 1836): a subtraction written “without Car.” with its pending carriages 11110."
+      },
+      {
+        "title": "C. Hay, analytical-engine (GitHub)",
+        "url": "https://github.com/chrishayuk/analytical-engine",
+        "note": "The controllers, checks, proofs and results."
+      }
+    ]
   }
 ]
