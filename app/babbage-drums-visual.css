@@ -2,6 +2,7 @@
 .dv-pages{display:grid;gap:14px;margin:4px 0 20px}
 .dv-page{margin:0}
 .dv-page img{display:block;width:auto;max-width:100%;height:auto;max-height:300px;border:1px solid var(--rule)}
+.dv-page.is-tall img{max-height:720px}
 .dv-page figcaption{display:flex;flex-direction:column;gap:4px;margin-top:8px}
 .dv-page-words{font-size:15px;line-height:1.45;font-style:italic}
 .dv-page figcaption .record-voice{font-size:9px;opacity:.8}

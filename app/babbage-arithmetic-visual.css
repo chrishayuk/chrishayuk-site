@@ -1,0 +1,63 @@
+/* "Reconstructing Babbage's 1836 Arithmetic Processor", re-edited: wheels to turn beside Babbage's pages. */
+.av-week,.av-prims,.av-run,.av-twelve,.av-hod,.av-ways,.av-ladder{margin:8px 0 24px}
+.av-week>figcaption,.av-prims>figcaption,.av-run>figcaption,.av-twelve>figcaption,.av-hod>figcaption,.av-ways>figcaption,.av-ladder>figcaption{font-size:10px;margin-bottom:10px}
+.av-week-card{margin-top:14px}
+.av-week-card dl{margin:0;display:grid;gap:8px}
+.av-week-card dl div{display:grid;grid-template-columns:130px 1fr;gap:10px;align-items:baseline;font-size:15px}
+.av-week-card dt{font-size:9px;margin:0}
+.av-week-card dd{margin:0}
+
+.av-wheels{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:10px 0}
+.av-wheels-label{font-size:9px;min-width:150px}
+.av-cages{display:inline-flex;gap:4px}
+.av-cage{position:relative;display:inline-flex;align-items:center;justify-content:center;width:34px;height:42px;border:1px solid currentColor;border-radius:4px;font-family:var(--mono,ui-monospace,monospace);font-size:20px;background:var(--paper,#f4efe0)}
+.av-cage i{position:absolute;top:1px;right:4px;font-style:normal;font-size:14px;color:var(--engine-open,#8a5a00)}
+.av-cage.is-warn{border-color:var(--engine-open,#8a5a00)}
+.av-cage.is-mark{box-shadow:0 0 0 3px var(--engine-open,#8a5a00)}
+.av-cage.is-diff{background:#f3d9d0}
+.av-wheels-chart .av-cage{border-style:dashed;color:var(--engine-record,#5b4a2e)}
+.av-wheels-run .av-cage{color:var(--engine-model,#1d4e89)}
+
+.av-controls{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:12px 0}
+.av-controls label{display:flex;gap:10px;align-items:center}
+.av-controls .record-voice{font-size:10px}
+.av-controls button{font:inherit;font-size:11px;letter-spacing:.08em;padding:8px 14px;border:1px solid currentColor;background:none;color:inherit;cursor:pointer}
+.av-controls button:disabled{opacity:.45;cursor:default}
+.av-verdict{font-size:15px;line-height:1.5;margin:8px 0;min-height:3em}
+.av-toggles{display:grid;gap:8px}
+.av-strip{list-style:none;margin:14px 0 6px;padding:0;display:flex;flex-wrap:wrap;gap:4px}
+.av-strip button{font:inherit;font-size:12px;width:34px;height:30px;border:1px solid var(--rule);background:none;color:inherit;cursor:pointer}
+.av-strip button.is-hit{border-color:currentColor}
+.av-strip button.is-over{border-style:dashed;border-color:var(--engine-open,#8a5a00)}
+.av-strip button.is-on{border:2px solid currentColor;font-weight:700;box-shadow:inset 0 -3px 0 currentColor}
+.av-what{font-size:17px;margin:8px 0 4px}
+.av-what .record-voice{display:block;font-size:10px;margin-bottom:4px}
+.av-miss{font-size:14px;color:var(--muted);margin:10px 0}
+.av-prevented{font-size:14px;line-height:1.6;margin:8px 0}
+.av-score{font-size:14px}
+.av-twelve tr.is-over td{color:var(--engine-open,#8a5a00)}
+
+.av-ways-op{margin:10px 0 16px}
+.av-ways-op>.record-voice{font-size:9px;margin:0 0 6px}
+.av-bar{display:grid;grid-template-columns:190px minmax(80px,1fr) 28px;gap:4px 12px;align-items:center;font-size:13px;margin:4px 0}
+.av-bar-track{height:12px;border:1px solid var(--rule)}
+.av-bar-fill{display:block;height:100%;background:var(--engine-model,#1d4e89)}
+.av-bar-note{grid-column:2/-1;font-size:11px;color:var(--muted)}
+
+.av-rungs{list-style:none;margin:0;padding:0;display:grid;gap:6px;border-left:2px solid currentColor}
+.av-rungs button{display:grid;grid-template-columns:130px 1fr;gap:12px;width:100%;text-align:left;font:inherit;font-size:14px;padding:8px 12px;border:0;border-bottom:1px solid var(--rule);background:none;color:inherit;cursor:pointer}
+.av-rungs button .record-voice{font-size:9px}
+.av-rungs button.is-on{background:var(--paper,#f4efe0);box-shadow:inset 3px 0 0 currentColor}
+.av-rung-proved .record-voice{color:var(--engine-proof,#1b6b3a)}
+.av-rung-provedifhod .record-voice{color:var(--engine-proof,#1b6b3a)}
+.av-rung-notchecked .record-voice,.av-rung-open .record-voice{color:var(--engine-open,#8a5a00)}
+
+@media (max-width:640px){
+  .av-week-card dl div{grid-template-columns:1fr;gap:2px}
+  .av-cage{width:28px;height:36px;font-size:17px}
+  .av-wheels-label{min-width:0;width:100%}
+  .av-bar{grid-template-columns:1fr 28px}
+  .av-bar-track{grid-column:1/2}
+  .av-bar-label{grid-column:1/-1}
+  .av-rungs button{grid-template-columns:1fr;gap:2px}
+}

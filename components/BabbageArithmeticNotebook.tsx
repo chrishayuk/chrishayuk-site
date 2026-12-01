@@ -1,36 +1,48 @@
+import type { ReactNode } from "react";
 import type { PublicationRecord } from "@/lib/types";
 import { StudyMeasures } from "@chrishayuk/hause/components/exhibition/Study";
 import { NotebookEntry } from "./NotebookEntry";
 import { Acts } from "./Acts";
 import { BabbageArithmeticMill } from "./BabbageArithmeticMill";
+import { Pages, Question, Strips } from "./BabbageDrumsVisual";
+import { ChartBesideRun, ChartWeek, Primitives, ProofLadder, TryHOD, TwelveSubtractions, WaysScored } from "./BabbageArithmeticVisual";
+import { FOLIOS, LEAN_HREFS } from "@/lib/babbage-arithmetic-visual";
+import { ACROPS } from "@/lib/babbage-arithmetic-crops";
 
-/** The note: Babbage's three January 1836 operations on one set of primitives, with the mill to run. */
+/** The condition, attached wherever the division and root results are summarised. */
+function Conditional() {
+  return <aside className="drum-conditional" aria-label="The condition on the division and square root results">
+    <p className="record-voice">CORRECT FOR THE MODELS · DIVISION AND ROOT CONDITIONAL ON H-OD</p>
+    <p>The arithmetic is proved for Lean models of the controllers: multiplication within capacity; division and square root <strong>if</strong> the overshoot is decided by H-OD, this project’s rule, not a reading of any source. Whether Babbage’s mill of January 1836 decided overshoots this way, or at all before the borrows, is not known.</p>
+    <p className="record-voice">THE MANUSCRIPT READINGS ARE AN AI AGENT’S, UNCHECKED BY A PERSON.</p>
+  </aside>;
+}
+
+/** The note, re-edited: on every folio, what Babbage wrote, the question it raises, something to try, then what can be established. */
 export function BabbageArithmeticNotebook({ record }: { record: PublicationRecord }) {
   const act = (index: number) => <Acts acts={[record.body[index]]} anchored offset={index} staticRefusals/>;
-  return <NotebookEntry record={record} className="babbage-notebook" chapters={[
-    { label: "Three charts in one week", children: <>{act(0)}</> },
-    { label: "A few primitives", kind: "evidence", children: <>{act(1)}</> },
-    { label: "One loop for division and square root", kind: "evidence", children: <>
-      {act(2)}
+  const page = (key: string, i: number, tryIt?: ReactNode) => <>
+    <Pages keys={FOLIOS[key].crops} crops={ACROPS}/>
+    <Question text={FOLIOS[key].question}/>
+    {tryIt}
+    {act(i)}
+    <Strips folio={FOLIOS[key]} lean={LEAN_HREFS}/>
+  </>;
+  return <NotebookEntry record={record} className="babbage-notebook" introduction={<Conditional/>} chapters={[
+    { label: "Three charts in one week", kind: "operate", children: page("charts", 0, <ChartWeek/>) },
+    { label: "A few primitives", kind: "operate", children: page("primitives", 1, <Primitives/>) },
+    { label: "One loop for division and square root", kind: "operate", children: page("loop", 2, <>
+      <ChartBesideRun/>
       <StudyMeasures label="THE SHARED LOOP AGAINST THE CHARTS" items={[
         { label: "DIVISION, F/021–024", value: "11 / 11", detail: "States compared through the last restore; the twelfth band, a final step, is not compared." },
         { label: "SQUARE ROOT, F/026–029", value: "11 / 11", detail: "Scored states." },
         { label: "RANDOM OPERANDS", value: "3,000 / 3,000", detail: "Checked afterwards; seed 1836." },
         { label: "SUPPLIED", value: "FIGURES, ALIGNMENT", detail: "The digit counting is not rebuilt." },
       ]} note="A computational hypothesis, written knowing the charts."/>
-    </> },
-    { label: "“Carriage prevented”", kind: "evidence", children: <>{act(3)}</> },
-    { label: "Three ways to stop a figure", kind: "operate", children: <>
-      {act(4)}
-      <StudyMeasures label="WHICH STRATEGY WRITES THE DIVISION CHART’S STATES?" items={[
-        { label: "CARRIAGE PREVENTED", value: "11 / 11" },
-        { label: "SUBTRACT AND RESTORE", value: "8 / 11", detail: "Leaves tens’ complements (95189) where the chart writes 06189." },
-        { label: "COMPARE FIRST", value: "5 / 11", detail: "Never makes the failed subtraction." },
-        { label: "TRIAL ON A SUBSIDIARY AXIS", value: "NOT MODELLED", detail: "Babbage’s method 3, 13 March 1835." },
-      ]} note="All three are correct on 3,000 random operands when equal numbers are subtracted; they differ in the states they write."/>
-      <BabbageArithmeticMill/>
-    </> },
-    { label: "What is proved", kind: "evidence", children: <>{act(5)}</> },
+    </>) },
+    { label: "“Carriage prevented”", kind: "operate", children: page("prevented", 3, <><TwelveSubtractions/><TryHOD/></>) },
+    { label: "Three ways to stop a figure", kind: "operate", children: page("ways", 4, <><WaysScored/><BabbageArithmeticMill/></>) },
+    { label: "What is proved", kind: "evidence", children: page("proved", 5, <><Conditional/><ProofLadder/></>) },
     { label: "Correctness is not implementation", children: <>{act(6)}{act(7)}</> },
     { label: "What this does not show", children: <>{act(8)}{act(9)}</> },
   ]}/>;

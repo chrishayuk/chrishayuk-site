@@ -1,0 +1,162 @@
+[
+ {
+  "file": "1834-history-feelers-try-first-figures.jpg",
+  "width": 1600,
+  "height": 887,
+  "moment": "Nov–Dec 1834 (written 1836)",
+  "shelfmark": "Scribbling Book Vol. XIII (BAB/S/1/13), \"Sketch of the history\", image 91, left page (stored upside down)",
+  "zoom_path": "229/52/Babbage_Papers_S19__Scribbling_Book_Volume_XIII.ptif",
+  "region": [
+   2440,
+   513,
+   2400,
+   1330
+  ],
+  "what_it_shows": "Region is in stored pixels; the crop is turned 180° to read. \"During the time M.r Jarvis was drawing / plan dated 27 Nov. I was occupied / in designing a plan for long Div.n / 1st I proposed that feelers should try the / 1st fig.[?s] both of Div.r and dividend if the former / were smallest subtract and proceed as / before if the latter advance one fig to / the right and proceed as before / If the 1st fig.[?s] of each are equal feel / the 2nd and so on untill an inequality / take place — and then as before / at each sub.n register one for the quotie[nt]\" (the last word runs into the gutter). The paragraph above (\"These were put together in a plan … dated 27 Nov.ber\", \"29 Dec Drawing of fig. axis and cages\", the note on reduction to zero) and the one below (\"Multiplication was previously decided on …\") are outside the crop; the tops of the letters of the line below show at the foot. The history is a retrospect written in 1836.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110069630/scribbling-book-volume-xiii-sketch-of-the-history-of-the-new-calculating-engine"
+ },
+ {
+  "file": "1835-03-13-feelers-ten-subtractions-instead-of-one.jpg",
+  "width": 1600,
+  "height": 334,
+  "moment": "13 Mar 1835 (written by)",
+  "shelfmark": "Scribbling Book Vol. XIII (BAB/S/1/13), p 30 (image 17), method 2",
+  "zoom_path": "228/978/Babbage_Papers_S19__Scribbling_Book_Volume_XIII.ptif",
+  "region": [
+   80,
+   480,
+   2350,
+   490
+  ],
+  "what_it_shows": "[margin] \"2\" \"Always lower feelers ⟨when?⟩ with 1[?st] fig of Divisor and / 1 fig of dividend are equal / This was contrived but caused much / loss of time by making in many cases / 10 subtr.ns instead of one\". \"when?\" is interlined in pencil above \"with\". The tails of method 1 show at the top edge and the top of method 3 (\"Subsidiary Axis introduced …\") at the foot. The heading \"History of contrivances for Division\" is above this crop (see the babbage-engine crop of the head of p 30); the date 13 March 1835 is at the foot of p 31.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110069630/scribbling-book-volume-xiii-sketch-of-the-history-of-the-new-calculating-engine"
+ },
+ {
+  "file": "1835-03-13-two-or-three-divisions-together.jpg",
+  "width": 1600,
+  "height": 284,
+  "moment": "13 Mar 1835",
+  "shelfmark": "Scribbling Book Vol. XIII (BAB/S/1/13), p 31 (image 17), end of method 5",
+  "zoom_path": "228/978/Babbage_Papers_S19__Scribbling_Book_Volume_XIII.ptif",
+  "region": [
+   2480,
+   440,
+   2420,
+   430
+  ],
+  "what_it_shows": "\"This only require the axes a and A / and the quotient and register Axis and only / two carriage therefore two divisions / or even three might be carried on together   13 March 1835\". The top line is slightly cut at the top edge, with the tail of \"mult. pinion\" from the line above. At the foot, cut: the start of the later note \"25 March. It is observed that …\" [the rest outside the crop]. The beginning of method 5 (\"The change through zero was now applied …\", \"running up of 999 …\") is at the foot of p 30 and the top of p 31, outside the crop.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110069630/scribbling-book-volume-xiii-sketch-of-the-history-of-the-new-calculating-engine"
+ },
+ {
+  "file": "1835-11-30-subtract-until-running-up-add-complement.jpg",
+  "width": 1600,
+  "height": 350,
+  "moment": "30 Nov 1835",
+  "shelfmark": "Scribbling Book Vol. II (BAB/S/1/02), p 15 (image 8)",
+  "zoom_path": "322/964/Scribbling_Book_Volume_II__1835_November_1837_February.ptif",
+  "region": [
+   2380,
+   1740,
+   2420,
+   530
+  ],
+  "what_it_shows": "\"In the simplest mode of dividing / Step up both to top this takes [?½] · 30 − q turns / subtr ⟨one from other⟩ and register ditto ditto untill a run[?up] / -ning up when add complement / sum of digits in quotient + 2\". A curved line brackets the paragraph at the left; \"one from other\" is interlined above \"and\". At the end of the third line a small mark under \"run\" may be \"up\" or a flourish [?]; the word continues on the next line as \"-ning\". At the far left, a struck pencil mark and part of an unrelated fraction \"2r(x−r²) / 3r²+x\" (cut at the left edge). The date \"30 Nov. 1835\" is at the top of p 14, outside the crop; the time count for division by table (\"Step up Div.nd to top …\") is above the crop.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323/scribbling-book-volume-ii"
+ },
+ {
+  "file": "1836-01-01-subtraction-without-carriage-11110.jpg",
+  "width": 1600,
+  "height": 622,
+  "moment": "1 Jan 1836",
+  "shelfmark": "Scribbling Book Vol. II (BAB/S/1/02), p 50 (image 26)",
+  "zoom_path": "322/982/Scribbling_Book_Volume_II__1835_November_1837_February.ptif",
+  "region": [
+   280,
+   60,
+   1980,
+   770
+  ],
+  "what_it_shows": "Left: \"1 Jan 18[?3]6\" (the 6 heavy, written over another figure [?5]) / \"with Carr.\" / \"00235\" / \"99765\", with a curved stroke from \"with\" round to \"00002935\" below; at the far left \"0000 / 8175)\"; under it \"00008174 / 00008175\" (the second cut at the foot). Right: \"without Car.\" (\"thout\" underlined) / \"00235\" / \"00875\" (the 5 inked heavily) / \"11110\" (the first 1 heavy) / rule / \"99765\" / \"00235\". At the right edge, parts of a division: \"52)\", \"15\", \"20/52\" and \"5/13\" [?]. The rest of the left column (\"Rem.\", \"99999999 / 00002935 / 99997064 without\") and the series for tan below are outside the crop.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323/scribbling-book-volume-ii"
+ },
+ {
+  "file": "1836-01-13-divide-9889-by-49-cover.jpg",
+  "width": 1200,
+  "height": 750,
+  "moment": "13 Jan 1836",
+  "shelfmark": "BAB/F/021, cover (Division without Table, sheet 1 of 4)",
+  "zoom_path": "216/279/Babbage_Papers__Division_without_Table_1836_Jan_13.ptif",
+  "region": [
+   2100,
+   1150,
+   1200,
+   750
+  ],
+  "what_it_shows": "\"Division / without Table / 13 Jan 1836 / Divide 9889 by 49\". \"by\" is raised; the tail of its y sweeps down and to the left under \"9889\"; two short dashes below \"49\" [?stray marks]. The sheet number at the top right of the cover is outside the crop.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505/division-without-table-four-sheets-sheet-1-of-4"
+ },
+ {
+  "file": "1836-01-13-division-quotient-201-remainder-04000.jpg",
+  "width": 1600,
+  "height": 2195,
+  "moment": "13 Jan 1836",
+  "shelfmark": "BAB/F/024, table (Division without Table, sheet 4 of 4), bands 2 and 3, right-hand end",
+  "zoom_path": "216/288/Babbage_Papers__Division_without_Table_1836_Jan_13.ptif",
+  "region": [
+   6700,
+   2780,
+   2642,
+   3625
+  ],
+  "what_it_shows": "Columns from \"Figures upon Axis B\" to the right edge (R1 Cir, a second Axis A, Figure wheels N.º 3–4, SS, S1, the quotient cages n, n−1, n−2), heads not in the crop. Band 2 (margin \"11\"): short up arrows in row 2 under R1 Cir and Fig. wheel N.º 3, \"Figs Zeros\" in row 3, and in the quotient cages \"2 0 1\"; \"04000\" at the foot of Figures upon Axis B; above the rule the next band's labels \"B 7\" ↓.2 and \"B 9\" ↓.6. Band 3 (margin \"12\"): a long down arrow and two dashed (stepped) shafts, \"Zeros Figs\"; \"Step up\" written across; \"↑.2\" and \"↑.6\" in row 12; \"40000\" at the foot of Figures upon Axis B; labels \"U 7\", \"U 9\" at the foot. Stamp \"BAB.[F] 24\". Outside the crop: the column heads at the top of the sheet; band 1 (quotient \"2 0 1\", \"00100\" at its foot); band 2's \"Rec.e addition of divisor without carriage\" and \"Carriage prevented\" to the left.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000508/division-without-table-sheet-4-of-4"
+ },
+ {
+  "file": "1836-01-15-square-root-head-040601-subtract-1-and-3.jpg",
+  "width": 1600,
+  "height": 3642,
+  "moment": "15 Jan 1836",
+  "shelfmark": "BAB/F/026, table, right half (Square Root, sheet 1 of 4), head and bands 1–3, the Dividend block",
+  "zoom_path": "216/293/Babbage_Papers__Square_Root_1836_Jan_15.ptif",
+  "region": [
+   1500,
+   0,
+   2750,
+   6260
+  ],
+  "what_it_shows": "Head: \"Dividend\"; columns \"Car / riage / c\", ″g, ″g1, \"O2 ca\", \"T2 cs\"; \"Divisor N.º 1 / Transferred\" over \"Axis V1 / Ver Cir\" and \"J1\"; \"Car / riage / ′c\", ″g2, ″g3, \"O3 ′ca\", \"T3 ′cs\"; \"Divisor N.º 2 / Transferred\" over \"Axis V2[?] / Ver Cir\" and \"J2[?]\"; ′S′S, ′S1, \"Wire Axis\", \"Figs on Dividend Axis\". In the label row under the head: \"040601\". Band 1: no words in these columns; \"040601\" again at its foot. Band 2: \"Suffer Subt.n of 1\" across; \"Receive Divisor\" written vertically; \"030601\" at the foot. Band 3: \"Suffer Subtraction of 3\" across; \"Bring to Zero\" and \"Receive Divisor\" written vertically; \"[Ca]rry\" cut at the left edge; \"000601\" at the foot. Labels and arrows such as \"B 1 ↑1.1\", \"B ↑.45\", \"B 4 ↑.6\", \"B 6 ↑.2\", \"U 4\", \"U 6\". The subtraction of 5 (and its overshoot, \"Carriage prevented\", 050601) is on F/027, not on this sheet. Outside the crop: the left half (\"Receive Addition of 1\", \"of 3\", \"of 4\" on the divisor axes) and the quotient cages (\"0 0 0\", \"0 0 1\") at the right.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000510/square-root-sheet-1-of-4"
+ },
+ {
+  "file": "1836-01-15-square-root-403-carriage-prevented.jpg",
+  "width": 1600,
+  "height": 1061,
+  "moment": "15 Jan 1836",
+  "shelfmark": "BAB/F/029, table, right half (Square Root, sheet 4 of 4), band 2, left part",
+  "zoom_path": "216/302/Babbage_Papers__Square_Root_1836_Jan_15.ptif",
+  "region": [
+   0,
+   2790,
+   2700,
+   1790
+  ],
+  "what_it_shows": "Band 2, the subtraction of 403: \"403\" at the foot of band 2; a short down arrow onto the band rule and \"Lowest / U\" under it (Axis c10). Label row: \"↑1.1\", \"↑1.1\", \"↑.45\", \"B 6 ↑.2\", \"U\". Across the band: \"Suffer Subtraction\" / \"Sign changed from + to −\"; \"Bring to Zero\" written vertically with a long down arrow; a dashed (stepped) shaft and \"Figs Zeros\"; \"↓.2\"; \"Zeros\". In the carriage column, rows 13–15: \"Carri / age / pre / vented\", beside \"↓1.1\", \"↓.45\"; next band's labels \"B 3\", \"U 6\" at the foot. Outside the crop: the result \"080700\" in Figs on Div axis (to the right), the column heads, and band 1, where 401 is subtracted (\"Suffer Subtraction\", leaving 020000). The subtraction of 401 and 403 is on F/029, not F/027 or F/028.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000513/square-root-sheet-4-of-4"
+ },
+ {
+  "file": "1836-01-15-square-root-root-201-remainder-020000.jpg",
+  "width": 1600,
+  "height": 1088,
+  "moment": "15 Jan 1836",
+  "shelfmark": "BAB/F/029, table, right half (Square Root, sheet 4 of 4), band 3, right part",
+  "zoom_path": "216/302/Babbage_Papers__Square_Root_1836_Jan_15.ptif",
+  "region": [
+   2650,
+   4560,
+   2500,
+   1700
+  ],
+  "what_it_shows": "The end of the root. In the quotient cages n, n−1, n−2, row 3: \"2 0 1\". \"Twelfth\" in pencil across the middle. At the foot of Figs on Div axis: \"020000\", with a dot over the 2 and over the fourth figure. At the left: \"Give off\" written vertically and a long down arrow; \"Put back / ↓.2 ↓.6 / the levers / upon b 10\". Label row at the top \"↑.45 ↑.2 ↑.6\"; next band's labels at the foot \"U.6\", \"U 4\", \"B 3\", \"B [?7]\" (blotted), \"B 9\". Stamp \"BAB. [F] 29\". Outside the crop: the column heads (\"Cages where quotient is registered n n−1 n−2\") at the top of the sheet, and \"Return the Divisor\", \"Sign changed from − to +\", \"Carriage prevented\" to the left.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000513/square-root-sheet-4-of-4"
+ }
+]

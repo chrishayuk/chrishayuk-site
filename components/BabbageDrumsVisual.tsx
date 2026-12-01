@@ -4,16 +4,16 @@ import { Fragment, useEffect, useState } from "react";
 import data from "@/public/demos/babbage-punched-card/before-punched-card.json";
 import { assumptions, leanUrl, INPUTS, type Fixture, type Switches } from "@/lib/babbage-drums";
 import { LATE, SIZES, type Folio, type Kind } from "@/lib/babbage-drums-visual";
-import { DCROPS } from "@/lib/babbage-drums-crops";
+import { DCROPS, type DCrop } from "@/lib/babbage-drums-crops";
 
 const F = data as unknown as Fixture;
 const SHORT: Record<Kind, string> = { record: "RECORD", model: "MODEL", proof: "PROOF", open: "OPEN" };
 
 /** What Babbage wrote: the crops of his pages, with their sources. */
-export function Pages({ keys }: { keys: string[] }) {
-  const cs = keys.map(k => DCROPS[k]).filter(Boolean);
+export function Pages({ keys, crops = DCROPS }: { keys: string[]; crops?: Record<string, DCrop> }) {
+  const cs = keys.map(k => crops[k]).filter(Boolean);
   if (!cs.length) return null;
-  return <div className="dv-pages">{cs.map(c => <figure key={c.file} className="dv-page">
+  return <div className="dv-pages">{cs.map(c => <figure key={c.file} className={`dv-page${c.height > c.width ? " is-tall" : ""}`}>
     <img src={c.src} alt={`${c.shelfmark}: ${c.shows}`} width={c.width} height={c.height} loading="lazy"/>
     <figcaption><span className="dv-page-words">{c.shows}</span><span className="record-voice">{c.shelfmark.toUpperCase()} · {c.credit || "SCIENCE MUSEUM GROUP COLLECTION"}{c.url ? <> · <a href={c.url}>THE SCANS ↗</a></> : null}</span></figcaption>
   </figure>)}<p className="record-voice dv-pages-note">TRANSCRIPTIONS BY AN AI AGENT, UNCHECKED BY A PERSON</p></div>;
@@ -24,10 +24,10 @@ export function Question({ text }: { text: string }) {
 }
 
 /** What can be established, kind by kind. */
-export function Strips({ folio }: { folio: Folio }) {
+export function Strips({ folio, lean }: { folio: Folio; lean?: Record<string, string> }) {
   return <dl className="dv-strips">{folio.strips.map((s, i) => <div key={i} className={`dv-strip dv-strip-${s.kind}`}>
     <dt><span className={`engine-kind engine-kind-${s.kind}`}>{SHORT[s.kind]}</span></dt>
-    <dd>{s.text}{s.names?.length ? <> {s.names.map((n, k) => <Fragment key={n}>{k ? ", " : ""}<a className="babbage-lean" href={leanUrl(n)}>{n}</a></Fragment>)}</> : null}</dd>
+    <dd>{s.text}{s.names?.length ? <> {s.names.map((n, k) => <Fragment key={n}>{k ? ", " : ""}<a className="babbage-lean" href={lean?.[n] ?? leanUrl(n)}>{n}</a></Fragment>)}</> : null}</dd>
   </div>)}</dl>;
 }
 

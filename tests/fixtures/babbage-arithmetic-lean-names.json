@@ -1,0 +1,473 @@
+{
+ "commit": "7d8e681",
+ "theorems": {
+  "Y_step": [
+   "SRT",
+   662
+  ],
+  "addRow_iter": [
+   "Mill",
+   158
+  ],
+  "add_band": [
+   "Mill",
+   351
+  ],
+  "add_loop": [
+   "Mill",
+   693
+  ],
+  "anyWarn_false": [
+   "Mill",
+   231
+  ],
+  "borrowCarriage_spec": [
+   "Overshoot",
+   291
+  ],
+  "borrowRound_fig": [
+   "Overshoot",
+   207
+  ],
+  "borrowRound_idle": [
+   "Overshoot",
+   197
+  ],
+  "borrowRound_val": [
+   "Overshoot",
+   215
+  ],
+  "borrow_below": [
+   "SRT",
+   195
+  ],
+  "bumpD_spec": [
+   "SRT",
+   268
+  ],
+  "carriage_spec": [
+   "Mill",
+   298
+  ],
+  "carryRound_fig": [
+   "Mill",
+   237
+  ],
+  "carryRound_w": [
+   "Mill",
+   244
+  ],
+  "carryRound_wval": [
+   "Mill",
+   250
+  ],
+  "chain_iff": [
+   "Overshoot",
+   76
+  ],
+  "countDown_K_succ": [
+   "Mill",
+   583
+  ],
+  "countDown_K_zero": [
+   "Mill",
+   588
+  ],
+  "countDown_spec": [
+   "Mill",
+   546
+  ],
+  "ctl_done": [
+   "Mill",
+   680
+  ],
+  "decides_of_HOD": [
+   "SRT",
+   301
+  ],
+  "div_figure": [
+   "SRT",
+   429
+  ],
+  "div_figures": [
+   "SRT",
+   464
+  ],
+  "divide_correct_HOD": [
+   "SRT",
+   546
+  ],
+  "ex_00089": [
+   "Overshoot",
+   366
+  ],
+  "ex_04000": [
+   "Overshoot",
+   356
+  ],
+  "ex_09889": [
+   "Overshoot",
+   361
+  ],
+  "ex_10000": [
+   "Overshoot",
+   377
+  ],
+  "ex_50000": [
+   "Overshoot",
+   372
+  ],
+  "ex_div_9889": [
+   "SRT",
+   892
+  ],
+  "ex_sqrt_40601": [
+   "SRT",
+   896
+  ],
+  "figLoop_spec": [
+   "SRT",
+   332
+  ],
+  "fig_cons": [
+   "Mill",
+   535
+  ],
+  "fig_shift": [
+   "Mill",
+   541
+  ],
+  "fig_up": [
+   "SRT",
+   101
+  ],
+  "figure_terminates_HOD": [
+   "SRT",
+   789
+  ],
+  "finish": [
+   "Mill",
+   891
+  ],
+  "foldl_acc": [
+   "SRT",
+   415
+  ],
+  "foldl_ge": [
+   "Mill",
+   749
+  ],
+  "fwd_add": [
+   "Mill",
+   132
+  ],
+  "fwd_lt": [
+   "Mill",
+   130
+  ],
+  "getD_lt": [
+   "Mill",
+   757
+  ],
+  "getD_step": [
+   "Mill",
+   764
+  ],
+  "give_off_retain": [
+   "Mill",
+   187
+  ],
+  "isqrt_spec": [
+   "SRT",
+   581
+  ],
+  "isqrt_unique": [
+   "SRT",
+   592
+  ],
+  "iter_add": [
+   "Mill",
+   55
+  ],
+  "iter_ctl_done": [
+   "Mill",
+   683
+  ],
+  "iter_stepRow2": [
+   "Mill",
+   644
+  ],
+  "iter_subRowW_s": [
+   "SRT",
+   830
+  ],
+  "iter_succ'": [
+   "Mill",
+   61
+  ],
+  "iter_turnK": [
+   "Mill",
+   490
+  ],
+  "lex": [
+   "Overshoot",
+   125
+  ],
+  "multiply_correct": [
+   "Mill",
+   933
+  ],
+  "multiply_invariant": [
+   "Mill",
+   968
+  ],
+  "multiply_lists": [
+   "Mill",
+   1071
+  ],
+  "multiply_stays": [
+   "Mill",
+   959
+  ],
+  "nextD_spec": [
+   "SRT",
+   275
+  ],
+  "no_overshoot_exact": [
+   "Overshoot",
+   309
+  ],
+  "overshootTop_eq": [
+   "Overshoot",
+   97
+  ],
+  "overshootTop_iff": [
+   "Overshoot",
+   157
+  ],
+  "overshoot_iff": [
+   "Overshoot",
+   143
+  ],
+  "overshoot_path": [
+   "SRT",
+   178
+  ],
+  "place": [
+   "Mill",
+   810
+  ],
+  "place_fig": [
+   "SRT",
+   113
+  ],
+  "places_spec": [
+   "Mill",
+   898
+  ],
+  "prop_iff": [
+   "Overshoot",
+   119
+  ],
+  "pw1": [
+   "SRT",
+   602
+  ],
+  "pw2": [
+   "SRT",
+   605
+  ],
+  "pw3": [
+   "SRT",
+   609
+  ],
+  "pw4": [
+   "SRT",
+   613
+  ],
+  "restore_spec": [
+   "Mill",
+   572
+  ],
+  "restore_spec_val": [
+   "SRT",
+   240
+  ],
+  "root_bound": [
+   "SRT",
+   618
+  ],
+  "rounds_inv": [
+   "Overshoot",
+   267
+  ],
+  "setN_fig": [
+   "SRT",
+   105
+  ],
+  "setW_fig": [
+   "Mill",
+   1014
+  ],
+  "setW_snoc": [
+   "Mill",
+   999
+  ],
+  "sqrt_correct_HOD": [
+   "SRT",
+   760
+  ],
+  "sqrt_figure": [
+   "SRT",
+   629
+  ],
+  "sqrt_figures": [
+   "SRT",
+   674
+  ],
+  "start_val": [
+   "Overshoot",
+   252
+  ],
+  "stepRow_iter": [
+   "Mill",
+   412
+  ],
+  "step_band": [
+   "Mill",
+   459
+  ],
+  "step_multiplier": [
+   "Mill",
+   499
+  ],
+  "subFig_below": [
+   "SRT",
+   140
+  ],
+  "subRowW_w": [
+   "SRT",
+   836
+  ],
+  "subRows_eq_subFig": [
+   "Overshoot",
+   164
+  ],
+  "subRows_eq_subFig_off": [
+   "SRT",
+   158
+  ],
+  "success_path": [
+   "SRT",
+   217
+  ],
+  "top_le_val": [
+   "Mill",
+   121
+  ],
+  "top_zero": [
+   "Mill",
+   777
+  ],
+  "valW_cons": [
+   "SRT",
+   425
+  ],
+  "valW_le_append": [
+   "Mill",
+   754
+  ],
+  "valW_lt": [
+   "Mill",
+   1036
+  ],
+  "valW_nil": [
+   "Mill",
+   744
+  ],
+  "valW_snoc": [
+   "Mill",
+   746
+  ],
+  "val_add": [
+   "Mill",
+   83
+  ],
+  "val_congr": [
+   "Mill",
+   75
+  ],
+  "val_cons": [
+   "Mill",
+   530
+  ],
+  "val_eq_shift": [
+   "Mill",
+   533
+  ],
+  "val_low": [
+   "SRT",
+   80
+  ],
+  "val_lt": [
+   "Mill",
+   112
+  ],
+  "val_mul": [
+   "Mill",
+   92
+  ],
+  "val_place": [
+   "SRT",
+   118
+  ],
+  "val_setN": [
+   "Mill",
+   1042
+  ],
+  "val_setW": [
+   "Mill",
+   1032
+  ],
+  "val_setW_rev": [
+   "Mill",
+   1019
+  ],
+  "val_shift": [
+   "Mill",
+   125
+  ],
+  "val_split": [
+   "SRT",
+   71
+  ],
+  "val_succ'": [
+   "Mill",
+   105
+  ],
+  "val_top_zero": [
+   "SRT",
+   90
+  ],
+  "val_up": [
+   "SRT",
+   94
+  ],
+  "val_zero": [
+   "Mill",
+   100
+  ],
+  "warn_iff": [
+   "Overshoot",
+   115
+  ],
+  "warnings_from_teeth": [
+   "SRT",
+   865
+  ],
+  "wval_top": [
+   "Mill",
+   283
+  ]
+ }
+}
