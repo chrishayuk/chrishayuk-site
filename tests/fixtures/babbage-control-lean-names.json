@@ -1,0 +1,769 @@
+{
+ "commit": "a9093f5",
+ "theorems": {
+  "H_growS_le": [
+   "GrowthStore",
+   269
+  ],
+  "H_infl": [
+   "Separation",
+   66
+  ],
+  "H_le": [
+   "Separation",
+   146
+  ],
+  "H_mono": [
+   "Separation",
+   59
+  ],
+  "J1837_start": [
+   "Classes",
+   206
+  ],
+  "Phi1837_start": [
+   "Classes",
+   208
+  ],
+  "Q_le": [
+   "Separation",
+   68
+  ],
+  "Q_ptw": [
+   "Trap",
+   130
+  ],
+  "Q_tower": [
+   "Trap",
+   120
+  ],
+  "T_le": [
+   "GrowthStore",
+   283
+  ],
+  "T_mono": [
+   "GrowthStore",
+   280
+  ],
+  "accepts_of_groupOK": [
+   "Trap",
+   570
+  ],
+  "backOK_append": [
+   "Minsky",
+   975
+  ],
+  "backOK_flags": [
+   "Minsky",
+   988
+  ],
+  "backOK_noback": [
+   "Minsky",
+   983
+  ],
+  "backOK_results": [
+   "Minsky",
+   1002
+  ],
+  "back_at_firstBack": [
+   "Classes",
+   63
+  ],
+  "back_lt_set": [
+   "Classes",
+   92
+  ],
+  "body_effect": [
+   "Minsky",
+   580
+  ],
+  "body_frame": [
+   "Minsky",
+   554
+  ],
+  "compile_accepted": [
+   "Minsky",
+   1027
+  ],
+  "compile_backward": [
+   "Minsky",
+   1013
+  ],
+  "compile_halts": [
+   "Minsky",
+   940
+  ],
+  "compile_refused": [
+   "Minsky",
+   1038
+  ],
+  "copy_effect": [
+   "Minsky",
+   504
+  ],
+  "cube_of": [
+   "RatSize",
+   43
+  ],
+  "delta_congr": [
+   "Minsky",
+   466
+  ],
+  "delta_correct": [
+   "Minsky",
+   620
+  ],
+  "delta_zero": [
+   "Minsky",
+   476
+  ],
+  "den_le_rsz": [
+   "RatSize",
+   52
+  ],
+  "enc_init": [
+   "Minsky",
+   927
+  ],
+  "exec_append": [
+   "Minsky",
+   184
+  ],
+  "exec_frame": [
+   "Minsky",
+   352
+  ],
+  "exec_single": [
+   "Minsky",
+   474
+  ],
+  "exec_upTo_succ": [
+   "Minsky",
+   370
+  ],
+  "exit_halts": [
+   "Minsky",
+   880
+  ],
+  "exp2_pow": [
+   "Tower",
+   78
+  ],
+  "firstBack_le": [
+   "Classes",
+   41
+  ],
+  "flag_block": [
+   "Minsky",
+   265
+  ],
+  "flag_get": [
+   "Minsky",
+   230
+  ],
+  "flag_loop": [
+   "Minsky",
+   233
+  ],
+  "flagsRun_1837": [
+   "Trap",
+   496
+  ],
+  "flagsRun_1838": [
+   "Trap",
+   402
+  ],
+  "flags_run": [
+   "Minsky",
+   320
+  ],
+  "forward_1837": [
+   "Classes",
+   118
+  ],
+  "groupOK_append": [
+   "Trap",
+   525
+  ],
+  "groupOK_flags": [
+   "Trap",
+   540
+  ],
+  "groupOK_ops": [
+   "Trap",
+   535
+  ],
+  "groupOK_tail": [
+   "Trap",
+   559
+  ],
+  "growS_le": [
+   "GrowthStore",
+   240
+  ],
+  "growS_mono": [
+   "GrowthStore",
+   33
+  ],
+  "halt_effect": [
+   "Minsky",
+   521
+  ],
+  "halt_sum": [
+   "Minsky",
+   666
+  ],
+  "halt_within_1837": [
+   "Classes",
+   216
+  ],
+  "ins_effect": [
+   "Minsky",
+   381
+  ],
+  "intCount_one": [
+   "Minsky",
+   792
+  ],
+  "intCount_succ": [
+   "Minsky",
+   220
+  ],
+  "intCount_two": [
+   "Minsky",
+   793
+  ],
+  "itH_le": [
+   "Separation",
+   163
+  ],
+  "itI_dbl": [
+   "Classes",
+   369
+  ],
+  "itI_sq": [
+   "Classes",
+   378
+  ],
+  "it_T_le": [
+   "GrowthStore",
+   295
+  ],
+  "it_add": [
+   "Separation",
+   29
+  ],
+  "it_grow": [
+   "Separation",
+   125
+  ],
+  "it_growS_le": [
+   "GrowthStore",
+   254
+  ],
+  "it_grow_le": [
+   "Separation",
+   131
+  ],
+  "it_infl": [
+   "Separation",
+   40
+  ],
+  "it_le_it": [
+   "Separation",
+   45
+  ],
+  "it_le_of_le": [
+   "GrowthStore",
+   309
+  ],
+  "it_mono": [
+   "Separation",
+   34
+  ],
+  "it_succ'": [
+   "Separation",
+   24
+  ],
+  "iter_mul_two": [
+   "Tower",
+   59
+  ],
+  "iter_mul_zero": [
+   "Trap",
+   422
+  ],
+  "le_growS": [
+   "GrowthStore",
+   26
+  ],
+  "length_flags": [
+   "Minsky",
+   315
+  ],
+  "length_repflags": [
+   "Trap",
+   456
+  ],
+  "length_upTo": [
+   "Minsky",
+   146
+  ],
+  "lin_bound": [
+   "Classes",
+   330
+  ],
+  "lin_lt_two_pow": [
+   "Classes",
+   312
+  ],
+  "loop": [
+   "Tower",
+   90
+  ],
+  "loop2": [
+   "Classes",
+   387
+  ],
+  "loop_halts": [
+   "Minsky",
+   898
+  ],
+  "lt_tet": [
+   "GrowthStore",
+   177
+  ],
+  "machine_halts_gen": [
+   "Trap",
+   379
+  ],
+  "machine_halts_of_compile": [
+   "Minsky",
+   950
+  ],
+  "machine_halts_of_trap": [
+   "Trap",
+   414
+  ],
+  "machine_halts_of_trap37": [
+   "Trap",
+   508
+  ],
+  "mem_upTo": [
+   "Minsky",
+   362
+  ],
+  "mkRat_le": [
+   "RatSize",
+   34
+  ],
+  "mrun_halted": [
+   "Minsky",
+   858
+  ],
+  "mrun_succ'": [
+   "Minsky",
+   862
+  ],
+  "mstep_halted": [
+   "Minsky",
+   855
+  ],
+  "no_always_of_halt": [
+   "Classes",
+   270
+  ],
+  "no_pentation": [
+   "GrowthStore",
+   348
+  ],
+  "no_pentation_rat": [
+   "RatSize",
+   140
+  ],
+  "no_pentation_reach": [
+   "Trap",
+   203
+  ],
+  "no_tet_exp_1837": [
+   "Classes",
+   484
+  ],
+  "no_tetration": [
+   "Separation",
+   227
+  ],
+  "no_tetration_eventually": [
+   "Separation",
+   250
+  ],
+  "no_tetration_rat": [
+   "RatSize",
+   131
+  ],
+  "no_tetration_reach": [
+   "Trap",
+   176
+  ],
+  "no_triple_exp_1837": [
+   "Classes",
+   343
+  ],
+  "not_back_lt": [
+   "Classes",
+   47
+  ],
+  "num_le_rsz": [
+   "RatSize",
+   53
+  ],
+  "out_le_Q_gen": [
+   "GrowthStore",
+   130
+  ],
+  "out_le_dexp_1837": [
+   "Classes",
+   279
+  ],
+  "out_le_it_1837": [
+   "Classes",
+   239
+  ],
+  "out_le_ptw": [
+   "GrowthStore",
+   319
+  ],
+  "out_le_tet_1837": [
+   "Classes",
+   295
+  ],
+  "out_le_tower": [
+   "Separation",
+   179
+  ],
+  "pass": [
+   "Tower",
+   67
+  ],
+  "pent_eq_ptw": [
+   "GrowthStore",
+   205
+  ],
+  "plain_append": [
+   "Trap",
+   627
+  ],
+  "plain_ops": [
+   "Trap",
+   644
+  ],
+  "plain_repflags": [
+   "Trap",
+   633
+  ],
+  "plain_tail": [
+   "Trap",
+   649
+  ],
+  "pow2_lt": [
+   "Classes",
+   319
+  ],
+  "pow2_mono": [
+   "Separation",
+   98
+  ],
+  "pow_le_tw": [
+   "Separation",
+   217
+  ],
+  "prod_le": [
+   "RatSize",
+   72
+  ],
+  "ptw_add": [
+   "GrowthStore",
+   213
+  ],
+  "ptw_comp": [
+   "GrowthStore",
+   221
+  ],
+  "ptw_mono": [
+   "GrowthStore",
+   210
+  ],
+  "reach_le_Q_gen": [
+   "Trap",
+   64
+  ],
+  "reach_le_ptw": [
+   "Trap",
+   160
+  ],
+  "reach_le_tower": [
+   "Trap",
+   145
+  ],
+  "repflag_block": [
+   "Trap",
+   429
+  ],
+  "repflags_run": [
+   "Trap",
+   459
+  ],
+  "results_run": [
+   "Minsky",
+   840
+  ],
+  "rsz_inv_le": [
+   "RatSize",
+   55
+  ],
+  "rsz_mkRat": [
+   "RatSize",
+   67
+  ],
+  "run_prefix": [
+   "Trap",
+   53
+  ],
+  "run_split": [
+   "Minsky",
+   866
+  ],
+  "run_straight": [
+   "Minsky",
+   187
+  ],
+  "runs_on": [
+   "Trap",
+   361
+  ],
+  "seg_append": [
+   "Minsky",
+   132
+  ],
+  "seg_get": [
+   "Minsky",
+   214
+  ],
+  "seg_self": [
+   "Minsky",
+   144
+  ],
+  "seg_upTo": [
+   "Minsky",
+   151
+  ],
+  "setsFrom_zero_le": [
+   "Trap",
+   113
+  ],
+  "step_1837": [
+   "Classes",
+   151
+  ],
+  "step_invS": [
+   "GrowthStore",
+   44
+  ],
+  "step_trapped": [
+   "Trap",
+   48
+  ],
+  "straight_effect": [
+   "Minsky",
+   707
+  ],
+  "straight_ops": [
+   "Minsky",
+   772
+  ],
+  "target_zero": [
+   "Classes",
+   84
+  ],
+  "tetDeck_accepted": [
+   "Classes",
+   512
+  ],
+  "tetLoop": [
+   "Classes",
+   535
+  ],
+  "tetPass": [
+   "Classes",
+   529
+  ],
+  "tet_add": [
+   "GrowthStore",
+   188
+  ],
+  "tet_eq_exp2": [
+   "Tower",
+   83
+  ],
+  "tet_eq_tw": [
+   "Separation",
+   202
+  ],
+  "tet_exp_halts_1838": [
+   "Classes",
+   559
+  ],
+  "tet_le_pent": [
+   "GrowthStore",
+   223
+  ],
+  "tet_le_succ": [
+   "GrowthStore",
+   175
+  ],
+  "tet_lt": [
+   "Classes",
+   478
+  ],
+  "tet_mono": [
+   "GrowthStore",
+   182
+  ],
+  "towerDeck_accepted": [
+   "Tower",
+   48
+  ],
+  "towerDeck_lits": [
+   "GrowthStore",
+   370
+  ],
+  "towerDeck_not_constReps": [
+   "Separation",
+   316
+  ],
+  "towerInit_inv": [
+   "GrowthStore",
+   391
+  ],
+  "tower_below_pentation": [
+   "GrowthStore",
+   401
+  ],
+  "tower_halts": [
+   "Tower",
+   114
+  ],
+  "trap37_halts": [
+   "Trap",
+   501
+  ],
+  "trapDeck37_accepted": [
+   "Trap",
+   658
+  ],
+  "trapDeck37_not_constReps": [
+   "Trap",
+   673
+  ],
+  "trapDeck37_seg": [
+   "Trap",
+   487
+  ],
+  "trapDeck_accepted": [
+   "Trap",
+   590
+  ],
+  "trapDeck_constReps": [
+   "Trap",
+   599
+  ],
+  "trapDeck_refused_1837": [
+   "Trap",
+   612
+  ],
+  "trapDeck_seg": [
+   "Trap",
+   393
+  ],
+  "trap_halts": [
+   "Trap",
+   407
+  ],
+  "trap_halts_gen": [
+   "Trap",
+   349
+  ],
+  "trap_loop": [
+   "Trap",
+   324
+  ],
+  "trap_pass": [
+   "Trap",
+   270
+  ],
+  "tripleDeck_accepted": [
+   "Classes",
+   414
+  ],
+  "tripleDeck_constReps": [
+   "Classes",
+   436
+  ],
+  "tripleDeck_refused_1837": [
+   "Classes",
+   431
+  ],
+  "triple_halts_1838": [
+   "Classes",
+   446
+  ],
+  "tw2_lt": [
+   "Classes",
+   325
+  ],
+  "tw3_eq": [
+   "Classes",
+   442
+  ],
+  "tw_add": [
+   "Separation",
+   115
+  ],
+  "tw_comp": [
+   "Separation",
+   123
+  ],
+  "tw_le_tet": [
+   "GrowthStore",
+   233
+  ],
+  "tw_mono": [
+   "Separation",
+   101
+  ],
+  "two_mul_le_two_pow": [
+   "Separation",
+   207
+  ],
+  "two_pow_add": [
+   "Separation",
+   103
+  ],
+  "upd_ne'": [
+   "Minsky",
+   481
+  ],
+  "upd_same'": [
+   "Minsky",
+   480
+  ],
+  "wf_get": [
+   "Minsky",
+   549
+  ],
+  "zero_effect": [
+   "Minsky",
+   490
+  ]
+ }
+}
