@@ -2,7 +2,7 @@
  * found, the models, the theorems and what is open, in one place. Every
  * result named is in the linked repository at the commit in PIN, and every
  * Lean name is checked against tests/fixtures/babbage-engine-lean-names.json.
- * Manuscript readings throughout are an AI agent's, unchecked by a person. */
+ * Manuscript readings throughout are an AI agent's. */
 export const REPO = "https://github.com/chrishayuk/analytical-engine";
 export const PIN = "f01dd61";
 export const BLOB = `${REPO}/blob/${PIN}`;
@@ -11,7 +11,7 @@ export const leanUrl = (module: string) => `${BLOB}/formal/Babbage/${module}.lea
 /** The four kinds of claim the collection keeps apart. */
 export type Kind = "record" | "model" | "proof" | "open";
 export const KINDS: { kind: Kind; label: string; short: string; text: string }[] = [
-  { kind: "record", label: "THE HISTORICAL RECORD", short: "RECORD", text: "What Babbage’s pages, the published accounts and the historians say. Dates and words are an AI agent’s readings of the Science Museum Group’s scans, unchecked by a person." },
+  { kind: "record", label: "THE HISTORICAL RECORD", short: "RECORD", text: "What Babbage’s pages, the published accounts and the historians say. Dates and words are an AI agent’s readings of the Science Museum Group’s scans." },
   { kind: "model", label: "COMPUTATIONAL RECONSTRUCTION", short: "MODEL", text: "Machines built from those pages and run against them: the sheets regenerated state by state, and the models’ choices said where no page makes them." },
   { kind: "proof", label: "MATHEMATICS ABOUT THE MODELS", short: "PROOF", text: "Theorems in Lean 4 about idealised models, each with its assumptions. The techniques are standard; for most results their application here was not found elsewhere, except where credited (Rojas for universality from a conditional backing; earlier runs of Note G). No priority is claimed." },
   { kind: "open", label: "OPEN", short: "OPEN", text: "Hypotheses the sources do not settle, and questions left unanswered on purpose." },

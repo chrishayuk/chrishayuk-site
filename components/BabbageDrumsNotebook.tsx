@@ -12,13 +12,13 @@ function Conditional() {
   return <aside className="drum-conditional" aria-label="The conditional theorem and its assumptions">
     <p className="record-voice">THE CENTRAL RESULT IS CONDITIONAL · drum_trap_iff</p>
     <p>A drum of March 1836 is ended by a trap exactly when a given counter machine halts, with its counters in the store, <strong>if</strong> (1) repetition counts are read from the store, one reading of a page of 7 March 1836 that is historically ambiguous; (2) a failed operation ends the run (Model D, a project assumption no page states); (3) numbers and store are unbounded; and, for universality, (4) Minsky’s theorem, cited. A theorem about an idealised reconstruction, not a claim that Babbage designed a universal computer in March 1836.</p>
-    <p className="record-voice">THE MANUSCRIPT READINGS ARE AN AI AGENT’S, UNCHECKED BY A PERSON.</p>
+    <p className="record-voice">THE MANUSCRIPT READINGS ARE AN AI AGENT’S.</p>
   </aside>;
 }
 
 const DIMENSIONS: { dim: string; shows: string; status: string }[] = [
   { dim: "Program representation", shows: "Studs or teeth set on drums (1835 – June 1836) → punched cards (from 30 June 1836).", status: "Stated (Vol II pp 60, 146; history image 86)" },
-  { dim: "Program capacity", shows: "Mechanically constrained: p 129 needs 800 inches of studs for 200 operations on four variables, and, on a low-legibility reading, winds them as a spiral → exchangeable sequences, “almost unbounded”.", status: "800 inches stated (p 129); the spiral a low-legibility reading, to be checked by a person; the link to the cards an interpretation" },
+  { dim: "Program capacity", shows: "Mechanically constrained: p 129 needs 800 inches of studs for 200 operations on four variables, and, on a low-legibility reading, winds them as a spiral → exchangeable sequences, “almost unbounded”.", status: "800 inches stated (p 129); the spiral a low-legibility reading; the link to the cards an interpretation" },
   { dim: "Instruction reuse", shows: "None at drum level → one first set passed once, twice, three times (card sets, 31 July 1836).", status: "Stated (p 179); modelled, both candidates" },
   { dim: "Addressing", shows: "Fixed columns → an address that depends on the pass (the lever, an alternative reconstruction).", status: "Proved separation only for the whole store as input" },
   { dim: "Repetition", shows: "One operation repeated a given number of times (7 March 1836) → a group of cards (July 1836) → counted backing to the first card (December 1837).", status: "Stated; where the 1836 count comes from is open" },
@@ -45,7 +45,7 @@ export function BabbageDrumsNotebook({ record }: { record: PublicationRecord }) 
         { label: "7 MAR 1836", value: "+ a repeated operation", detail: "An operation “terminated … after a given ⟨variable⟩ number of repetitions”." },
         { label: "30 JUNE 1836", value: "cards", detail: "“a substitute for the Drums”; on 10 July they “recommence with the first”." },
         { label: "31 JULY 1836", value: "card sets, or a lever", detail: "One set passed once, twice, three times; which mechanism, unresolved." },
-      ]} note="Dates and words from an AI agent’s readings of the Scribbling Books, unchecked by a person."/>) },
+      ]} note="Dates and words from an AI agent’s readings of the Scribbling Books."/>) },
     { label: "The physical limits of program storage", kind: "operate", children: page("studs", 2, <StudsSizing/>) },
     { label: "The change to cards", kind: "operate", children: page("cards", 3, <MediaPanel/>) },
     { label: "Entries dated a year late", kind: "evidence", children: page("late", 4, <YearLate/>) },

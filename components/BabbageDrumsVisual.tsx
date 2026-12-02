@@ -111,7 +111,7 @@ export function StudsSizing() {
       <text className="dv-small" x={430} y={208} textAnchor="middle">on a drum 4 in across</text>
     </svg>
     <p className="dv-studs-sum"><strong>{ops} × {vars} = {inches} inches</strong> of studs at one inch each. {ops === 200 && vars === 4 ? "Babbage’s own numbers: 800 inches; he works the circle at about 255 inches across, and, on a low-legibility reading, the spiral at 64 turns." : "Babbage’s were 200 and 4."}</p>
-    <p className="dv-note">The circle and spiral are computed from his suppositions with π as 22/7, as he took it. The spiral lines are a low-legibility reading to be checked by a person; that the size bears on the change to cards is an interpretation.</p>
+    <p className="dv-note">The circle and spiral are computed from his suppositions with π as 22/7, as he took it. The spiral lines are a low-legibility reading; that the size bears on the change to cards is an interpretation.</p>
   </figure>;
 }
 

@@ -13,8 +13,9 @@ import { ACROPS } from "@/lib/babbage-arithmetic-crops";
 function Conditional() {
   return <aside className="drum-conditional" aria-label="The condition on the division and square root results">
     <p className="record-voice">CORRECT FOR THE MODELS · DIVISION AND ROOT CONDITIONAL ON H-OD</p>
-    <p>The arithmetic is proved for Lean models of the controllers: multiplication within capacity; division and square root <strong>if</strong> the overshoot is decided by H-OD, this project’s rule, not a reading of any source. Whether Babbage’s mill of January 1836 decided overshoots this way, or at all before the borrows, is not known.</p>
-    <p className="record-voice">THE MANUSCRIPT READINGS ARE AN AI AGENT’S, UNCHECKED BY A PERSON.</p>
+    <p>The arithmetic is proved for Lean models of the controllers. Multiplication is correct as long as the numbers fit. Division and square root are correct <strong>if</strong> overshoots are decided by H-OD, a rule this project proposes, not one read in any source.</p>
+    <p>Whether Babbage’s mill of January 1836 decided overshoots this way, or at all before the borrows, is not known.</p>
+    <p className="record-voice">THE MANUSCRIPT READINGS ARE AN AI AGENT’S.</p>
   </aside>;
 }
 

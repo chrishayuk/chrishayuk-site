@@ -24,8 +24,9 @@ const ADD_TRAP_1837 = "Deck add\nTitle \"counter machine add, translated\"\nStor
 function Readings() {
   return <aside className="drum-conditional" aria-label="What the results depend on">
     <p className="record-voice">THEOREMS ABOUT MODELS OF THE PAGES · EACH ONE SAYS WHICH READING IT TAKES</p>
-    <p>The page of 7 March 1836 does not say where a repetition count comes from. Read it as a number card (<strong>Model A</strong>: repetition counts only; the wheels may still take computed numbers) or as a number in the store (<strong>Model B</strong>), and the theorems differ. They are about the control the Sketch Books describe up to 1838, with numbers and a store of unbounded size, not about the engine Babbage went on to design.</p>
-    <p className="record-voice">THE MANUSCRIPT READINGS ARE AN AI AGENT’S, UNCHECKED BY A PERSON.</p>
+    <p>The page of 7 March 1836 does not say where a repetition count comes from. Read it as a number card (<strong>Model A</strong>: repetition counts only; the wheels may still take computed numbers) or as a number in the store, the engine’s memory (<strong>Model B</strong>), and the theorems differ.</p>
+    <p>They are about the control the Sketch Books describe up to 1838, with numbers and a store of unbounded size, not about the engine Babbage went on to design.</p>
+    <p className="record-voice">THE MANUSCRIPT READINGS ARE AN AI AGENT’S.</p>
   </aside>;
 }
 

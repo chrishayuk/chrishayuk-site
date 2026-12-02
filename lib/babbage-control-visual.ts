@@ -5,7 +5,7 @@
  * lib/babbage-control-record.ts are the short account. Theorem names are
  * checked against formal/Babbage at the pinned commit
  * (tests/fixtures/babbage-control-lean-names.json). Readings are an AI
- * agent's, unchecked by a person. */
+ * agent's. */
 import type { Folio } from "./babbage-drums-visual.ts";
 
 export const REPO = "https://github.com/chrishayuk/analytical-engine";

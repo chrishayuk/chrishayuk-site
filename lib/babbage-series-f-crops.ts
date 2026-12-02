@@ -1,8 +1,7 @@
 /** Crops of Babbage's sheets for "Babbage's 1836 Mechanical Notation": the 1.0
  * note's crop of F/021, and the note's own (public/media/notebook/babbage-series-f,
  * with its manifest). Made with the analytical-engine repository's
- * scripts/smg_cache.py crop(); what each shows is an AI agent's reading,
- * unchecked by a person. */
+ * scripts/smg_cache.py crop(); what each shows is an AI agent's reading. */
 import type { DCrop } from "./babbage-drums-crops.ts";
 
 const own = (c: Omit<DCrop, "src">): DCrop => ({ ...c, src: `/media/notebook/babbage-series-f/${c.file}` });

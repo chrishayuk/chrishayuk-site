@@ -13,8 +13,9 @@ import { FCROPS } from "@/lib/babbage-series-f-crops";
 function Evidence() {
   return <aside className="drum-conditional" aria-label="What the results rest on">
     <p className="record-voice">A READING OF THE LABELS, TESTED ON SHEETS HELD OUT FROM IT · NO THEOREM</p>
-    <p>That “B k” bolts a part to travelling platform k is a reading: the words are not written on the sheets. It was built from the multiplication sheets, its predictions were committed, and only then were the arrows of ten other sheets read. The evidence is that test, not a proof.</p>
-    <p className="record-voice">THE TRANSCRIPTIONS ARE AN AI AGENT’S, UNCHECKED BY A PERSON.</p>
+    <p>What B and U stand for is not written on the sheets. That “B k” bolts a part to travelling platform k is a reading.</p>
+    <p>It was built from the multiplication sheets. Its predictions were committed, and only then were the arrows of ten other sheets read. The evidence is that test, not a proof.</p>
+    <p className="record-voice">THE TRANSCRIPTIONS ARE AN AI AGENT’S.</p>
   </aside>;
 }
 

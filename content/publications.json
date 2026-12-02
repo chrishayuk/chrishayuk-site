@@ -16243,5 +16243,1500 @@
     },
     "hash": "a51b66234633f7c11a9219d9c470a62712a356925586fc51e5c34f1f1af9cf35",
     "algorithm": "sha256"
+  },
+  {
+    "record": {
+      "id": "N-BABBAGE-DRUMS",
+      "slug": "before-the-punched-card-how-powerful-was-babbages-engine",
+      "kind": "notebook",
+      "title": "Before the Punched Card: How Powerful Was Babbage’s Engine?",
+      "dek": "Before punched cards, Babbage’s engine was to be ordered by drums that ran one fixed cycle and started again. Could a drum that never makes a choice still be a general machine? Proved in Lean for an idealised model with unbounded numbers and store: yes, if repetition counts come from the store and a failed operation ends the run (Model D, which no page states), with Minsky’s theorem cited — not a claim that Babbage designed a universal computer.",
+      "abstract": "A note about the drums that were to order Charles Babbage’s Analytical Engine in 1835 and 1836, before he proposed Jacquard’s cards on 30 June 1836, and about the card sets and the lever he worked out a month later. The pages read give the great drum of 1835 a fixed cycle that “backs and recommences”; nothing in the pages of February to June 1836 changes it for the store and mill drums; and the first cards run that cycle again. In models built only from those pages, drums and first cards order the same programs, a theorem in Lean that follows from the reading. A sizing of June 1836 shows a long formula needing 800 inches of studs, and what is read, in low-legibility lines, as Babbage’s own answer to it: a spiral. The July 1836 sets shorten a program without adding power; the lever, read one way, makes an address depend on the pass, and is shown separated only when the whole store is the input; for fixed-column inputs none is shown. December 1837 outgrows every July 1836 schedule run for a number of passes fixed by the deck, with normal halting, but this is proved only with the input on the wheels; with empty wheels these bounds do not separate. The central result is conditional, and about an idealised model with unbounded numbers and store: with repetition counts read from the store (one historically ambiguous reading of a page of 7 March 1836, rule 3a), a failed operation read as the end of the run (Model D, a project assumption no page states), and, for universality, Minsky’s theorem (cited), a drum of March 1836 is ended by a trap exactly when a given counter machine halts, with its counters in the store (drum_trap_iff). It is a theorem about an idealised reconstruction, not a claim that Babbage designed or saw a universal computer in March 1836. The manuscript readings are an AI agent’s.",
+      "created": "2026-11-29",
+      "version": "1.2",
+      "status": "OPEN",
+      "publication": "published",
+      "authors": [
+        "Chris Hay"
+      ],
+      "lineage": "THE GREAT DRUM → STORE AND MILL DRUMS → 800 INCHES → CARDS → JULY 1836 → DATED MODELS → LEAN → WHAT IT DOES NOT SHOW",
+      "concepts": [
+        "source-authority",
+        "verification",
+        "programming-languages"
+      ],
+      "related": [
+        "N-BABBAGE-CONTROL",
+        "N-BABBAGE-NOTE-G",
+        "N-BABBAGE",
+        "N-BABBAGE-ARITHMETIC"
+      ],
+      "media": [],
+      "share": {
+        "x": "Before cards, Babbage’s engine was to be ordered by drums. In Lean, idealised model, unbounded store: they simulate any counter machine if counts come from the store and a failed step ends the run (Model D, no page says so). Universal via Minsky. Not a claim he designed one.",
+        "xReply": "The drums, the cards of July 1836, the proofs and their assumptions, with the runs to step through →"
+      },
+      "body": [
+        {
+          "kind": "observation",
+          "label": "01 / THE GREAT DRUM, 1835",
+          "text": "Before the cards, there was a drum.\n\nIn July 1835 Babbage wrote down how it moved. Each time an operation finished, the great drum stepped on to the next. After the last operation it “backs and recommences”: back to the start, and round again.\n\nSo a program was a fixed sequence of steps, set by hand, one step per operation.\n\nWhat the pages do not show matters as much. They give no repeating of part of the sequence, no counted repetition, and no point where a result decides what the drum does next.\n\nNot finding them is not the same as their being absent. But on the pages read, the drum simply goes round.",
+          "references": [
+            {
+              "label": "Scribbling Book Vol. XIII, Science Museum Group",
+              "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110069630"
+            },
+            {
+              "label": "The first survey of the drums",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/sources/notes/super-barrels-1834-1836.md"
+            },
+            {
+              "label": "What the sources say, finding by finding",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/docs/super-barrels.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "02 / STORE AND MILL DRUMS, FEBRUARY – JUNE 1836",
+          "text": "In February 1836 Babbage gave up the great drum for small drums governed by one great wheel: drums for the store, where numbers were kept, and for the mill, where the arithmetic was done.\n\nNothing in these pages changes what the drums order. Results already steered the mill’s own barrels inside an operation, by November–December 1835, but no drum is found to respond to one.\n\nIn March 1836 a drum step can call for an operation repeated a given number of times. The page does not say where the number comes from, and much of this note turns on it.\n\nNo general plan of the engine read shows a drum, which is weak evidence.",
+          "references": [
+            {
+              "label": "Scribbling Book Vol. II, Science Museum Group",
+              "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323"
+            },
+            {
+              "label": "The second survey (Vol II pp 64–67, 120–121, 146–148)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/sources/notes/super-barrels-2-1835-1836.md"
+            },
+            {
+              "label": "The third survey (Vol II pp 68–145)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/sources/notes/super-barrels-3-1836.md"
+            },
+            {
+              "label": "The general arrangements, July 1835 – March 1836",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/sources/notes/general-arrangements-drums-1835-1836.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "03 / 800 INCHES OF STUDS",
+          "text": "If a program is made of studs on a drum, how big does the drum get?\n\nIn June 1836 Babbage worked it out. One inch a stud, 200 operations on each of four variables: 800 inches of studs. Laid round a single circle, that is a drum about 255 inches across.\n\nOn a part of the page that is hard to read, he seems to wind the track into a spiral instead, on drums 4 inches across, and to end by making them 30 inches high.\n\nThe point is plain. When a program is stored as mechanism, the program sets the size of the part that holds it.\n\nThree or four weeks later, he proposed cards. Babbage draws no conclusion on the page; linking the size to the change is this note’s interpretation.",
+          "references": [
+            {
+              "label": "Vol II p 129, read with its uncertain words marked",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/sources/notes/super-barrels-3-1836.md"
+            },
+            {
+              "label": "The sizing as an illustration, not a cause (§5a)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/docs/super-barrels.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "04 / THE CHANGE TO CARDS, AND THE SAME PROGRAM ON TWO MEDIA",
+          "text": "At the end of June 1836 Babbage suggested Jacquard’s loom, which wove from chains of punched cards, “as a substitute for the Drums”. Every gain he lists is of convenience, extent or keeping; no loss is stated.\n\nDid cards change what the engine could do? Ten days later he has them direct a series of operations and start again from the first: the drum’s cycle.\n\nBuilt only from these pages, the drums and the first cards order the same programs, step for step, with one extra card per cycle to go back to the first.\n\nThe Lean proof makes that general for the two models. It follows from the reading; it is not an independent historical finding.",
+          "references": [
+            {
+              "label": "Vol II p 146 and the history, image 86",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/sources/notes/super-barrels-1834-1836.md"
+            },
+            {
+              "label": "The drum machine (src/drum.rs)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/src/drum.rs"
+            },
+            {
+              "label": "The proof (formal/Babbage/Drum.lean)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/formal/Babbage/Drum.lean"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "05 / ENTRIES DATED A YEAR LATE",
+          "text": "To put the events in order, there are history sheets for 1835 and 1836, whose author is not established. Can they be trusted?\n\nChecked against dated pages, several entries are a year out. Six entries on the 1836 sheet are events of 1835, and three on the 1835 sheet are events of 1836. A ringed note signed “C.B.” points the same way: “This must be 1835”.\n\nOne consequence: the plan of one barrel for each variable belongs to July 1835, under the great drum.\n\nOne entry can only be placed by reading another sheet in full. No date the models rely on changes.",
+          "references": [
+            {
+              "label": "The dating check",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/sources/notes/n003-dating-check.md"
+            },
+            {
+              "label": "The corrections, with evidence and certainty (§5b)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/docs/super-barrels.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "06 / JULY 1836: ONCE, TWICE, THREE TIMES",
+          "text": "A month after the cards, Babbage was working out how to run the same cards more than once. On 31 July, on a sheet headed No 5, one pass of nine cards is written once, twice and three times.\n\nPage 178 gives a lever that moves along one hole each time the cards go back, and two sets of cards that “would do the same thing”. Both are built here.\n\nRun for a fixed number of passes, the sets shorten a program without adding power.\n\nThe lever makes the column a card reads depend on how far the run has got — a forerunner of indexed addressing, stepping through memory by position. It reads an ever wider window of the store, which no fixed deck does for every store, but only with the whole store as the input.\n\nWhich Babbage meant is unresolved.",
+          "references": [
+            {
+              "label": "The card sets of 30–31 July 1836",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/sources/notes/card-sets-july-1836.md"
+            },
+            {
+              "label": "F/061x–F/063x, read",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/sources/notes/f061-063-july-1836.md"
+            },
+            {
+              "label": "The two configurations and their rules",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/docs/card-sets-1836.md"
+            },
+            {
+              "label": "Program size and the three questions (§3.2)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/docs/card-sets-1836.md"
+            },
+            {
+              "label": "The proofs (formal/Babbage/CardSets.lean)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/formal/Babbage/CardSets.lean"
+            },
+            {
+              "label": "The lever with fixed-column inputs (formal/Babbage/LeverFixed.lean)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/formal/Babbage/LeverFixed.lean"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "07 / GENERAL, UNDER FOUR CONDITIONS",
+          "text": "Can a drum that never makes a choice still be a general machine?\n\nA drum of March 1836 can be made to compute anything a counter machine can — an idealised computer that only counts up, counts down and tests for zero — under three conditions. Repetition counts are read from the store, one reading of an ambiguous page. A failed operation ends the run: Model D, a project assumption no page states. And numbers, store and drum are unbounded.\n\nWith Minsky’s theorem, cited, that makes it universal.\n\nWithout Model D the drum never ends of itself. With counts from number cards the question is open.\n\nIt is not a claim that Babbage designed, or saw, a universal computer in March 1836.",
+          "references": [
+            {
+              "label": "The theorem and its assumptions (formal/Babbage/DrumTrap.lean)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/formal/Babbage/DrumTrap.lean"
+            },
+            {
+              "label": "The counter-machine translation (src/minsky.rs)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/src/minsky.rs"
+            },
+            {
+              "label": "Rule 3a, and why it is open",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/docs/semantics.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "08 / HOW A RUN ENDS",
+          "text": "That raises a question that sounds obvious: what counts as the end of a run?\n\nThis note keeps five kinds of ending apart, from passing the last card, which a drum never does, to the model simply stopping watching, which is not a mechanism at all. The figure above sets them side by side.\n\nHow Babbage’s own runs stopped has not been found.",
+          "references": [
+            {
+              "label": "Endings, in three kinds (§5)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/docs/super-barrels.md"
+            },
+            {
+              "label": "drum_never_halts, cards_not_halts (formal/Babbage/Drum.lean)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/formal/Babbage/Drum.lean"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "09 / DECEMBER 1837, AND WHERE THE INPUT STANDS",
+          "text": "December 1837 adds wheels that count how often the cards go back to the first.\n\nDoes it compute more than the July 1836 schedules, run for a fixed number of passes, with normal halting? It depends on where the input n stands at the start.\n\nWith n in the store and on the wheels, on both sides of the comparison, it pulls ahead: 2ⁿ with counts from number cards, and a tower of 2s n high with counts from the store (the lever not covered).\n\nWith n in the store alone, these bounds do not separate it; with counts from number cards it cannot give 2ⁿ.\n\nSwitch the conventions above to see each result and its theorem.",
+          "references": [
+            {
+              "label": "Fixed schedules against December 1837 (§3.6)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/docs/card-sets-1836.md"
+            },
+            {
+              "label": "The proofs (formal/Babbage/Straight.lean)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/formal/Babbage/Straight.lean"
+            },
+            {
+              "label": "tower_halts (formal/Babbage/Tower.lean)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/formal/Babbage/Tower.lean"
+            },
+            {
+              "label": "lever_no_two_pow (formal/Babbage/LeverFixed.lean)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/formal/Babbage/LeverFixed.lean"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "10 / NOT ONE QUESTION BUT SEVERAL",
+          "text": "So was the engine universal? That is the wrong single question.\n\nThe dated designs differ in several independent ways, from how a program is stored to how a run ends. The table below takes them one at a time.\n\nUnder the conditional theorem, with all four of its conditions, it is argued, not proved, that no later design computes a function of fixed-width inputs the drums cannot. On that reading, what the later developments add is size, convenience, uniform addressing, and growth under other conventions.\n\nThe argument rests on the theorem, on Minsky’s theorem, and on the later designs being simulable by a counter machine, which is not formalised. Under the other readings the designs fall in different classes, and some comparisons are open.",
+          "references": [
+            {
+              "label": "The separations, summarised (§3.5)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/docs/card-sets-1836.md"
+            },
+            {
+              "label": "The dated card configurations, 1836–1843",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/docs/expressiveness.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "11 / BROMLEY’S SUPER BARRELS",
+          "text": "This story has been told before. In 1990 Allan Bromley wrote that “super” barrels directed the engine, that they included looping and branching, and that in mid-1836 they were replaced by Jacquard cards.\n\nIf his super barrels are the drums as a system, which is a working assumption, the first and last of those fit the pages.\n\nThe looping and branching do not. On the pages read, they are found only in the mill’s barrels, not at drum level.\n\nBromley cites no sheet, so his account is not shown wrong. His reading stays open.",
+          "references": [
+            {
+              "label": "Against Bromley (§2)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/docs/super-barrels.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "12 / HOW IT WAS CHECKED",
+          "text": "Every theorem named here is in Lean 4 core only (the project’s lake-manifest lists no packages), and no proof is left unfinished.\n\nThe theorems deck_drum37, drum37_count_from_store, drum37_never_halts, the theorems of Drum.lean and CardSets.lean, lever_in_1836, empty37_le_pow, empty37_le_tw, dbl_halts and tower_halts use only the standard axioms propext and Quot.sound. Classical.choice also enters drum_trap_iff, through cards_to_dtrap, and the whole-number separation theorems of Straight.lean and LeverFixed.lean.\n\nThe Rust machines run the decks in the repository’s tests: the drum decks under every medium, No 5 by sets and by lever against the rows of the sheet, and the unrolled decks under the drums and the first cards. The Lean models are not proved to be the Rust machines.\n\nEvery run on this page is produced by the Rust code and shipped as data. The page computes no run; only the p 129 sizing figure does arithmetic in the page. A test re-runs the drum traces with a small interpreter of its own.\n\nThe manuscript readings, and every quotation of Babbage here, are an AI agent’s readings of the Science Museum Group’s images, with the decisive passages compared in a second AI reading."
+        },
+        {
+          "kind": "connection",
+          "text": "The sources, the machines, the decks and the proofs are in the repository. Every run on this page can be stepped through above.",
+          "links": [
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine",
+              "label": "Source: the machines, the decks, the Lean proofs"
+            },
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/docs/super-barrels.md",
+              "label": "The drums: sources, readings, model, proofs"
+            },
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/docs/card-sets-1836.md",
+              "label": "The card sets and the lever of July 1836"
+            },
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/aec7f6c/docs/priority-register.md",
+              "label": "Prior work, and what is not claimed (C8)"
+            },
+            {
+              "href": "/demos/babbage-punched-card/before-punched-card.json",
+              "label": "Every run on this page, as data"
+            },
+            {
+              "href": "/notebook/where-babbages-1836-count-comes-from-decides-what-his-engine-could-compute",
+              "label": "The earlier note: where the 1836 count comes from"
+            }
+          ]
+        },
+        {
+          "kind": "refusal",
+          "title": "WHAT THIS DOES NOT SHOW",
+          "lines": [
+            "That Babbage designed, or saw, a universal computer in March 1836. drum_trap_iff is about an idealised model, and needs the store reading of rule 3a, Model D (which no page states), unbounded numbers and store, and Minsky’s theorem (cited). Without Model D the drum never ends; with counts from number cards the question is open.",
+            "That the drums and the cards were historically equivalent. Their models are the same because the pages read describe the same cycle; a drum ability on a page not read, or in a drawing not found, would be outside both. Bromley’s looping and branching at drum level are unfound, not refuted.",
+            "That the size of the drums caused the change to cards. Babbage’s sizing on p 129 ends, on a low-legibility reading, in a spiral and draws no conclusion; the link is an interpretation.",
+            "Which of the sets, the lever or the barrel Babbage meant, or which of the two 29 July sheets came first. The lever is shown separated only when the whole store is the input; for fixed-column inputs none is shown. The December 1837 separations are proved only with the input on the wheels; with empty wheels these bounds do not separate.",
+            "Historical priority. Unrolling, locality, growth bounds of the Meyer–Ritchie kind and Rojas’s trap are standard techniques; their application to these dated designs was not located in the literature read, which is not proof that it is new. Bromley 1987 and his 1980 reports were not read.",
+            "That the readings are final. They are an AI agent’s, from the Science Museum Group’s images."
+          ],
+          "principle": "Say which page, which reading, and which ending. The answer changes with each."
+        },
+        {
+          "kind": "question",
+          "text": "Were the March 1836 drums universal without Model D, or with repetition counts from number cards only?",
+          "status": "OPEN",
+          "detail": "Still open here: universality of drums with number-card counts under Model D; the lever’s endless tables from fixed-column inputs against a drum’s; whether the sets, the lever or the barrel was meant; the N/003 April entry, which needs A/033; an elevation of the engine, or a drawing of a drum, if one exists; and whether a person reading the manuscripts agrees with the readings this rests on."
+        }
+      ],
+      "sources": [
+        {
+          "title": "C. Babbage, Scribbling Book Vol. XIII (BAB/S/1/13), pp 138–141 (23–24 July 1835), and the history of the engine, images 86–90, the Babbage Papers, Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110069630",
+          "note": "The great drum; “backs and recommences”; the gains of cards. Read in sources/notes/super-barrels-1834-1836.md and super-barrels-2-1835-1836.md."
+        },
+        {
+          "title": "C. Babbage, Scribbling Book Vol. II (BAB/S/1/02, 1835–1837), pp 5, 65, 120, 128–129, 146–150, 178–179, the Babbage Papers, Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+          "note": "The drums of 1836, the sizing of p 129, the cards, the lever and the sets. Read in the three surveys and sources/notes/card-sets-july-1836.md."
+        },
+        {
+          "title": "C. Babbage, notations BAB/F/061x (26 July 1836), F/062x (marked “1”, read as No 1) and F/063x (29 July 1836), F/064x “No 5” (31 July 1836), the Babbage Papers, Science Museum Group",
+          "note": "Read in sources/notes/f061-063-july-1836.md and card-sets-july-1836.md. That F/064x is the “No 5 Not.n” of p 178 is this project’s identification."
+        },
+        {
+          "title": "C. Babbage, history sheets BAB/N/002 and N/003, and the general arrangements A/018–A/020, A/026, A/027, the Babbage Papers, Science Museum Group",
+          "note": "Read in sources/notes/n003-dating-check.md and general-arrangements-drums-1835-1836.md."
+        },
+        {
+          "title": "A. G. Bromley, “Difference and Analytical Engines”, in W. Aspray (ed.), Computing Before Computers, 1990, p 76",
+          "note": "The “super barrels”. Bromley 1987 and his 1980 reports were not read."
+        },
+        {
+          "title": "M. L. Minsky, Computation: Finite and Infinite Machines, Prentice-Hall, 1967",
+          "note": "Counter machines are universal. Cited, not formalised."
+        },
+        {
+          "title": "R. Rojas, “How to make Zuse’s Z3 a universal computer”, IEEE Annals of the History of Computing 20(3), 1998, pp 51–54",
+          "url": "https://doi.org/10.1109/85.707574",
+          "note": "The technique: one loop of arithmetic ended by an operation the machine cannot do."
+        },
+        {
+          "title": "chrishayuk/analytical-engine, commit aec7f6c",
+          "url": "https://github.com/chrishayuk/analytical-engine/tree/aec7f6c",
+          "note": "src/drum.rs, src/cardsets.rs, src/minsky.rs, control/drum/, control/cardsets/, formal/Babbage/ (Drum, DrumTrap, CardSets, Straight, LeverFixed, Tower, Trap), docs/super-barrels.md, docs/card-sets-1836.md, docs/priority-register.md (C8)."
+        }
+      ],
+      "published": "2026-11-29",
+      "revised": "2026-12-02"
+    },
+    "hash": "0f39d7a7f31c42fb1b5c39cf25f82b2c08ce950e93458dbf158f164ac6dc5ba8",
+    "algorithm": "sha256"
+  },
+  {
+    "record": {
+      "id": "N-BABBAGE-ARITHMETIC",
+      "slug": "reconstructing-babbages-1836-arithmetic-processor",
+      "kind": "notebook",
+      "title": "Reconstructing Babbage’s 1836 Arithmetic Processor",
+      "dek": "In January 1836 Babbage charted how his engine’s mill would multiply, divide and take a square root. Rebuilt models are proved correct in Lean, division and root given H-OD, a rule this project proposes; how his mill caught an overshoot is not known.",
+      "abstract": "A note about three of Babbage’s mechanical notations of January 1836 at the Science Museum: multiplication without table (BAB/F/018–020, 11 January, 1028 × 201), division without table (F/021–024, 13 January, 9889 ÷ 49) and square root (F/026–029, 15 January, √40601). Built from a handful of primitives — give off and retain, subtraction or addition with or without carriage, a step of one cage, a counter that runs up — one controller regenerates the multiplication’s bands and products, and one subtract / test / carry-or-restore loop regenerates the 11 compared states of the division and the 11 of the square root, the two differing only in what is subtracted and how it moves. Lean models of the controllers are proved correct and terminating: multiplication within capacity; division and square root conditional on H-OD, this project’s rule for deciding an overshoot before the borrows are made. The charts write “Carriage prevented” on exactly the overshooting subtractions, and their intermediate states are those of subtraction without carriage; set beside Babbage’s 1834 proposal to compare the numbers first and his late-1835 practice of subtracting until a running up and adding back, only that reading writes every compared state on the sheets. The arithmetic is established for the models. The mechanism of January 1836 is not.",
+      "created": "2026-11-29",
+      "version": "1.2",
+      "status": "OPEN",
+      "publication": "published",
+      "authors": [
+        "Chris Hay"
+      ],
+      "lineage": "THREE CHARTS → SHARED PRIMITIVES → ONE LOOP → CARRIAGE PREVENTED → THREE WAYS TO STOP → WHAT IS PROVED",
+      "concepts": [
+        "source-authority",
+        "verification",
+        "programming-languages"
+      ],
+      "related": [
+        "N-BABBAGE-MILL",
+        "N-BABBAGE-SERIES-F",
+        "N-BABBAGE",
+        "N-BABBAGE-CONTROL",
+        "N-BABBAGE-201"
+      ],
+      "media": [],
+      "body": [
+        {
+          "kind": "observation",
+          "label": "01 / THREE CHARTS IN ONE WEEK",
+          "text": "In one week of January 1836, Charles Babbage charted three calculations for the mill of his Analytical Engine: the part of the engine that does the arithmetic.\n\nOn the 11th he charted a multiplication. On the 13th, a division. On the 15th, a square root.\n\nNone of them uses a table of multiples worked out in advance. Each chart follows the calculation through, band by band, as the mill’s wheels change.\n\nHere is the first thing to notice. Every number on the division and root sheets is right.\n\nAnd the columns of numbers on the division sheets, and on the first root sheet, are a fair copy: the starting numbers at the top, the results at the end of each band, and no working anywhere.\n\nSo what would a mill have to do, wheel by wheel, to write these sheets? What happens if we rebuild it in software and run it against them?",
+          "references": [
+            {
+              "label": "BAB/F/018, Multiplication without table (Science Museum Group)",
+              "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502"
+            },
+            {
+              "label": "BAB/F/021, Division without table, sheet 1 of 4 (Science Museum Group)",
+              "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505"
+            },
+            {
+              "label": "The division sheets decoded",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/f-div-f021.md"
+            },
+            {
+              "label": "The square root sheets decoded",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/f-div-track.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "02 / A FEW PRIMITIVES",
+          "text": "How little does a mill need in order to multiply, divide and take a square root?\n\nLess than you might think. Nothing in the reconstruction adds, multiplies or divides whole numbers in one go.\n\nEverything happens on figure wheels. Each wheel holds one figure, and its place in the number is called its cage. The wheels turn one tooth at a time, in nine rows of movement.\n\nWhen a wheel passes between 9 and 0, it is warned. Carriage, Babbage’s word for carrying, acts on those warnings afterwards. Or it is prevented, which will matter later.\n\nAdd giving off and retaining (passing a number to another wheel, with or without keeping a copy), a step that moves every figure up one cage, and a counter that runs up when its work is done. That is all the three operations need.\n\nThe same pieces, tooth by tooth, are in the earlier note on multiplication.",
+          "references": [
+            {
+              "label": "The wheel rules, committed before the multiplication run",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/f-mill-rules.md"
+            },
+            {
+              "label": "The division rules",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/f-div-rules.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "03 / ONE LOOP FOR DIVISION AND SQUARE ROOT",
+          "text": "Division and square root look like different problems. In the rebuilt mill, they are the same loop.\n\nFor each figure of the answer: subtract, then test. If the subtraction did not go too far, make the borrows (carriage, in subtraction) and count one more. If it did, undo the subtraction and step up.\n\nThe only difference between the two is what gets subtracted, and how it moves.\n\nWith nothing else changed, the loop writes the division chart’s 11 compared states and the root chart’s 11, in order. It also gets the right answer on 3,000 random operands.\n\nOne thing it does not work out for itself: it is told how many figures to make and where to start.",
+          "references": [
+            {
+              "label": "The shared loop, band by band, with its audit",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/f-srt.md"
+            },
+            {
+              "label": "The controller (scripts/f_srt.py)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/scripts/f_srt.py"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "04 / “CARRIAGE PREVENTED”",
+          "text": "Six of the subtractions on the two charts go too far: the number taken away is larger than what is left.\n\nOn exactly those six, Babbage wrote “Carriage prevented”.\n\nThat is a puzzle. To prevent the carriage, the mill must know the subtraction has gone too far before the borrows are made. How could it tell?\n\nThis project proposes a rule for it, called H-OD, which reads from the wheels whether the subtraction went too far. It agrees with the charts in 12 cases out of 12, and it is proved to be the same as comparing the two numbers.\n\nBut H-OD is a hypothesis, not something read in Babbage’s papers. Apart from his plans of 1834–35 to compare the numbers first, or to try the subtraction on a copy, every source of 1834 to early 1836 that was read finds out about an overshoot afterwards, from the running up: a borrow leaving the top of the number.",
+          "references": [
+            {
+              "label": "H-OD, its checks, and the archive readings",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/f-overshoot-hypothesis.md"
+            },
+            {
+              "label": "Overshoot detection in the sources, 1834 – early 1836",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/sources/notes/overshoot-detection-1834-1836.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "05 / THREE WAYS TO STOP A FIGURE",
+          "text": "Babbage’s papers give two other ways to stop a figure.\n\nIn 1834 he planned to compare the numbers first. In 1835 he subtracted until the wheels ran up, then added back.\n\nRebuilt on the same wheels, all three ways give correct answers. But only carriage prevented writes every compared state on the charts.\n\nWhy keep the method he kept in 1835? In March of that year Babbage gave his reason, and it was machinery: it needed so few axes (columns of figure wheels) and carriages that “two divisions or even three might be carried on together”.",
+          "references": [
+            {
+              "label": "The three ways, run side by side",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/f-comparator-1834.md"
+            },
+            {
+              "label": "The 1834 passage, read on the image",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/sources/notes/carriage-drawings-and-chart-method-1834-1836.md"
+            },
+            {
+              "label": "The “History of contrivances for Division”, 13 March 1835",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/sources/notes/carriage-drawings-2-1834-1835.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "06 / WHAT IS PROVED",
+          "text": "The rebuilt controllers were also written in Lean, a language for mathematical proofs that a computer checks step by step.\n\nThe proofs are finished: none is left incomplete, and nothing is assumed beyond Lean’s standard axioms.\n\nMultiplication is proved correct as long as the numbers fit on the wheels. Division and square root are proved correct on a condition: that overshoots are decided by H-OD, and that the numbers start from a valid alignment.\n\nThe chart cases themselves are computed in Lean too. Each rung of the ladder says what it rests on.",
+          "references": [
+            {
+              "label": "The milestone: what is proved and what it is evidence of",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/arithmetic-milestone.md"
+            },
+            {
+              "label": "Multiplication (formal/Babbage/Mill.lean)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/formal/Babbage/Mill.lean"
+            },
+            {
+              "label": "Overshoot (formal/Babbage/Overshoot.lean)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/formal/Babbage/Overshoot.lean"
+            },
+            {
+              "label": "Division and square root (formal/Babbage/SRT.lean)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/formal/Babbage/SRT.lean"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "07 / CORRECTNESS IS NOT IMPLEMENTATION",
+          "text": "The proofs say the models compute correctly. They do not say Babbage’s mill did.\n\nDivision and square root rest on H-OD, and no source supports it as his mechanism.\n\nThe Lean and Python versions of the controllers are not proved to be the same program. Lean takes each row cage by cage; Python works in sequence. That they match is argued, not checked by a run.\n\nParts of the machine are left out. The bolting that chooses which wheel gives off, and the gearing, are not in the proofs. The number of figures in a quotient or root is supplied from outside.\n\nAnd every comparison rests on transcriptions of the charts: readings by a coding agent, an AI model, from the Science Museum Group’s images."
+        },
+        {
+          "kind": "connection",
+          "text": "Every rule, run, proof and miss is in the repository.",
+          "links": [
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/arithmetic-milestone.md",
+              "label": "The milestone"
+            },
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/f-srt.md",
+              "label": "The shared loop"
+            },
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/f-comparator-1834.md",
+              "label": "Three ways to stop a figure"
+            },
+            {
+              "href": "/notebook/making-babbages-1836-mill-multiply",
+              "label": "The earlier note: making the 1836 mill multiply"
+            },
+            {
+              "href": "/notebook/why-did-babbage-keep-using-the-number-201",
+              "label": "A related question: why 201?"
+            }
+          ]
+        },
+        {
+          "kind": "refusal",
+          "title": "WHAT THIS DOES NOT SHOW",
+          "lines": [
+            "That Babbage’s mill of January 1836 decided overshoots by H-OD, or by any mechanism acting before the borrows. The charts write the decision; the sources read do not say how it was made.",
+            "Why Babbage moved from comparing first in 1834 to subtracting and restoring in 1835–36, beyond his March 1835 note that the method kept needed fewer axes and carriages. The measured trade-offs belong to this model.",
+            "That the Python and Lean controllers are the same program.",
+            "That the transcriptions are final. They are readings by a coding agent (an AI model) from the Science Museum Group’s images."
+          ],
+          "principle": "Prove what the model computes; say separately what the machine was."
+        },
+        {
+          "kind": "question",
+          "text": "How did the January 1836 charts know, in the band itself, that a subtraction had overshot?",
+          "status": "OPEN",
+          "detail": "Open here: a detection mechanism of late 1835 not yet found (the trial on a copy of March 1835 was passed over); a running up felt before the borrows were all made; or charts written knowing the arithmetic, as specifications of machinery still to be designed. The carriage drawings of 1834–35 read so far show none."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Babbage Papers, BAB/F/018–020: Multiplication without table, 11 January 1836, Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+          "note": "Read from the Science Museum Group’s images at full resolution."
+        },
+        {
+          "title": "Babbage Papers, BAB/F/021–029: Division without table, 13 January 1836, and Square root, 15 January 1836, Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505",
+          "note": "The link is to F/021, sheet 1 of 4 of division."
+        },
+        {
+          "title": "Babbage Papers, Scribbling Book Vol. XIII (BAB/S/1/13), Sketch of the history of the new calculating engine, Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110069630",
+          "note": "History images 89–94: the 1834 feelers (image 91), the comparison of two numbers of 7 March 1835 (p 22), foreseeing carriage (image 92); pp 30–31, “History of contrivances for Division”, 13 March 1835. Read in sources/notes/carriage-drawings-and-chart-method-1834-1836.md and carriage-drawings-2-1834-1835.md."
+        },
+        {
+          "title": "Babbage Papers, Scribbling Book Vol. II (BAB/S/1/02, 1835–1837), Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+          "note": "pp. 14–15 (30 Nov 1835) and 46–47 (31 Dec 1835): division by subtracting until a running up; p. 50 (1 Jan 1836): a subtraction written “without Car.” with its pending carriages 11110."
+        },
+        {
+          "title": "C. Hay, analytical-engine (GitHub)",
+          "url": "https://github.com/chrishayuk/analytical-engine",
+          "note": "The controllers, checks, proofs and results."
+        }
+      ],
+      "published": "2026-11-29",
+      "revised": "2026-12-02"
+    },
+    "hash": "369dee91cbd8aa0cda6969dc92141df95a186872e27399176571542c3bf199b3",
+    "algorithm": "sha256"
+  },
+  {
+    "record": {
+      "id": "N-BABBAGE-CONTROL",
+      "slug": "where-babbages-1836-count-comes-from-decides-what-his-engine-could-compute",
+      "kind": "notebook",
+      "title": "Where Babbage’s 1836 count comes from decides what his engine could compute.",
+      "dek": "In 1836 Babbage wrote that an operation could be repeated a “given variable number” of times, without saying where the number comes from. Read one way, his control cannot reach 2↑↑n, a tower of n 2s; read the other, it can, but not 2↑↑↑n for every n. Both are proved in Lean.",
+      "abstract": "A note about what the control mechanisms of Charles Babbage’s Sketch Books of 1836 to 1838 can compute, at the dates the pages give: one operation repeated a counted number of times (March 1836), combinatorial wheels and backing cards to the first card (December 1837), and backing to any card (30 May 1838). I built a machine with only the rules the pages give, fixed each rule as page, reading or idealisation, and proved theorems about it in Lean. The first conjecture, that no deck that halts computes 2↑↑n, was wrong: it fails as soon as a repetition count may be read from the store, and the page of 7 March 1836 does not say where the count comes from. With repetition counts from number cards, everything a halting deck gives off is below a tower of fixed height. With repetition counts from the store, 2↑↑n is reached and 2↑↑↑n, for every n, is not. Two further steps make the machine general, given Minsky’s theorem: a count set inside the loop it counts, which no page read gives; or a stop at 1 ÷ 0 read as the end of the run, with the unconditional backing card the pages do give (for 30 May 1838 under either reading of repetition counts; for December 1837 only if they come from the store, and otherwise open). With a halt as passing the last card, December 1837 is strictly weaker than May 1838 under both readings. The Lean model and the Rust machine agree on 2,015 decks, which is a test, not a proof. The mathematics is classical; what is new here, as far as the search went, is its application to these pages.",
+      "created": "2026-11-27",
+      "version": "1.2",
+      "status": "OPEN",
+      "publication": "published",
+      "authors": [
+        "Chris Hay"
+      ],
+      "lineage": "SKETCH BOOKS → TRANSCRIPTION → FROZEN RULES → MACHINE → LEAN → REVIEW",
+      "concepts": [
+        "source-authority",
+        "verification",
+        "programming-languages"
+      ],
+      "related": [
+        "N-BABBAGE",
+        "N-TURING-ACE",
+        "N-NINE-CHAPTERS"
+      ],
+      "media": [],
+      "body": [
+        {
+          "kind": "observation",
+          "label": "01 / A NUMBER PUT ON AN AXIS",
+          "text": "How do you tell a machine to do something a certain number of times?\n\nOn 7 March 1836, Babbage wrote down his answer. When an operation is to end “after a given variable number of repetitions”, put that number on an axis, a column of figure wheels. Subtract one before each operation. When the axis runs up, the repetition stops.\n\nIt is a simple counter. But the page leaves one thing out.\n\nIt says the number can change from one use to the next. It does not say where the number comes from.\n\nIt could be punched on a card in advance. Or it could be a number the engine has worked out for itself and holds in its store, the engine’s memory.\n\nThat small gap decides how much this machine can compute.",
+          "references": [
+            {
+              "label": "Scribbling Book Vol. II, Science Museum Group",
+              "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323"
+            },
+            {
+              "label": "The page read at full resolution",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/a9093f5/sources/notes/repetition-count-1836-1842.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "02 / THE CONTROL OF THE SKETCH BOOKS",
+          "text": "Babbage’s Sketch Books give three arrangements for controlling the engine, each with a date.\n\nIn March 1836, one operation can be repeated a counted number of times.\n\nIn December 1837, combinatorial wheels hold a count, and backing cards send the cards back to the first card so that they run again, either a counted number of times or always.\n\nOn 30 May (the year is inferred as 1838), the wheels can be “set to back any No of cards”, not just back to the first.\n\nTwo things hold in every arrangement found. A count is set before the group of cards it counts. And up to April 1842, no page read lets a result of the mill choose between cards, apart from one variant of June 1839, not adopted, within one long addition."
+        },
+        {
+          "kind": "observation",
+          "label": "03 / A CONJECTURE THAT FAILED",
+          "text": "The study began with a guess. Take any deck of cards these dated arrangements accept, and that halts. The guess was that no such deck computes 2↑↑n: 2 raised to itself n times, a tower of 2s.\n\nThe guess was wrong.\n\nA deck of six cards, accepted by the arrangement of December 1837, halts with 2↑↑n for every n of 1 or more.\n\nIt works because the machine, as first built, read a repetition count from the store. The page of 7 March 1836 allows that reading. It does not require it.\n\nThe conjecture was withdrawn in the repository, with the date, rather than quietly replaced."
+        },
+        {
+          "kind": "observation",
+          "label": "04 / TWO READINGS, TWO THEOREMS",
+          "text": "So the page can be read two ways, and each gives a different machine.\n\nSuppose repetition counts come only from number cards. (The wheels may still take computed numbers.) Then everything a halting deck gives off is below a tower of 2s whose height is fixed by the deck. From some n on, it does not give 2↑↑n.\n\nNow suppose repetition counts can come from the store. Then a deck reaches 2↑↑n. But no deck gives 2↑↑↑n, the next level up, for every n.\n\nEach of these is proved in Lean, a language for mathematical proofs that a computer checks step by step.\n\nWhere a single repetition count comes from moves the machine one level."
+        },
+        {
+          "kind": "observation",
+          "label": "05 / ONE STEP NO PAGE GIVES",
+          "text": "Now add one thing to the arrangement of 30 May 1838: a count set inside the group of cards it counts.\n\nWith that, a deck can test whether a counter is zero using arithmetic alone.\n\nThat is enough to imitate a counter machine, a very simple model of a computer that only adds to, subtracts from and tests a few counters. Every counter machine translates into a deck that halts exactly when the machine does.\n\nMinsky’s theorem says that two such counters, with inputs suitably coded, compute every partial computable function. Given that theorem (cited here, not formalised), this machine is general.\n\nBut every dated arrangement refuses those decks. No page read sets a count inside the group it counts."
+        },
+        {
+          "kind": "observation",
+          "label": "06 / OR CHANGE WHAT COUNTS AS THE END",
+          "text": "There is a second way to make the machine general.\n\nSo far, a run ends by passing its last card, and 1 ÷ 0 is an error. Suppose instead that a stop at 1 ÷ 0 is read as the end of the run.\n\nWhile every backing card is counted, nothing changes.\n\nBut the pages also give a card that always orders the backing. With it, 30 May 1838 becomes general under either reading, given Minsky’s theorem. December 1837 does too, if repetition counts come from the store. With counts from number cards only, December 1837 is open.\n\nNo text read treats such a stop as the end of a computation."
+        },
+        {
+          "kind": "observation",
+          "label": "07 / DECEMBER 1837 AGAINST MAY 1838",
+          "text": "Where a count comes from is not the only thing that matters. Where the cards can be sent back to matters as much.\n\nIn December 1837, every card backs to the first. So a halting run is one loop.\n\nWith a halt as passing the last card, December 1837 is strictly weaker than 30 May 1838 under both readings. With a stop at 1 ÷ 0 read as the end and counts from the store, both are general."
+        },
+        {
+          "kind": "observation",
+          "label": "08 / HOW IT WAS CHECKED",
+          "text": "Every theorem named here is in Lean 4, with only its core library, and is checked on every change. No proof is left unfinished.\n\nThe bounds use only the standard axioms propext and Quot.sound. The theorems that make the machine general, and the instances for whole numbers and fractions, also use the classical axiom of choice, through core Lean’s lemmas on division, case analysis and one proof by contradiction.\n\nTwo independent reviews read the proofs against the prose.\n\nThe first found a real gap in the Rust machine, the version of the machine built as a program: it accepted a negative count on the wheels. It also found a theorem stated more strongly than it was proved.\n\nThe second found the proofs sound but the prose wrong in places. A rule said no computed number reaches the wheels, when the constructions rely on it. And “counts from number cards” had to be narrowed to repetition counts. All were put right.\n\nThe Lean model is not proved to be the Rust machine. Instead, the same decks are run through both and compared: nine decks of the study, six counter-machine decks and 2,000 random decks, the random ones with and without the stop at 1 ÷ 0. All 4,015 runs on 2,015 decks agree.\n\nThe May 1838 decks behind section 07, including the larger of two numbers, are run in Rust only."
+        },
+        {
+          "kind": "connection",
+          "text": "Every deck in this note runs in the browser under every dated arrangement at once. The rules, the theorems, the decks and the tests are in the repository.",
+          "links": [
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine",
+              "label": "Source: the machine, the decks, the Lean proofs"
+            },
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/a9093f5/docs/semantics.md",
+              "label": "The rules, each marked page, reading or idealisation"
+            },
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/a9093f5/docs/expressiveness.md",
+              "label": "What the theorems mean, with the correction"
+            },
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/a9093f5/formal/README.md",
+              "label": "The Lean theorems, file by file"
+            },
+            {
+              "href": "/notebook/babbage-reordered-a-program-to-save-ten-turns-of-the-hand",
+              "label": "The first note: Babbage’s programs of August 1837, run"
+            }
+          ]
+        },
+        {
+          "kind": "refusal",
+          "title": "WHAT THIS DOES NOT SHOW",
+          "lines": [
+            "These are theorems about models of the control the Sketch Books describe up to 1838, with numbers and a store of unbounded size. They are not claims about Babbage’s engine as he went on to design it. In 1842 Menabrea writes that if a remainder is nothing “the mill will order other cards”, and Lovelace’s Note G of 1843 has V₁₀, which “decides which of two courses the succeeding processes are to follow”. Nothing here says the historical engine was not general.",
+            "The mathematics is classical: the bounds are of the kind Meyer and Ritchie, Kalmár and Grzegorczyk gave for loop programs; the general machines are Minsky’s; and replacing a branch with arithmetic, with a trap to stop, is Rojas’s technique. What a literature search did not find is this classification of Babbage’s dated mechanisms, the dependence on how the 1836 page is read, or machine-checked proofs of either.",
+            "Five items the search found could not be read: Bromley (2000), Rojas (2021), Copeland and Sommaruga (2015), Kfoury (1980), and Goetze and Nehrlich (1980). Any of them may already say some of this, so nothing here is claimed as first.",
+            "Which complexity class each model is exactly is argued, not proved. Minsky’s theorem is cited, not formalised. That the Lean model and the Rust machine agree is tested on 2,015 decks, not proved."
+          ],
+          "principle": "A page that leaves a word open leaves a theorem open. Prove both, and say which page you read."
+        },
+        {
+          "kind": "question",
+          "text": "If a page does not say where a number comes from, how much of what a machine could compute is in the machine, and how much in the reading?",
+          "status": "OPEN",
+          "detail": "Still open here: whether December 1837, with repetition counts from number cards only, becomes general if a trap ends the run; whether May 1838 can compute x mod y, on which its exact class turns; whether each model is exactly the class it is argued to sit in; and whether a person reading the manuscripts agrees with the transcriptions this all rests on."
+        }
+      ],
+      "sources": [
+        {
+          "title": "C. Babbage, Scribbling Book Vol. II (1835–1837), p. 84, 7 March 1836, BAB/S/1/02, the Babbage Papers, Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+          "note": "“a given variable number of repetitions … put on an axis”. Transcribed at full resolution in the repository (sources/notes/repetition-count-1836-1842.md)."
+        },
+        {
+          "title": "C. Babbage, Scribbling Book Vol. III, pp. 161–165 (December 1837) and reverse pp. 74–75 (“30 May”, the year inferred as 1838), the Babbage Papers, Science Museum Group",
+          "note": "The combinatorial wheels and cards, counted and unconditional backing, and backing to any card. Transcribed in sources/notes/sketchbooks-control.md."
+        },
+        {
+          "title": "L. F. Menabrea, “Sketch of the Analytical Engine invented by Charles Babbage”, trans. and with notes by A. A. Lovelace, Scientific Memoirs 3 (1843), pp. 666–731",
+          "url": "https://www.fourmilab.ch/babbage/sketch.html",
+          "note": "The bell at “the passage through zero or infinity” (p. 685); “the mill will order other cards” (p. 687); Note G (pp. 728–731). Read in sources/notes/menabrea-lovelace-1843-control.md."
+        },
+        {
+          "title": "R. Rojas, “How to make Zuse’s Z3 a universal computer”, IEEE Annals of the History of Computing 20(3), 1998, pp. 51–54",
+          "url": "https://doi.org/10.1109/85.707574",
+          "note": "One loop of arithmetic, ended by an operation the machine cannot do."
+        },
+        {
+          "title": "R. Rojas, “Unconventional universal computation in Babbage’s Analytical Engine”, arXiv:2408.03334, 2024",
+          "url": "https://arxiv.org/abs/2408.03334",
+          "note": "Universality from a backing that depends on a computed result: the step the 1836–1838 arrangements lack."
+        },
+        {
+          "title": "M. L. Minsky, Computation: Finite and Infinite Machines, Prentice-Hall, 1967",
+          "note": "Two counters suffice. Cited, not formalised, and not read for this note."
+        },
+        {
+          "title": "A. R. Meyer and D. M. Ritchie, “The complexity of loop programs”, Proc. ACM National Meeting, 1967; A. Grzegorczyk, “Some classes of recursive functions”, Rozprawy Matematyczne 4, 1953",
+          "note": "The bounds on loops whose count is fixed at entry. Meyer and Ritchie read; Grzegorczyk cited, not read."
+        },
+        {
+          "title": "The literature review",
+          "url": "https://github.com/chrishayuk/analytical-engine/blob/a9093f5/docs/literature-expressiveness.md",
+          "note": "What was read, what was not, and what was not found."
+        },
+        {
+          "title": "chrishayuk/analytical-engine, commit a9093f5",
+          "url": "https://github.com/chrishayuk/analytical-engine/tree/a9093f5",
+          "note": "src/sketch.rs (the machine), control/ (the decks), formal/ (Lean: Termination, Growth, Separation, Tower, GrowthStore, RatSize, Minsky, Trap, Classes), scripts/lean-diff.sh, docs/semantics.md, docs/expressiveness.md, docs/growth-classes.md."
+        }
+      ],
+      "published": "2026-11-27",
+      "revised": "2026-12-02"
+    },
+    "hash": "9145da6cb23e48f1bea2172f8d4ab09e7a90050c3baf1929bfbc487a8276a84a",
+    "algorithm": "sha256"
+  },
+  {
+    "record": {
+      "id": "N-BABBAGE-SERIES-F",
+      "slug": "babbages-1836-mechanical-notation-testing-the-meaning-of-persistent-connections",
+      "kind": "notebook",
+      "title": "Babbage’s 1836 Mechanical Notation: Testing the Meaning of Persistent Connections",
+      "dek": "In January 1836 Babbage charted how every part of his engine moved, and marked the charts with letters he does not explain there. Read as bolts to travelling platforms that last until released, the labels predicted sheets not yet read.",
+      "abstract": "A note about Series F of the Babbage Papers at the Science Museum: the mechanical notation of January 1836, timing charts in which each column is a part of the engine and each row a moment of its cycle. Many columns carry labels, “B 3”, “U 5”, at the head of a band of rows. Read here, as a hypothesis, as a part being bolted to travelling platform 3, or unbolted from platform 5: the platforms are in Babbage’s notebooks of 1835, and he writes “Lock … to Pl. 4” in December 1835. Built from the multiplication sheets, the reading was tested twice on sheets held out from it, with rules and predictions committed before the motion marks were read by a reader not shown them: a coding agent (an AI model), which had the list of labels to find the columns. In the second test, on four sheets of division without a table, four of square root, the ordinary cycle and the notation of carriage, a fresh “B k” moved its part 173 times out of 173, the way F/013’s table gives for platform k 168 times. Parts attached by an earlier B, with no label of their own, moved 37 times out of 43 (37 of 47 if the cells of bands where the paper ends inside the first row are counted as not moving, which adds four such parts), every time the right way; a reading in which only a fresh label moves a part gets 6 (or 10). No part moved in a band where it had been released: 198 cases (251 counting those cells, which add 53). The failures are reported as fully: parts with a bare “B” move, by amounts outside the table; parts with no label yet on their sheet move; and on the carriage sheet three mid-band “B 7”s go the other way from the table. A simulator, written after the scoring, executes the labels as state, band by band, and marks what the tests do not settle as unresolved or unverified. What the motions do to numbers is not reconstructed.",
+      "created": "2026-11-28",
+      "version": "1.2",
+      "status": "OPEN",
+      "publication": "published",
+      "authors": [
+        "Chris Hay"
+      ],
+      "lineage": "THE CHARTS → B AND U → PLATFORMS → FROZEN PREDICTIONS → HELD-OUT SHEETS → SIMULATOR",
+      "concepts": [
+        "source-authority",
+        "verification",
+        "programming-languages"
+      ],
+      "related": [
+        "N-BABBAGE",
+        "N-BABBAGE-CONTROL",
+        "N-BABBAGE-NOTE-G"
+      ],
+      "media": [],
+      "body": [
+        {
+          "kind": "observation",
+          "label": "01 / A CHART OF EVERY MOVING PART",
+          "text": "In January 1836, Babbage charted how his engine would move, one operation after another.\n\nEach chart is a grid. Every column is one part of the engine. The rows are read as moments in the machine’s cycle, so an arrow in a row is read as that part moving.\n\nScattered across the columns are short labels at the head of a band of rows: “B 5”, “U 3”, “U 7 B 4”.\n\nOn these sheets, Babbage never says what B and U mean.\n\nCould we work out what they do from the sheets themselves? This note tests one reading.",
+          "references": [
+            {
+              "label": "BAB/F/021, Division without table, sheet 1 of 4, January 1836 (Science Museum Group)",
+              "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505"
+            },
+            {
+              "label": "The glossary of the notation, with confidence levels",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/fa29a6a/docs/f-glossary.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "02 / BOLTED TO A TRAVELLING PLATFORM",
+          "text": "Here is the reading: “B k” bolts a part to travelling platform k, and “U k” unbolts it.\n\nA travelling platform is a part of the engine that is raised or lowered. While a part is bolted to one, it moves as the platform moves.\n\nThe idea comes from Babbage’s own papers. His notebooks of 1835 lock parts to platforms by number. His multiplication sheet of 5 January 1836 heads twelve platforms with signed figures: platform 3 +1.1, platform 7 −.2.\n\nBut nowhere read here does he spell out B and U. The reading is about what the labels do, not what the letters stand for.",
+          "references": [
+            {
+              "label": "The audit of B and U, and the archive read for it",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/fa29a6a/docs/f-bu-audit.md"
+            },
+            {
+              "label": "Travelling platforms, 1835–1836: the sources",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/fa29a6a/sources/notes/platforms-1835-1836.md"
+            },
+            {
+              "label": "“Lock … to Pl. 4”: Scribbling Book Vol. II p. 42, December 1835",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/fa29a6a/sources/notes/bolting-plates-sources.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "03 / TWO TESTS ON HELD-OUT SHEETS",
+          "text": "A reading built from the multiplication sheets will fit the multiplication sheets. The real question is whether it predicts sheets it has never seen.\n\nSo it was tested twice, on sheets held out from it. Each time, a program turned the sheets’ labels into predictions, and the rules and predictions were committed before the arrows were read.\n\nThe reader of the arrows was shown neither the rules nor the predictions. It was given the list of labels, so it could find the columns.\n\nThe first test’s fixed rule for when a part returns failed, and was dropped.\n\nThe second test, on ten sheets of four kinds, added a new rule: a bolt lasts until a U.",
+          "references": [
+            {
+              "label": "The rules of the second test, frozen",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/fa29a6a/docs/predictions/held-out-2-rules.md"
+            },
+            {
+              "label": "Its scoring protocol, frozen",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/fa29a6a/docs/predictions/held-out-2-protocol.md"
+            },
+            {
+              "label": "The first test’s result",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/fa29a6a/docs/predictions/f015-f016-result.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "04 / A FRESH B MOVES ITS PART",
+          "text": "The first check is the simplest. When a part gets a fresh “B k”, does it move in the band’s first row?\n\nAcross division without a table, square root, the ordinary cycle and carriage, it did: 173 times out of 173. In 168 of those, it moved the way F/013’s table gives for platform k.\n\nAnd a part carrying a U and no B stayed still: 123 out of 123."
+        },
+        {
+          "kind": "observation",
+          "label": "05 / AND IT STAYS BOLTED",
+          "text": "Now the case that tells the readings apart.\n\nTake a part with no label in a band, bolted by a B in an earlier band and not unbolted since.\n\nIf each label is a single instruction, that part should stay still. If a bolt persists, it should move with its platform again.\n\nIt moved 37 times out of 43 (37 of 47 if cells at the paper’s edge are counted as not moving). Every time, it went the way F/013’s table gives for the platform it was bolted to earlier.",
+          "references": [
+            {
+              "label": "The result of the second test, every miss listed",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/fa29a6a/docs/predictions/held-out-2-result.md"
+            },
+            {
+              "label": "The scores, as the scorer wrote them",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/fa29a6a/docs/predictions/held-out-2-scores.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "06 / WHAT FAILED",
+          "text": "Not everything fits.\n\nEvery part with a bare “B”, with no number, moved, mostly by lifts that are not among the twelve platforms.\n\nParts with no label and no earlier B moved 102 times. So the sheets are not self-contained.\n\nOn the carriage sheet, three “B 7”s in the middle of their bands go the other way from the table.\n\nAnd when a part returns could not be tested at all."
+        },
+        {
+          "kind": "observation",
+          "label": "07 / A SIMULATOR OF THE LABELS",
+          "text": "The simulator runs the labels as state, band by band. It keeps track of the parts, the numbered platforms, an unknown resource for each bare B, and bolts that last until a U.\n\nIt was written after the scoring. What the tests support, it marks as supported. What they do not settle, it leaves unknown rather than filling it in.\n\nStep through any held-out sheet and see each simulated motion beside what the reader transcribed.",
+          "references": [
+            {
+              "label": "The simulator (scripts/f_sim.py)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/fa29a6a/scripts/f_sim.py"
+            },
+            {
+              "label": "Its model, entity by entity",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/fa29a6a/docs/f-mech-model.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "08 / HOW IT WAS CHECKED",
+          "text": "The repository’s history shows the order of events: the rules, the protocol and both versions of the predictions were committed before the transcription.\n\nThe transcription was made from full-resolution photographs of the sheets, every column of every band, by one reader: a coding agent, that is, an AI model. It was shown neither the rules nor the predictions. It had the list of labels, to find the columns, and its notes on the first sheet were looked at while it worked.\n\nThe reader is not independent of the project. The strength of the test rests on its having been shown neither the rules nor the predictions.\n\nCells that were cropped or unreadable are counted, but not scored.\n\nSome scoring choices were made after the transcription had been seen: two column names, where the carriage sheet’s mid-band arrows are read, leaving its band-closing labels unscored, which columns count as parts, and reporting four cells at the paper’s edge both ways. All are listed in the result.\n\nAn independent review of the scorer reproduced every count. It also found that the first comparison of the two readings had not scored exactly what the frozen predictions said. That comparison was rescored as frozen, the open conventions are reported both ways, and the first figures stay in the history."
+        },
+        {
+          "kind": "connection",
+          "text": "Every prediction, every mark read, and every miss is in the repository.",
+          "links": [
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/fa29a6a/docs/predictions/held-out-2-result.md",
+              "label": "The second held-out result"
+            },
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/fa29a6a/sources/notes/F021-F033-arrows.md",
+              "label": "The blind transcription, column by column"
+            },
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/fa29a6a/docs/predictions/held-out-2-predictions-v2.md",
+              "label": "The frozen predictions (v2; v1 beside it)"
+            },
+            {
+              "href": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000497",
+              "label": "BAB/F/013, Table multiplication, 5 January 1836 (Science Museum Group)"
+            },
+            {
+              "href": "/notebook/where-babbages-1836-count-comes-from-decides-what-his-engine-could-compute",
+              "label": "The earlier note: what the Sketch Books’ control could compute"
+            }
+          ]
+        },
+        {
+          "kind": "refusal",
+          "title": "WHAT THIS DOES NOT SHOW",
+          "lines": [
+            "What B and U stand for. “Bolt” and “unbolt” is a reading supported by what the labels do and by the platforms of 1835; the words are not written on the sheets read here.",
+            "That the engine computes anything in these charts. No motion here has been turned into a digit; the arithmetic is not reconstructed.",
+            "When a part returns. The rule that it returns with its platform could not be tested: no held-out sheet numbers its platform columns.",
+            "What a bare B attaches to, what moves the unlabelled parts, or how the carriage sheet’s parts are driven. They are left unknown.",
+            "That the transcriptions are final. They are one reading, by a coding agent (an AI model), from photographs. Nor is it claimed that nobody has read these charts this way before."
+          ],
+          "principle": "Freeze the prediction, then read the sheet."
+        },
+        {
+          "kind": "question",
+          "text": "If Babbage’s timing charts describe which parts are connected to which motions, and for how long, can the arithmetic be recovered by running them?",
+          "status": "OPEN",
+          "detail": "Open here: the return-with-platform rule, on a sheet that numbers its platforms; what a bare B attaches to; the carriage sheet’s own motions; the Lock columns; and what the motions do to the figure wheels."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Babbage Papers, Series F: mechanical notations, BAB/F/013–033 (January–March 1836), Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505",
+          "note": "Read from the Science Museum Group’s photographs, at full resolution. BAB/F/013 (aa110000497), F/021 (aa110000505), F/026 (aa110000510)."
+        },
+        {
+          "title": "Babbage Papers, Scribbling Book Vol. II (BAB/S/1/02, 1835–1837), Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+          "note": "Travelling platforms from 30 Nov 1835; “Lock … to Pl. 4”, p. 42, December 1835. Read in sources/notes/bolting-plates-sources.md §3.7."
+        },
+        {
+          "title": "Babbage Papers, BAB/A/029, Method of bolting to platforms for vertical motion of axes, 4 February 1836, Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000163",
+          "note": "The title, read at full resolution; the whole sheet has not been read at full resolution. Read in sources/notes/bolting-plates-sources.md §4.1."
+        },
+        {
+          "title": "Babbage Papers, Scribbling Book Vol. XIII (BAB/S/1/13), Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110069630",
+          "note": "The history of the engine, written from May 1836: locking axes to travelling platforms, 1835. Read in sources/notes/platforms-1835-1836.md."
+        },
+        {
+          "title": "C. Hay, analytical-engine (GitHub), commit fa29a6a",
+          "url": "https://github.com/chrishayuk/analytical-engine",
+          "note": "The predictions, transcriptions, scorer, results and simulator."
+        }
+      ],
+      "published": "2026-11-28",
+      "revised": "2026-12-02"
+    },
+    "hash": "45eb109f38daa41b783f89ad9890dc1a049fda4d2cce8640ac88cda4ba01707c",
+    "algorithm": "sha256"
+  },
+  {
+    "record": {
+      "id": "N-BABBAGE-NOTE-G",
+      "slug": "two-readings-of-ada-lovelaces-note-g-both-make-babbages-engine-a-general-machine",
+      "kind": "notebook",
+      "title": "Two readings of Ada Lovelace’s Note G both make Babbage’s engine a general machine.",
+      "dek": "In Note G, Ada Lovelace says a result of Babbage’s engine chooses between two courses. Read either of two ways (the second with a backing card Babbage described in 1837), that makes his machine general. Her program runs both ways, and as printed.",
+      "abstract": "A note about the control of Babbage’s Analytical Engine as Menabrea’s account of 1842 and Lovelace’s Notes of 1843 describe it, and about her program for the Bernoulli numbers in Note G, run on a reconstruction of the engine’s control. Note G is explicit that a result, zero or greater than zero, chooses between two courses. That the test ends the repetition of Operations 13 to 23 is a reading (A); that the repetition is counted and the test only chooses a step forward is another (B). Proved in Lean: under Reading A, one card, a backing made effective by a result, is enough for every counter machine to run, halting by passing its last card exactly when the machine halts; under Reading B, a forward course is enough together with the unconditional backing card of Babbage’s Sketch Book of December 1837. With Minsky’s theorem, cited, the machine is general under either reading. Lovelace’s table, transcribed from a camera image of the plate, gives −95/126 as printed where B₇ is −1/30; with three changes of three different kinds it gives −1/30, and 1/42 and 5/66 for the neighbouring Numbers. Under Reading B the test variable V₁₀ ends at zero for every n tried, which Reading A does not manage for the two smallest. That the engine is general from a conditional backing is Rojas’s; what is added here is the tie to Note G, both readings, the proofs, and the program run.",
+      "created": "2026-11-27",
+      "version": "1.2",
+      "status": "OPEN",
+      "publication": "published",
+      "authors": [
+        "Chris Hay"
+      ],
+      "lineage": "NOTE G → THE PLATE → TWO READINGS → MACHINE → LEAN → REVIEW",
+      "concepts": [
+        "source-authority",
+        "verification",
+        "programming-languages"
+      ],
+      "related": [
+        "N-BABBAGE-CONTROL",
+        "N-BABBAGE",
+        "N-TURING-ACE"
+      ],
+      "media": [],
+      "body": [
+        {
+          "kind": "observation",
+          "label": "01 / THE ONE PLACE A RESULT CHOOSES",
+          "text": "Could Babbage’s engine make a decision? Could a result it had just worked out change what it did next?\n\nIn the Sketch Books and drawings read here, up to April 1842, no sign of it was found. No result of the mill, the part of the engine that does the arithmetic, chooses which cards act next.\n\nThe published accounts change that. Menabrea’s account of the engine, in 1842, states it as a principle. In 1843, in Note G, one of the notes to her translation of it, Ada Lovelace works an example: Operation 7 brings out zero or a number greater than zero, and “the engine follows the one or the other of the two courses”.\n\nHow the engine would actually do it is not described until Babbage’s autobiography of 1864.",
+          "references": [
+            {
+              "label": "Menabrea and Lovelace, the control passages read",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/a9a0b50/sources/notes/menabrea-lovelace-1843-control.md"
+            },
+            {
+              "label": "Sketch of the Analytical Engine, with Lovelace’s Notes (Fourmilab)",
+              "url": "https://www.fourmilab.ch/babbage/sketch.html"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "02 / TWO READINGS OF ONE SENTENCE",
+          "text": "Note G is clear that a test chooses between two courses. What the two courses are is a matter of reading.\n\nLovelace’s program repeats one group of operations, 13 to 23. The question is what stops the repetition.\n\nUnder Reading A, it goes on until a column of the store called V₁₀ comes to zero. The result ends the loop. In the engine’s terms, it is a backing, turning the cards back to run a group again, that a result makes effective.\n\nUnder Reading B, the repetition is counted, as Lovelace’s Σ(+1)ⁿ⁻² suggests. The test only steps forward, when a Number is finished.\n\nThe text supports both. The archive reading judges Reading A the closer fit."
+        },
+        {
+          "kind": "observation",
+          "label": "03 / LOVELACE’S TABLE, AS PRINTED",
+          "text": "Note G comes with a table: 25 operations that compute B₇, a Bernoulli number in her numbering, whose value is −1/30.\n\nThe table was transcribed from the original camera image of the plate in the Natural History Museum’s copy. The Wikisource transcription turned out to be wrong in several cells.\n\nRun as printed, with the repetition of Operations 13 to 23 done under Reading A, the table gives −95/126.\n\nTwo cells could not be read with certainty, and only one printed copy of the plate has been read."
+        },
+        {
+          "kind": "observation",
+          "label": "04 / THREE CHANGES OF THREE KINDS",
+          "text": "Three changes turn −95/126 into −1/30. They are not three errors by Lovelace. Each is a different kind of change.\n\nOperation 4 divides the wrong way round. That is an error in the printed table, and it has been reported before.\n\nOperation 21 must take B₅ from V₂₃ the second time round, as the text says. This machine cannot advance a variable card, the card that names which column an operation uses, so six cards not in the table do it. That is an adaptation.\n\nOperation 24 adds where B₇ is minus the sum, and the table leaves signs aside. That is a convention.\n\nWith all three, n = 3, 4 and 5 give 1/42, −1/30 and 5/66."
+        },
+        {
+          "kind": "observation",
+          "label": "05 / READING B FITS THE SMALLEST CASES",
+          "text": "Both readings give the right Number for n = 1 to 5. The difference is inside the run.\n\nUnder Reading B, the tests at Operations 7 and 12 are the forward courses the text describes for n = 1 and n = 2. V₁₀ ends at zero every time.\n\nUnder Reading A there is no way to step forward. So for n = 1 and 2 the deck runs operations the engine would skip, and V₁₀ ends at −2 and −1.\n\nThat makes Reading B the more faithful for the two smallest cases. It does not settle which reading is right."
+        },
+        {
+          "kind": "observation",
+          "label": "06 / READING A: ONE CARD IS ENOUGH",
+          "text": "Now the bigger question: is the test Note G describes enough to make the engine a general machine?\n\nThe yardstick is the counter machine, a very simple model of a computer that only adds to, subtracts from and tests a few counters. Minsky showed that two counters are enough to compute every partial computable function, with the inputs suitably coded.\n\nUnder Reading A, add one card to Babbage’s arrangement of 30 May 1838: a backing made effective while a column holds a number greater than zero.\n\nIt is then proved in Lean, a language in which a computer checks every step of a proof, that every counter machine translates into a deck that halts, by passing its last card, exactly when the machine halts. The deck uses nothing else, and every older deck runs as before.\n\nSo, given Minsky’s theorem, which is cited, this machine is general with only the test Note G describes."
+        },
+        {
+          "kind": "observation",
+          "label": "07 / READING B: WITH THE BACKING OF 1837",
+          "text": "Under Reading B the test only steps forward. With every backing counted, the limits of the counted arrangements still hold. That is argued, not proved.\n\nBut Babbage’s Sketch Book of December 1837 has a backing card that “always orders the backing”.\n\nA step forward past that card is a loop that a result ends. With it, every counter machine runs again.\n\nSo the conclusion holds under either reading. What differs is the older card it needs."
+        },
+        {
+          "kind": "observation",
+          "label": "08 / WHAT ROJAS ALREADY SHOWED",
+          "text": "That the Analytical Engine is general, given a conditional backing, is not new.\n\nRojas argued it in 2024, after Bromley (2000). He used a test for zero that backs by amounts punched on cards, and built on it, in prose, indirect addressing and a Turing machine with a finite tape. That result is his.\n\nWhat this note adds is narrower. It takes the primitive from one passage of Note G and reads it two ways, proves both translations in Lean, and runs Lovelace’s program on the same machine."
+        },
+        {
+          "kind": "observation",
+          "label": "09 / HOW IT WAS CHECKED",
+          "text": "Each theorem is in Lean 4, using only its core library. The proofs are checked on every change and use only the standard axioms.\n\nSome operations, like Lovelace’s first, write several columns at once. It is proved that such an operation is equal to one that writes the first column and copies it.\n\nThe Lean model and the Rust machine, a second version of the engine written in the Rust programming language, were run on the same decks and compared. The decks: random decks with each of the new cards; one counter machine (add), on two inputs, under each reading; and Lovelace’s program as printed, corrected and under Reading B, on exact fractions. All 3,720 runs agreed.\n\nThe random decks found one real bug, an overflow in the Rust fractions, now fixed.\n\nTwo independent reviews (commits 15d045d and 5cba933) found no error in the mathematics or in the numbers. They did find a reading stated as fact, and other places where the prose said more than the work. All were corrected."
+        },
+        {
+          "kind": "connection",
+          "text": "Every deck in this note runs in the browser under every arrangement. Choose a reading and a Number and run Lovelace’s program yourself.",
+          "links": [
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/a9a0b50/docs/published-control-1843.md",
+              "label": "The 1842–1843 configuration, both readings, and what follows"
+            },
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/a9a0b50/sources/notes/note-g-table.md",
+              "label": "The Note G table, transcribed row by row"
+            },
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/a9a0b50/formal/Babbage/Note43.lean",
+              "label": "The Lean proofs for both readings"
+            },
+            {
+              "href": "https://commons.wikimedia.org/wiki/File:Diagram_for_the_computation_of_Bernoulli_numbers.jpg",
+              "label": "The plate of Note G (Wikimedia Commons)"
+            },
+            {
+              "href": "/notebook/where-babbages-1836-count-comes-from-decides-what-his-engine-could-compute",
+              "label": "The earlier note: what the Sketch Books’ control could compute"
+            }
+          ]
+        },
+        {
+          "kind": "refusal",
+          "title": "WHAT THIS DOES NOT SHOW",
+          "lines": [
+            "Which reading of Note G is right. Both are worked out; the text supports both, Reading B fits the two smallest cases better, and the archive reading judges Reading A the closer fit overall.",
+            "That the engine was built, or designed in 1843, to do this. The texts state the conditional course as a principle with one worked case; the mechanism is first described in Babbage’s Passages from the Life of a Philosopher (1864).",
+            "That Lovelace’s program is correct for every n. It is run for n = 1 to 5, and the adaptation of Operation 21 works only up to n = 5; nothing is proved about the program itself.",
+            "That the Lean model and the Rust machine agree on every deck. They agree on the 3,720 runs compared, Lovelace’s program among them; that is a test, not a proof. The general theorems are over whole numbers.",
+            "The plate was read from one printed copy; two cells are uncertain. The general result is Rojas’s, and his source, Bromley (2000), could not be read. Nothing here is claimed as first."
+          ],
+          "principle": "When a sentence can be read two ways, build both, and say what each needs."
+        },
+        {
+          "kind": "question",
+          "text": "If a program survives only as a printed table and a few sentences, how much of the machine it ran on can be recovered from the program?",
+          "status": "OPEN",
+          "detail": "Open here: a proof that Lovelace’s program, corrected, computes every Bernoulli number it is given; advancing variable cards without the adaptation; a formal proof that a forward course without the unconditional backing leaves the machine bounded; and whether a person reading the plate and the text agrees with the readings this all rests on."
+        }
+      ],
+      "sources": [
+        {
+          "title": "L. F. Menabrea, “Sketch of the Analytical Engine invented by Charles Babbage”, trans. and with notes by A. A. Lovelace, Scientific Memoirs 3 (1843), pp. 666–731",
+          "url": "https://www.fourmilab.ch/babbage/sketch.html",
+          "note": "“the mill will order other cards” (p. 687); Note G, the two courses (p. 728) and V₁₀ (pp. 730–731). Read in sources/notes/menabrea-lovelace-1843-control.md."
+        },
+        {
+          "title": "A. A. Lovelace, Note G, “Diagram for the computation by the Engine of the Numbers of Bernoulli”, folding plate after p. 722, Scientific Memoirs 3 (1843)",
+          "url": "https://commons.wikimedia.org/wiki/File:Diagram_for_the_computation_of_Bernoulli_numbers.jpg",
+          "note": "Transcribed from the Natural History Museum copy on archive.org (scientificmemoir03memo), leaf 0754; sources/notes/note-g-table.md. Since 1.1 the crops in this note are from that copy’s original camera images (leaves 754, 760 and 762: the plate, pp 728 and 730); 1.0 showed the public-domain scan on Wikimedia Commons, not the copy transcribed."
+        },
+        {
+          "title": "C. Babbage, Scribbling Book Vol. III, p. 162 (December 1837), the Babbage Papers, Science Museum Group",
+          "note": "The card that “always orders the backing”, which Reading B needs. Transcribed in sources/notes/codesign-L023.md §1.2."
+        },
+        {
+          "title": "R. Rojas, “Unconventional universal computation in Babbage’s Analytical Engine”, arXiv:2408.03334, 2024",
+          "url": "https://arxiv.org/abs/2408.03334",
+          "note": "Universality from a conditional backing, after Bromley (2000). The general result is his."
+        },
+        {
+          "title": "A. G. Bromley, “Babbage’s Analytical Engine plans 28 and 28a: the programmer’s interface”, IEEE Annals of the History of Computing 22(4), 2000",
+          "note": "Not read (paywalled); known only through Rojas (2024) and Wikipedia."
+        },
+        {
+          "title": "M. L. Minsky, Computation: Finite and Infinite Machines, Prentice-Hall, 1967",
+          "note": "Two counters suffice. Cited, not formalised."
+        },
+        {
+          "title": "Note G, “Error”, Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Note_G",
+          "note": "Secondary: reports the swapped division of Operation 4. Its figure for the uncorrected program, −25621/630, was not reproduced."
+        },
+        {
+          "title": "chrishayuk/analytical-engine, commit a9a0b50",
+          "url": "https://github.com/chrishayuk/analytical-engine/tree/a9a0b50",
+          "note": "src/sketch.rs (the machine, configurations 1843 and 1843-B), control/note-g-*.txt, tests/note_g.rs, formal/Babbage/Note43.lean and Multi.lean, scripts/lean-diff.sh, docs/published-control-1843.md."
+        }
+      ],
+      "published": "2026-11-27",
+      "revised": "2026-12-02"
+    },
+    "hash": "a7bd7f18cd5bc0a99f0c46c12adbc4ac411a930e85be7a6e3f5afc046e3d0b97",
+    "algorithm": "sha256"
+  },
+  {
+    "record": {
+      "id": "N-BABBAGE-MILL",
+      "slug": "making-babbages-1836-mill-multiply",
+      "kind": "notebook",
+      "title": "Making Babbage’s 1836 Mill Multiply: From Mechanical Instructions to Figure-Wheel Arithmetic",
+      "dek": "Babbage’s chart of 11 January 1836 multiplies 1028 by 201. Turned tooth by tooth, its wheels give his products, the last from its words; a counter of the kind his notebooks describe sets the bands, and in this model multiplies whole numbers that fit.",
+      "abstract": "A note about BAB/F/018–020 of the Babbage Papers at the Science Museum: “Multiplication without table”, 11 January 1836, 1028 × 201, a timing chart of six bands that writes the product after each, and “Bolting plates”, a schedule of the same labels. Read as figure wheels that give off to zero and receive tooth for tooth, a step as one cage higher and “Carry” as a warning acted on later, the chart’s marks give four of the five products Babbage wrote, and all five when the last band’s words are run; rules committed before the run, not blind. Read as bolting that chooses the wheel, an axis bolted to platform 5 gives off from its lower wheel and to 6 from its higher, on all 6 scorable cases of sheets held out from the reading; whether an axis gives off at all is not settled by its bolting. A provisional controller, in which the multiplier’s figure is counted down until it “runs up”, as Babbage’s notebook of March 1836 describes for repetition, writes the bolting of each band, which chooses the gearing, which turns the wheels: from the multiplier 201 it regenerates the chart’s bands, the labels on the columns it models, and (with 1028) the products, and it multiplies numbers the chart never held, checked afterwards. It is a computational hypothesis. After it was built, Babbage’s own description of multiplication without table was read, dated 31 December 1835, eleven days before the chart: it takes the multiplier’s highest figure to a wheel that is “gathered up”, adding the multiplicand “at each tooth”. On 5 December 1835 he times “simple” multiplication (as against “compound”, with a table) as S + n turns of a cycle of 16, which, reading S and n as the multiplier’s digit sum and length, is the controller’s band count; his time of 31 December is one turn more, unexplained. The comparison was made afterwards, not as a test. Which part counted, how the engine knew the multiplier’s length, and the geometry of the gearing are not reconstructed.",
+      "created": "2026-11-28",
+      "revised": "2026-12-02",
+      "version": "1.2",
+      "status": "OPEN",
+      "publication": "published",
+      "authors": [
+        "Chris Hay"
+      ],
+      "lineage": "THE CHART → FIGURE WHEELS → BOLTING CHOOSES THE WHEEL → THE COUNTER → NUMBERS THE CHART NEVER HELD",
+      "concepts": [
+        "source-authority",
+        "verification",
+        "programming-languages"
+      ],
+      "related": [
+        "N-BABBAGE-SERIES-F",
+        "N-BABBAGE",
+        "N-BABBAGE-CONTROL"
+      ],
+      "media": [],
+      "body": [
+        {
+          "kind": "observation",
+          "label": "01 / A MULTIPLICATION ON TWO SHEETS",
+          "text": "On 11 January 1836 Babbage charted “Mult.n without Table, 1028 × 201” in six bands of sixteen rows. Three groups of columns, Multiplicand, Product and Multiplier, each have an axis (A, B, C) with two figure wheels, N.o 1 and N.o 2. After every band he wrote the product: 000000, 001028, 002056, 020560, 205600, 206628. The multiplier, 201, is never written in the table. The bands carry words: “Give off and retain”, “Add to N.os one”, “Step up from one to two”, “Carry”; under the stepped shafts of the figure wheels, “Zeros” and “Figs”. The last band has its words and no shafts at all.",
+          "references": [
+            {
+              "label": "BAB/F/018, Multiplication without table, sheet 1 of 2 (Science Museum Group)",
+              "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502"
+            },
+            {
+              "label": "BAB/F/019, sheet 2 of 2 (Science Museum Group)",
+              "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000503"
+            },
+            {
+              "label": "The transcription of F/018–020",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/1f06d8e/sources/notes/F018.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "02 / FIGURE WHEELS, ONE TOOTH AT A TIME",
+          "text": "Read the marks as wheels: the wheel marked “Zeros” turns back a tooth in each of nine rows until it stands at zero; the wheel marked “Figs”, and the product’s wheel in an addition, turn forward a tooth for each; a step gives each figure to the cage above, as Babbage’s notebook of December 1835 has it (“Product is now on A 2 but on a cage higher”); and a product wheel passing from 9 to 0 leaves a warning, acted on where the chart writes “Carry”. Nothing adds or multiplies numbers. With the rules committed before the run, the wheels give four of the five products Babbage wrote from the marks alone, and the fifth when the last band’s words are run. Take away any one of three rules and they fail: without the cage higher 2 of 5, without retaining the multiplicand 1 of 5, without carriage 1 of 5. The answers were known when the rules were written; this is not a blind test.",
+          "references": [
+            {
+              "label": "The rules, committed before the run",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/1f06d8e/docs/f-mill-rules.md"
+            },
+            {
+              "label": "The run, band by band, with the ablations",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/1f06d8e/docs/f-mill-f018.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "03 / THE BOLTING CHOOSES THE WHEEL",
+          "text": "On F/018–019 an axis gives off from its N.o 1 whenever its Ver column is bolted to platform 5, and from its N.o 2 when bolted to 6. Committed as a rule and scored on sheets of division, square root and the ordinary cycle held out from the reading, against the “Zeros” and “Figs” a blind reader had transcribed: where the rule names a wheel and the marks show one, 6 cases, it is right 6 times (division’s Axis A, square root’s D-C); on 5 cases seen while searching, 5. Whether an axis gives off at all scored worse, as frozen: the rule that an axis gives off only when its Ver is bolted to 5 or 6 was right 21 times of 29, on the unseen cases. Six of the eight misses were on square root’s D-C, where the reader had written “Figs”, often with “Zeros” in the same cell, and two on F/032. Scored afterwards against giving off alone, on all 34 cases seen and unseen, it was right 28 times. Re-read, the D-C cells are two columns: one wheel, under “Figs”, has a shaft pointing down; the other stands at “Zeros” (or “0”) with no shaft. Read so, no wheel there gives off to zero (what the stepped wheel does is not settled), and the rule is right 33 times of 34, the one miss left F/032 band 3. That is a redefinition and a re-reading made after scoring; the frozen 21 of 29 stands. The rule for which way a step goes was not tested by any held-out band.",
+          "references": [
+            {
+              "label": "The rules, committed before the test",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/1f06d8e/docs/f-engage-rules.md"
+            },
+            {
+              "label": "The result, every case",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/1f06d8e/docs/f-engage-result.md"
+            },
+            {
+              "label": "The square-root cells re-read",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/1f06d8e/sources/notes/F027-F029-dc-wheels.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "04 / THE MULTIPLIER SETS THE BANDS",
+          "text": "Nothing on the chart counts the additions. A controller was built to count them, and only afterwards was Babbage’s own description of this operation read, written eleven days before the chart (the page had been skimmed at preview the day before, for other words, and not read). On 31 December 1835, under “To mult.y without table”: “Put A on a Register and stepping axis … Set Register feeler on highest digit of A / Step up which conveys highest digit to mult. app.s below / Gather up the mult. wh. below and at each tooth add Mult.nd over to Product / Continue untill all the fig of Mult.er are used”. The order is the controller’s: highest figure first, the figure taken off the multiplier onto a wheel below, one addition for each tooth of it, until every figure is used. Other notebooks describe related counts: on 5 December 1835, in a cycle for multiplication by table, “Step up multiplier which reduces its first figure to zero and sets lifters”; on 7 March 1836, a count “put on an axis having a carriage”, “a register axis subtr.g unity previous each operation”, and “a running up will take place at end and thus the op.n be suspended”; four days later, on one page, he writes “R” after exactly those additions and subtractions whose result passes through 0000 or 9999. The controller gives the multiplier’s top figure, as it steps out of its axis, onto a counter; turns the counter back a tooth before each addition; and when it runs up, steps. It writes each band’s bolting, the bolting chooses the gearing, the gearing turns the wheels. From the multiplier 201 it gives the chart’s six bands, the labels Babbage wrote on the columns it models in all six, and the six products. It was written knowing the chart, and before the page of 31 December was read; that page corroborates its order and its one addition per tooth (p 24’s time formula of 5 December was transcribed the same day, after the controller and its proof, for another question, and compared with them only that evening; the page’s upper half had been read the day before). This is retrospective corroboration, not a blind test, but not how it counts: Babbage “gathers up” the wheel, where the controller turns a counter back until it runs up and resets it.",
+          "references": [
+            {
+              "label": "Vol II pp 46–47, 31 December 1835, and the early pages read",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/1f06d8e/sources/notes/next-running-up-1836-1837.md"
+            },
+            {
+              "label": "The controller’s band count against Babbage’s times",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/1f06d8e/docs/f-mill-time-1835.md"
+            },
+            {
+              "label": "The controller, and three claims kept apart",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/1f06d8e/docs/f-control-result.md"
+            },
+            {
+              "label": "Counting and running up, February–March 1836",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/1f06d8e/sources/notes/counting-running-up-1836.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "05 / A SCHEDULE THAT REPEATS ITSELF",
+          "text": "“Bolting plates” (F/020) lists the same labels as a schedule, with no numbers: a step, six additions, a step, three additions, a step, an addition. Run on a multiplier chosen to give that pattern (631), the controller agrees with eleven of its thirteen operations. The two it does not are in its third block, which writes the product’s and multiplier’s step and the addition after it entry for entry as the second block does, “Step up from one to two” again, where a continuous run would step from two to one. Run as one sequence, F/020’s labels contradict themselves five times: four in those lines, and once in the multiplicand, where ap is bolted to 4 again without being unbolted. Otherwise the multiplicand labels run on consistently through all three blocks. A pattern restated, a slip in copying, or an omitted transition: the sheet does not say which.",
+          "references": [
+            {
+              "label": "F/020 as one run: every contradiction",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/1f06d8e/docs/f020-schedule.md"
+            },
+            {
+              "label": "BAB/F/020, Bolting plates to multiply without table (Science Museum Group)",
+              "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000504"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "06 / NUMBERS THE CHART NEVER HELD",
+          "text": "Given numbers the chart never held, the controller multiplies them, and every band is checked, not only the answer: each addition adds the multiplicand, each later step multiplies by ten, the product before each step is the multiplicand times the multiplier’s figures used so far, the multiplicand is kept. Every multiplicand to 999 against every multiplier of one or two figures, 110,000 runs, and 2,000 random pairs of up to twenty figures: no failure. Broken on purpose, without carriage or without the cage higher, the same checks fail. And a Lean model of it is proved correct for every pair of whole numbers that fits the wheels: giving off and retaining keeps the number, a give-off with carriage adds exactly, a cage higher multiplies by ten, a counter set to d gives d additions, and the controller always ends with the product, in as many bands as the multiplier’s figures plus their sum. The model takes the rows cage by cage rather than in the program’s order, and names the wheels directly rather than through the bolting. That it matches the Python is argued, not proved, and no run compares the two. Ordinary arithmetic is used only to check, after each run.",
+          "references": [
+            {
+              "label": "The checks",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/1f06d8e/docs/f-control-tests.md"
+            },
+            {
+              "label": "The controller (scripts/f_control.py)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/1f06d8e/scripts/f_control.py"
+            },
+            {
+              "label": "The proof (formal/Babbage/Mill.lean)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/1f06d8e/formal/Babbage/Mill.lean"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "07 / WHAT IS NOT RECONSTRUCTED",
+          "text": "Which part of the engine counted. R2, the multiplier column bolted exactly when the multiplier steps, does not fit this controller’s counter: it never moves in an addition, where that counter is turned back; and on the table-multiplication sheet of 5 January (F/013) the ′R column is marked “Gears with N.o 2” and “Gears with N.o 1”, and a note added on 6 February 1836 says “R & R1 gear with N.o 1 & 2 of A only and R2 R3 are wanted for the other operation”. There, R-wheels are gearing between figure wheels. That argues against R2 as this counter, not against every counting role. How the engine knew how many figures the multiplier had: the digit-counting apparatus of February and March 1836 is not rebuilt, and the controller is told. How a running up suspends an operation: from about 30 November 1835 (an undated page facing one of that date; again on 31 December, p 47) his division subtracts “untill a running up”, and later pages use it to end an operation, to choose the multiplier and to choose a cycle, but no page read says how. How a lift of .4 rather than .2 puts one wheel rather than the other into gear. The bolting of the pinions and carriage parts that turn the wheels. And whether the product’s receiving wheel is chosen by bolting ′p′p or ′P, which is fitted on F/018–019 and F/020."
+        },
+        {
+          "kind": "connection",
+          "text": "Every rule, run, check and miss is in the repository.",
+          "links": [
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/1f06d8e/docs/f-mill-f018.md",
+              "label": "The wheels on F/018–019"
+            },
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/1f06d8e/docs/f-engage-result.md",
+              "label": "Bolting and gearing on the held-out sheets"
+            },
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/1f06d8e/docs/f-control-result.md",
+              "label": "The controller"
+            },
+            {
+              "href": "/notebook/babbages-1836-mechanical-notation-testing-the-meaning-of-persistent-connections",
+              "label": "The earlier note: what B and U do, tested on held-out sheets"
+            }
+          ]
+        },
+        {
+          "kind": "refusal",
+          "title": "WHAT THIS DOES NOT SHOW",
+          "lines": [
+            "That Babbage’s engine of January 1836 multiplied this way. The controller multiplies correctly; that is a property of the controller. Its order (highest figure first, one addition of the multiplicand per unit of the figure, until all figures are used) is the order Babbage describes on 31 December 1835; its band-by-band sequence, its count-down, running up and reset, and the bolting it writes are this project’s.",
+            "Which part counted, or how. R2 is not identified as the counter.",
+            "The physical gearing. The rule that platform 5 or 6 chooses the wheel is a correlation between labels and marks on a few sheets, not a mechanism.",
+            "That the transcriptions are final. They are readings by a coding agent (an AI model) from the Science Museum Group’s images."
+          ],
+          "principle": "Let the mechanism compute; check the answer only afterwards."
+        },
+        {
+          "kind": "question",
+          "text": "Could the January 1836 mill have chosen its own additions, and with which part?",
+          "status": "OPEN",
+          "detail": "Open here: the digit-counting apparatus; which column of the chart, if any, is the apparatus “below” that is gathered up; the extra turn in Babbage’s time of 31 December; how a running up gives notice; the gearing geometry; F/020’s third block."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Babbage Papers, BAB/F/018–020: Multiplication without table, 11 January 1836, and Bolting plates, Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+          "note": "Read from the Science Museum Group’s images at full resolution: F/018 (aa110000502), F/019 (aa110000503), F/020 (aa110000504). The image in this note is from F/018."
+        },
+        {
+          "title": "Babbage Papers, Scribbling Book Vol. II (BAB/S/1/02, 1835–1837), Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+          "note": "p. 24 (5 Dec 1835: “Simple Mult … S + n = time”), pp. 14–15 (30 Nov 1835), pp. 46–47 (31 Dec 1835: “To mult.y without table”), p. 42 (21–23 Dec 1835), p. 68 (about 18–20 Feb 1836), p. 84 (7 March 1836), p. 88 (11 March 1836); also pp. 92, 94. Read in sources/notes/bolting-plates-sources.md, repetition-count-1836-1842.md, counting-running-up-1836.md, running-up-designs-1836.md and next-running-up-1836-1837.md."
+        },
+        {
+          "title": "Babbage Papers, BAB/F/021–032: division, square root and the ordinary cycle, January 1836, Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505",
+          "note": "The held-out sheets of the engagement test; the link is to F/021, sheet 1 of 4 of division."
+        },
+        {
+          "title": "C. Hay, analytical-engine (GitHub)",
+          "url": "https://github.com/chrishayuk/analytical-engine",
+          "note": "The rules, runs, controller, checks and results."
+        }
+      ],
+      "published": "2026-11-28"
+    },
+    "hash": "04e3acd2fbd7705d5288dcd5462c731ac2df88d858af6ee02f98f91417a5c415",
+    "algorithm": "sha256"
+  },
+  {
+    "record": {
+      "id": "N-BABBAGE-201",
+      "slug": "why-did-babbage-keep-using-the-number-201",
+      "kind": "notebook",
+      "title": "Why Did Babbage Keep Using the Number 201?",
+      "dek": "In one week of January 1836 Babbage multiplied by 201, divided to a quotient of 201 and extracted a root of 201. Its figures drive three different paths through the mill. A survey of his other worked examples is inconclusive; admitting a root of 999999 weakens it further.",
+      "abstract": "An open question, not a result. Babbage’s charts of 11, 13 and 15 January 1836 (BAB/F/018–029) multiply 1028 by 201, divide 9889 by 49 (quotient 201) and extract the square root of 40601 (root 201). In each, the figure 2 takes the repetition twice, 0 not at all and 1 once: three control paths of the same operation. Did he choose the operands to exercise them? A survey of every set of operands found in his notations and Scribbling Books of 1835–1839 finds two independent mechanical examples whose figures can be determined (F/001’s multiplier 1021, and the January cluster counted once): both mix 0, 1 and a figure above 1, against 1 of 6 hand-worked examples of three or more figures. Fisher’s exact test gives p ≈ 0.11, for a hypothesis formed after its two supporting observations were seen. A worked root pasted on F/007 (April 1835), root 999999 (inferred), takes the maximum nine repetitions at every figure; if it is admitted as a mechanical observation, which is undetermined, the count is 2 of 3 and p ≈ 0.29. The contrast is confounded with date, operation and length. The note documents an inconclusive result and two possible testing strategies, varied paths and maximum repetition, neither shown to be intended.",
+      "created": "2026-11-29",
+      "version": "1.1",
+      "status": "OPEN",
+      "publication": "published",
+      "authors": [
+        "Chris Hay"
+      ],
+      "lineage": "201 THREE TIMES → THREE PATHS → THE SURVEY → THE COUNTS → 999999 → WHAT IT CANNOT SHOW",
+      "concepts": [
+        "source-authority",
+        "verification"
+      ],
+      "related": [
+        "N-BABBAGE-ARITHMETIC",
+        "N-BABBAGE-MILL",
+        "N-BABBAGE-SERIES-F"
+      ],
+      "media": [],
+      "body": [
+        {
+          "kind": "observation",
+          "label": "01 / 201, THREE TIMES IN FIVE DAYS",
+          "text": "Multiplication without table, 11 January 1836: “1028 × 201” on the cover of F/018. Division without table, 13 January: “Divide 9889 by 49” on the cover of F/021; the quotient is 201, remainder 40. Square root, 15 January: no radicand on the cover, but the table starts from 040601, whose root is 201, remainder 200. Earlier, on F/001 (about 1835), Babbage wrote “Multiply a, b, c, d, by 1021.” No other occurrence of 1028, 9889 or 40601 was found in anything transcribed; 201 recurs once, as the tail of 043201 in a signed addition of 1839, probably by chance.",
+          "references": [
+            {
+              "label": "BAB/F/018, Multiplication without table (Science Museum Group)",
+              "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502"
+            },
+            {
+              "label": "BAB/F/021, Division without table, sheet 1 of 4 (Science Museum Group)",
+              "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505"
+            },
+            {
+              "label": "The hypothesis as opened, before the survey",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/h-201.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "02 / WHAT 2, 0 AND 1 MAKE THE MILL DO",
+          "text": "In multiplication by repeated addition, each figure of the multiplier sets how many times the multiplicand is added before a step: 2 adds twice, 0 steps with no addition, 1 adds once. In division and square root by repeated subtraction, each figure of the result is how many subtractions succeed before one overshoots and is undone: 2 succeeds twice, 0 overshoots at once, 1 succeeds once. So 201 drives the repetition more than once, not at all, and exactly once, in all three operations. Carriage and overshoot do not distinguish it: almost any multiplication carries, and every figure of a division ends with one overshoot whatever its value. The figure 0 is the path an ordinary example tends to miss.",
+          "references": [
+            {
+              "label": "The survey, §3.6",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/h-201-survey.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "03 / BACKWARDS FROM 201?",
+          "text": "9889 is 49 × 201 + 40, and 40601 is 201² + 200. That is consistent with Babbage having chosen 201 and built the division and the root from it. It is also simply what any division or root whose answer is 201 looks like, so the arithmetic does not show how he selected them. He did build a traced division backwards in March 1835, multiplying out 2314 × 436 before tracing the division of the product: the practice existed. Whether he used it in January 1836 is not recorded. The three January examples are counted here as one observation, because they share their result and fall within five days, not because of how they were made.",
+          "references": [
+            {
+              "label": "The March 1835 working (Vol XIII pp 22–24)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/sources/notes/carriage-drawings-and-chart-method-1834-1836.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "04 / THE SURVEY",
+          "text": "Every set of operands for multiplication, division or square root found in the transcribed notations and Scribbling Books of 1835–1839, and in the covers of later notations: 25 rows, 13 distinct sets whose controlling figures can be determined. Prediction, written before the survey but after the January sheets suggested it: the operands of the mechanical notations will mix a figure above 1, a 0 and a 1 more often than hand-worked examples. Among controlling numbers of three or more figures, the mechanical side has 2 of 2 (1021; 201), where random figures would give about 0.11 hits; the hand-worked side has 1 of 6 (10225, from a division of December 1835), about what chance would give (0.49 hits). Fisher’s exact test: p ≈ 0.11. Multiplication alone: 2 of 2 against 0 of 2.",
+          "references": [
+            {
+              "label": "The survey: every row, the counts, the confounds",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/h-201-survey.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "05 / 999999, THE OTHER KIND OF TEST",
+          "text": "Pasted on the cover of F/007, “Ex.ⁿ of Sq.ʳ Root, 8 April 1835”, is a hand working of a square root by subtraction of odd numbers: 19981, 19983 … 19997 subtracted, then “19999 Sign changes”, “Added”; the same with 199981 … and 1999981 …, ending in zeros. The odd numbers give the root as 999999 and the radicand as 999998000001 — inferred, because the start of the working is not on the part read. Every figure is 9: each stage takes the largest possible number of subtractions before its overshoot. If any of these examples was chosen as a test, they test different things: 1021 and 201 vary the control path, 999999 takes the maximum repetition. Neither is shown to have been chosen as a test.",
+          "references": [
+            {
+              "label": "The F/007 reading (survey §1, row 3a)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/h-201-survey.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "06 / THE COUNT DEPENDS ON ONE EXAMPLE",
+          "text": "The survey first counted 999999 as hand-worked. It is the one example that fails the prediction, so it cannot be left off the mechanical side without an independent reason, and none is decisive. For admitting it: it is pasted on a mechanical notation of the same operation, from the same weeks, and may be the example the chart was drawn for. Against: it is a hand working, not a chart; F/007’s own operand was not read; its root is inferred. Admitted, the mechanical count is 2 of 3 and Fisher’s p ≈ 0.29; random figures would give about 0.29 hits among the three. Counting a slip in Babbage’s own writing (he wrote the quotient 10225 as 11225, which has no 0) moves p to 0.04 or 0.11, depending on 999999. No version is evidence of intention: the smallest p needs two choices that both favour the hypothesis, and every test here is of a hypothesis formed after its supporting observations.",
+          "references": [
+            {
+              "label": "The sensitivity analysis (survey §3.8)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/h-201-survey.md"
+            }
+          ]
+        },
+        {
+          "kind": "observation",
+          "label": "07 / WHAT THE CORPUS CANNOT SEPARATE",
+          "text": "Every mechanical example with known operands dates from April 1835 to January 1836; the hand-worked examples run to 1839, through two redesigns. The tables of the later notations, from March 1836 on, were not read for operands — only the title regions of eight of their covers, which carry none; from 1838 those covers name cases in words (“Standard Case”, “36 variations”), and whether the sheets also carry numerical examples is not known. The hand-worked side comes from notebook pages read for other questions. The one passage found in which Babbage says how to choose test values, on 27 July 1836, is about verifying a set of cards against a known answer — “assuming such constants that the coeff. of the series may all be some very simple numbers” — not about exercising the mill.",
+          "references": [
+            {
+              "label": "The corpus and its limits (survey §3.9, §5, §6)",
+              "url": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/h-201-survey.md"
+            }
+          ]
+        },
+        {
+          "kind": "connection",
+          "text": "The survey, every row and every reading, is in the repository.",
+          "links": [
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/h-201-survey.md",
+              "label": "The survey"
+            },
+            {
+              "href": "https://github.com/chrishayuk/analytical-engine/blob/7d8e681/docs/h-201.md",
+              "label": "The hypothesis and its status"
+            },
+            {
+              "href": "/notebook/reconstructing-babbages-1836-arithmetic-processor",
+              "label": "The arithmetic the three charts perform"
+            }
+          ]
+        },
+        {
+          "kind": "refusal",
+          "title": "WHAT THIS DOES NOT SHOW",
+          "lines": [
+            "That Babbage chose 201, 1021 or 999999 as tests, or chose them for what they make the mill do. Small numbers with a zero are also easy to work and check.",
+            "That the January division and root were constructed backwards from 201. Their arithmetic is consistent with it.",
+            "A difference between mechanical and hand-worked examples. Two or three observations cannot establish one, and the comparison is confounded with date, operation and length.",
+            "That the readings are final. They are by a coding agent (an AI model) from the Science Museum Group’s images."
+          ],
+          "principle": "Report the inconclusive result as found; do not drop the example that does not fit."
+        },
+        {
+          "kind": "question",
+          "text": "Did Babbage choose worked examples for what they would make the mill do?",
+          "status": "OPEN",
+          "detail": "Open here: the operands in the tables of the later notations (F/034 on), the operand of F/007’s own chart, and any page in which Babbage says why he chose an example."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Babbage Papers, BAB/F/018–029: Multiplication, division and square root without table, 11–15 January 1836, Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+          "note": "Covers of F/018 and F/021 read for their operands; the square root’s radicand decoded from the table."
+        },
+        {
+          "title": "Babbage Papers, BAB/F/007: Extraction of square root, 8 April 1835, with a pasted working, Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000014",
+          "note": "The link is to Series F; the cover image 216/388 was read at full resolution in part."
+        },
+        {
+          "title": "Babbage Papers, Scribbling Books Vols. II–IV (BAB/S/1/02–04), Science Museum Group",
+          "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+          "note": "The hand-worked examples, 1835–1839; the link is to Vol. II."
+        },
+        {
+          "title": "C. Hay, analytical-engine (GitHub)",
+          "url": "https://github.com/chrishayuk/analytical-engine",
+          "note": "The survey, its readings and its counts."
+        }
+      ],
+      "published": "2026-11-29",
+      "revised": "2026-12-02"
+    },
+    "hash": "4c7d08f67ed5f487b1fc7a67c9442f9f0f21e625b6cb68a9afb1c97fc9d71947",
+    "algorithm": "sha256"
   }
 ]

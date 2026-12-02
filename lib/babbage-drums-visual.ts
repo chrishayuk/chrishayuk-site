@@ -2,7 +2,7 @@
  * the question it raises, and what can be established, kept apart as RECORD,
  * MODEL, PROOF and OPEN. The strips carry every condition the earlier text
  * carried; the acts in lib/babbage-drums-record.ts are the short account.
- * Readings are an AI agent's, unchecked by a person. */
+ * Readings are an AI agent's. */
 export type Kind = "record" | "model" | "proof" | "open";
 export type Strip = { kind: Kind; text: string; names?: string[] };
 export type Folio = { question: string; crops: string[]; strips: Strip[] };
@@ -34,7 +34,7 @@ export const FOLIOS: Record<string, Folio> = {
     crops: ["p129-sizing", "p129-bands"],
     strips: [
       { kind: "record", text: "Vol II p 129, June 1836: “Suppose each stud of Store [?surface] is one inch long / Sup. 200 operations on each variable / there are four vars on each [?axis] / 800 inches”. Round one circle, about 255 inches across: he wrote “circumference”, struck it, and wrote “diameter”." },
-      { kind: "record", text: "On a low-legibility reading he then winds the track as a spiral, 64 turns on drums 4 inches across, and ends “Let Drums be 30 inches high”. That half of the page needs a person’s check." },
+      { kind: "record", text: "On a low-legibility reading he then winds the track as a spiral, 64 turns on drums 4 inches across, and ends “Let Drums be 30 inches high”. That half of the page is hard to read, and the reading is uncertain." },
       { kind: "open", text: "Babbage draws no conclusion on the page. That the size bears on the change to cards three to four weeks later is this note’s interpretation, not his statement." },
     ],
   },
