@@ -18,7 +18,7 @@ function Evidence() {
   return <aside className="drum-conditional" aria-label="What the results rest on">
     <p className="record-voice">A PLATE AND A FEW SENTENCES, READ TWO WAYS · DECKS RUN · THEOREMS IN LEAN</p>
     <p>That a result of the engine chooses between two courses is printed in Note G. What the two courses are is a reading, and both readings are built. Lovelace’s program is run as decks on a reconstruction of the engine’s control; that the engine is general under each reading (under Reading B, with Babbage’s backing card of December 1837) is proved in Lean, given Minsky’s theorem, which is cited.</p>
-    <p className="record-voice">THE TRANSCRIPTIONS ARE AN AI AGENT’S, UNCHECKED BY A PERSON.</p>
+    <p className="record-voice">THE TRANSCRIPTIONS ARE AN AI AGENT’S.</p>
   </aside>;
 }
 

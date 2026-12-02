@@ -16,7 +16,7 @@ export function Pages({ keys, crops = DCROPS }: { keys: string[]; crops?: Record
   return <div className="dv-pages">{cs.map(c => <figure key={c.file} className={`dv-page${c.height > c.width ? " is-tall" : ""}`}>
     <img src={c.src} alt={`${c.shelfmark}: ${c.shows}`} width={c.width} height={c.height} loading="lazy"/>
     <figcaption><span className="dv-page-words">{c.shows}</span><span className="record-voice">{c.shelfmark.toUpperCase()} · {c.credit || "SCIENCE MUSEUM GROUP COLLECTION"}{c.url ? <> · <a href={c.url}>THE SCANS ↗</a></> : null}</span></figcaption>
-  </figure>)}<p className="record-voice dv-pages-note">TRANSCRIPTIONS BY AN AI AGENT, UNCHECKED BY A PERSON</p></div>;
+  </figure>)}<p className="record-voice dv-pages-note">TRANSCRIPTIONS BY AN AI AGENT</p></div>;
 }
 
 export function Question({ text }: { text: string }) {

@@ -12,7 +12,7 @@
  * decks on the repository's own machine (public/demos/babbage-1843) and checks
  * that every column agrees. Theorem names are checked against formal/Babbage
  * at PIN (tests/fixtures/babbage-note-g-lean-names.json). Readings of the
- * plate and the text are an AI agent's, unchecked by a person. */
+ * plate and the text are an AI agent's. */
 import type { Folio } from "./babbage-drums-visual.ts";
 
 export const REPO = "https://github.com/chrishayuk/analytical-engine";

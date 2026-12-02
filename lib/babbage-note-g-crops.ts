@@ -5,7 +5,7 @@
  * the repository's transcription was read from; and Babbage's Sketch Book Vol.
  * III p 162, the control note's crop. Files and regions in
  * public/media/notebook/babbage-note-g/manifest.json. What each shows is an
- * AI agent's reading, unchecked by a person. */
+ * AI agent's reading. */
 import type { DCrop } from "./babbage-drums-crops.ts";
 import { CCROPS } from "./babbage-control-crops.ts";
 

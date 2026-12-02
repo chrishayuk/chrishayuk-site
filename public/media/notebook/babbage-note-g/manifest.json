@@ -14,7 +14,7 @@
   ],
   "how": "the plate, as photographed",
   "resized_to_1600_wide": true,
-  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading, unchecked by a person."
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
  },
  {
   "file": "1843-plate-ops-1-7.jpg",
@@ -31,7 +31,7 @@
   ],
   "how": "the plate, as photographed",
   "resized_to_1600_wide": false,
-  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading, unchecked by a person."
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
  },
  {
   "file": "1843-plate-ops-8-12.jpg",
@@ -48,7 +48,7 @@
   ],
   "how": "the plate, as photographed",
   "resized_to_1600_wide": false,
-  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading, unchecked by a person."
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
  },
  {
   "file": "1843-plate-ops-13-25.jpg",
@@ -65,7 +65,7 @@
   ],
   "how": "the plate, as photographed",
   "resized_to_1600_wide": false,
-  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading, unchecked by a person."
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
  },
  {
   "file": "1843-plate-op-4.jpg",
@@ -82,7 +82,7 @@
   ],
   "how": "the plate, as photographed",
   "resized_to_1600_wide": false,
-  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading, unchecked by a person."
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
  },
  {
   "file": "1843-plate-ops-21-23-repetition.jpg",
@@ -99,7 +99,7 @@
   ],
   "how": "the plate, as photographed",
   "resized_to_1600_wide": false,
-  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading, unchecked by a person."
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
  },
  {
   "file": "1843-plate-ops-24-25.jpg",
@@ -116,7 +116,7 @@
   ],
   "how": "the plate, as photographed",
   "resized_to_1600_wide": false,
-  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading, unchecked by a person."
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
  },
  {
   "file": "1843-p728-two-courses.jpg",
@@ -133,7 +133,7 @@
   ],
   "how": "p 728; the image is stored upside down and on its side: turned 180°, cropped (300, 150, 3300, 2500), then turned 90° clockwise before the region is taken",
   "resized_to_1600_wide": false,
-  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading, unchecked by a person."
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
  },
  {
   "file": "1843-p728-card-23.jpg",
@@ -150,7 +150,7 @@
   ],
   "how": "p 728; the image is stored upside down and on its side: turned 180°, cropped (300, 150, 3300, 2500), then turned 90° clockwise before the region is taken",
   "resized_to_1600_wide": false,
-  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading, unchecked by a person."
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
  },
  {
   "file": "1843-p728-b5-from-v23.jpg",
@@ -167,7 +167,7 @@
   ],
   "how": "p 728; the image is stored upside down and on its side: turned 180°, cropped (300, 150, 3300, 2500), then turned 90° clockwise before the region is taken",
   "resized_to_1600_wide": false,
-  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading, unchecked by a person."
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
  },
  {
   "file": "1843-p730-cycles.jpg",
@@ -184,7 +184,7 @@
   ],
   "how": "p 730; turned as p 728",
   "resized_to_1600_wide": false,
-  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading, unchecked by a person."
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
  },
  {
   "file": "1843-p730-v10-decides.jpg",
@@ -201,6 +201,6 @@
   ],
   "how": "p 730; turned as p 728",
   "resized_to_1600_wide": false,
-  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading, unchecked by a person."
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
  }
 ]
