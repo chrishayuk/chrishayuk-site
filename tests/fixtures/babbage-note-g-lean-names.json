@@ -1,0 +1,201 @@
+{
+ "commit": "a9a0b50",
+ "theorems": {
+  "deck43_accepted": [
+   "Note43",
+   624
+  ],
+  "deck43_plain": [
+   "Note43",
+   606
+  ],
+  "deck43_refused": [
+   "Note43",
+   639
+  ],
+  "deck43_seg": [
+   "Note43",
+   352
+  ],
+  "deckB_accepted": [
+   "Note43",
+   980
+  ],
+  "deckB_plain": [
+   "Note43",
+   958
+  ],
+  "deckB_refused": [
+   "Note43",
+   1000
+  ],
+  "deckB_seg": [
+   "Note43",
+   741
+  ],
+  "exit43": [
+   "Note43",
+   445
+  ],
+  "exitB": [
+   "Note43",
+   858
+  ],
+  "flag43_block": [
+   "Note43",
+   234
+  ],
+  "flagB_block": [
+   "Note43",
+   758
+  ],
+  "flags43_run": [
+   "Note43",
+   311
+  ],
+  "flagsB_run": [
+   "Note43",
+   780
+  ],
+  "good43_append": [
+   "Note43",
+   547
+  ],
+  "good43_deck": [
+   "Note43",
+   582
+  ],
+  "good43_flags": [
+   "Note43",
+   568
+  ],
+  "good43_map": [
+   "Note43",
+   557
+  ],
+  "goodB_append": [
+   "Note43",
+   900
+  ],
+  "goodB_deck": [
+   "Note43",
+   921
+  ],
+  "goodB_map": [
+   "Note43",
+   910
+  ],
+  "halts43": [
+   "Note43",
+   489
+  ],
+  "haltsB": [
+   "Note43",
+   873
+  ],
+  "haltsG": [
+   "Note43",
+   690
+  ],
+  "intArith_copy": [
+   "Multi",
+   89
+  ],
+  "length_flags43": [
+   "Note43",
+   308
+  ],
+  "length_flagsB": [
+   "Note43",
+   738
+  ],
+  "length_upTo43": [
+   "Note43",
+   164
+  ],
+  "loop43": [
+   "Note43",
+   458
+  ],
+  "loopG": [
+   "Note43",
+   662
+  ],
+  "machineG": [
+   "Note43",
+   699
+  ],
+  "machine_halts_of_43": [
+   "Note43",
+   514
+  ],
+  "machine_halts_of_B": [
+   "Note43",
+   881
+  ],
+  "pass43": [
+   "Note43",
+   371
+  ],
+  "passB": [
+   "Note43",
+   808
+  ],
+  "ratArith_copy": [
+   "Multi",
+   92
+  ],
+  "results43_run": [
+   "Note43",
+   417
+  ],
+  "run43_add": [
+   "Note43",
+   110
+  ],
+  "run43_lift": [
+   "Note43",
+   105
+  ],
+  "run43_split": [
+   "Note43",
+   499
+  ],
+  "run43_straight": [
+   "Note43",
+   187
+  ],
+  "run_copies": [
+   "Multi",
+   42
+  ],
+  "run_expand": [
+   "Multi",
+   70
+  ],
+  "seg43_append": [
+   "Note43",
+   150
+  ],
+  "seg43_get": [
+   "Note43",
+   180
+  ],
+  "seg43_self": [
+   "Note43",
+   162
+  ],
+  "seg43_upTo": [
+   "Note43",
+   169
+  ],
+  "step43_lift": [
+   "Note43",
+   94
+  ],
+  "updAll_at": [
+   "Multi",
+   29
+  ]
+ }
+}

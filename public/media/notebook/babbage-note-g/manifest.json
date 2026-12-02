@@ -1,0 +1,206 @@
+[
+ {
+  "file": "1843-plate-title-and-heads.jpg",
+  "width": 1600,
+  "height": 223,
+  "moment": "1843, Note G plate",
+  "source": "https://archive.org/download/scientificmemoir03memo/scientificmemoir03memo_orig_jp2.tar/scientificmemoir03memo_orig_jp2%2Fscientificmemoir03memo_orig_0754.jp2",
+  "copy": "Natural History Museum (London) copy, digitised by the Biodiversity Heritage Library; the original camera image (4368 x 2912), decoded with OpenJPEG",
+  "region": [
+   1217,
+   345,
+   2043,
+   285
+  ],
+  "how": "the plate, as photographed",
+  "resized_to_1600_wide": true,
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
+ },
+ {
+  "file": "1843-plate-ops-1-7.jpg",
+  "width": 660,
+  "height": 292,
+  "moment": "1843, Note G plate",
+  "source": "https://archive.org/download/scientificmemoir03memo/scientificmemoir03memo_orig_jp2.tar/scientificmemoir03memo_orig_jp2%2Fscientificmemoir03memo_orig_0754.jp2",
+  "copy": "Natural History Museum (London) copy, digitised by the Biodiversity Heritage Library; the original camera image (4368 x 2912), decoded with OpenJPEG",
+  "region": [
+   1217,
+   615,
+   660,
+   292
+  ],
+  "how": "the plate, as photographed",
+  "resized_to_1600_wide": false,
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
+ },
+ {
+  "file": "1843-plate-ops-8-12.jpg",
+  "width": 660,
+  "height": 215,
+  "moment": "1843, Note G plate",
+  "source": "https://archive.org/download/scientificmemoir03memo/scientificmemoir03memo_orig_jp2.tar/scientificmemoir03memo_orig_jp2%2Fscientificmemoir03memo_orig_0754.jp2",
+  "copy": "Natural History Museum (London) copy, digitised by the Biodiversity Heritage Library; the original camera image (4368 x 2912), decoded with OpenJPEG",
+  "region": [
+   1217,
+   905,
+   660,
+   215
+  ],
+  "how": "the plate, as photographed",
+  "resized_to_1600_wide": false,
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
+ },
+ {
+  "file": "1843-plate-ops-13-25.jpg",
+  "width": 1315,
+  "height": 600,
+  "moment": "1843, Note G plate",
+  "source": "https://archive.org/download/scientificmemoir03memo/scientificmemoir03memo_orig_jp2.tar/scientificmemoir03memo_orig_jp2%2Fscientificmemoir03memo_orig_0754.jp2",
+  "copy": "Natural History Museum (London) copy, digitised by the Biodiversity Heritage Library; the original camera image (4368 x 2912), decoded with OpenJPEG",
+  "region": [
+   1217,
+   1118,
+   1315,
+   600
+  ],
+  "how": "the plate, as photographed",
+  "resized_to_1600_wide": false,
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
+ },
+ {
+  "file": "1843-plate-op-4.jpg",
+  "width": 660,
+  "height": 172,
+  "moment": "1843, Note G plate",
+  "source": "https://archive.org/download/scientificmemoir03memo/scientificmemoir03memo_orig_jp2.tar/scientificmemoir03memo_orig_jp2%2Fscientificmemoir03memo_orig_0754.jp2",
+  "copy": "Natural History Museum (London) copy, digitised by the Biodiversity Heritage Library; the original camera image (4368 x 2912), decoded with OpenJPEG",
+  "region": [
+   1217,
+   615,
+   660,
+   172
+  ],
+  "how": "the plate, as photographed",
+  "resized_to_1600_wide": false,
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
+ },
+ {
+  "file": "1843-plate-ops-21-23-repetition.jpg",
+  "width": 1315,
+  "height": 165,
+  "moment": "1843, Note G plate",
+  "source": "https://archive.org/download/scientificmemoir03memo/scientificmemoir03memo_orig_jp2.tar/scientificmemoir03memo_orig_jp2%2Fscientificmemoir03memo_orig_0754.jp2",
+  "copy": "Natural History Museum (London) copy, digitised by the Biodiversity Heritage Library; the original camera image (4368 x 2912), decoded with OpenJPEG",
+  "region": [
+   1217,
+   1440,
+   1315,
+   165
+  ],
+  "how": "the plate, as photographed",
+  "resized_to_1600_wide": false,
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
+ },
+ {
+  "file": "1843-plate-ops-24-25.jpg",
+  "width": 1315,
+  "height": 135,
+  "moment": "1843, Note G plate",
+  "source": "https://archive.org/download/scientificmemoir03memo/scientificmemoir03memo_orig_jp2.tar/scientificmemoir03memo_orig_jp2%2Fscientificmemoir03memo_orig_0754.jp2",
+  "copy": "Natural History Museum (London) copy, digitised by the Biodiversity Heritage Library; the original camera image (4368 x 2912), decoded with OpenJPEG",
+  "region": [
+   1217,
+   1600,
+   1315,
+   135
+  ],
+  "how": "the plate, as photographed",
+  "resized_to_1600_wide": false,
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
+ },
+ {
+  "file": "1843-p728-two-courses.jpg",
+  "width": 1480,
+  "height": 614,
+  "moment": "1843, Note G p 728",
+  "source": "https://archive.org/download/scientificmemoir03memo/scientificmemoir03memo_orig_jp2.tar/scientificmemoir03memo_orig_jp2%2Fscientificmemoir03memo_orig_0760.jp2",
+  "copy": "Natural History Museum (London) copy, digitised by the Biodiversity Heritage Library; the original camera image (4368 x 2912), decoded with OpenJPEG",
+  "region": [
+   470,
+   318,
+   1480,
+   614
+  ],
+  "how": "p 728; the image is stored upside down and on its side: turned 180°, cropped (300, 150, 3300, 2500), then turned 90° clockwise before the region is taken",
+  "resized_to_1600_wide": false,
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
+ },
+ {
+  "file": "1843-p728-card-23.jpg",
+  "width": 1480,
+  "height": 107,
+  "moment": "1843, Note G p 728",
+  "source": "https://archive.org/download/scientificmemoir03memo/scientificmemoir03memo_orig_jp2.tar/scientificmemoir03memo_orig_jp2%2Fscientificmemoir03memo_orig_0760.jp2",
+  "copy": "Natural History Museum (London) copy, digitised by the Biodiversity Heritage Library; the original camera image (4368 x 2912), decoded with OpenJPEG",
+  "region": [
+   470,
+   1878,
+   1480,
+   107
+  ],
+  "how": "p 728; the image is stored upside down and on its side: turned 180°, cropped (300, 150, 3300, 2500), then turned 90° clockwise before the region is taken",
+  "resized_to_1600_wide": false,
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
+ },
+ {
+  "file": "1843-p728-b5-from-v23.jpg",
+  "width": 1480,
+  "height": 335,
+  "moment": "1843, Note G p 728",
+  "source": "https://archive.org/download/scientificmemoir03memo/scientificmemoir03memo_orig_jp2.tar/scientificmemoir03memo_orig_jp2%2Fscientificmemoir03memo_orig_0760.jp2",
+  "copy": "Natural History Museum (London) copy, digitised by the Biodiversity Heritage Library; the original camera image (4368 x 2912), decoded with OpenJPEG",
+  "region": [
+   470,
+   2218,
+   1480,
+   335
+  ],
+  "how": "p 728; the image is stored upside down and on its side: turned 180°, cropped (300, 150, 3300, 2500), then turned 90° clockwise before the region is taken",
+  "resized_to_1600_wide": false,
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
+ },
+ {
+  "file": "1843-p730-cycles.jpg",
+  "width": 1600,
+  "height": 380,
+  "moment": "1843, Note G p 730",
+  "source": "https://archive.org/download/scientificmemoir03memo/scientificmemoir03memo_orig_jp2.tar/scientificmemoir03memo_orig_jp2%2Fscientificmemoir03memo_orig_0762.jp2",
+  "copy": "Natural History Museum (London) copy, digitised by the Biodiversity Heritage Library; the original camera image (4368 x 2912), decoded with OpenJPEG",
+  "region": [
+   350,
+   1478,
+   1600,
+   380
+  ],
+  "how": "p 730; turned as p 728",
+  "resized_to_1600_wide": false,
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
+ },
+ {
+  "file": "1843-p730-v10-decides.jpg",
+  "width": 1490,
+  "height": 112,
+  "moment": "1843, Note G p 730",
+  "source": "https://archive.org/download/scientificmemoir03memo/scientificmemoir03memo_orig_jp2.tar/scientificmemoir03memo_orig_jp2%2Fscientificmemoir03memo_orig_0762.jp2",
+  "copy": "Natural History Museum (London) copy, digitised by the Biodiversity Heritage Library; the original camera image (4368 x 2912), decoded with OpenJPEG",
+  "region": [
+   470,
+   2578,
+   1490,
+   112
+  ],
+  "how": "p 730; turned as p 728",
+  "resized_to_1600_wide": false,
+  "reading": "What the crop shows (lib/babbage-note-g-crops.ts) is an AI agent's reading."
+ }
+]
