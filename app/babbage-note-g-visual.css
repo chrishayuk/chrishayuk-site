@@ -1,0 +1,37 @@
+/* "Two readings of Ada Lovelace's Note G", re-edited: the table stepped through, and the two courses. */
+.lg-stepper,.lg-courses{margin:8px 0 24px}
+.lg-stepper>figcaption,.lg-courses>figcaption{font-size:10px;margin-bottom:10px}
+.lg-rows{list-style:none;margin:10px 0;padding:0;display:flex;flex-wrap:wrap;gap:4px}
+.lg-rows li.lg-break{margin-left:10px}
+.lg-rows button{min-width:34px;height:34px;border:1px solid var(--rule);background:transparent;color:inherit;font-family:var(--mono,ui-monospace,monospace);font-size:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;cursor:pointer;padding:2px}
+.lg-rows button small{font-size:8px;margin-top:2px}
+.lg-rows li.is-done button{background:color-mix(in srgb,var(--engine-model,#1d4e89) 10%,transparent)}
+.lg-rows li.is-on button{border-color:var(--engine-model,#1d4e89);box-shadow:inset 0 0 0 2px var(--engine-model,#1d4e89)}
+.lg-now{border:1px solid var(--rule);padding:10px 12px;margin:10px 0}
+.lg-plate{margin:0 0 8px;display:flex;flex-direction:column;gap:4px}
+.lg-plate .record-voice{font-size:9px}
+.lg-row{font-family:var(--mono,ui-monospace,monospace);font-size:14px}
+.lg-stmt{color:var(--muted);margin-left:8px}
+.lg-change{margin:0 0 8px;font-size:13px}
+.lg-change .record-voice{font-size:9px;margin-right:6px;color:var(--engine-open,#8a5a00)}
+.lg-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0}
+.lg-cols>div{border:1px solid var(--rule);padding:4px 8px}
+.lg-cols>div.is-changed{background:color-mix(in srgb,var(--engine-model,#1d4e89) 12%,transparent)}
+.lg-cols dt{font-size:11px;color:var(--muted)}
+.lg-cols dd{margin:0;font-family:var(--mono,ui-monospace,monospace);font-size:15px;overflow-wrap:anywhere}
+.lg-courses svg{width:100%;max-width:620px;height:auto;display:block;margin:6px 0}
+.lg-box{fill:none;stroke:currentColor;stroke-width:1}
+.lg-box-t{font-family:var(--mono,ui-monospace,monospace);font-size:13px;fill:currentColor}
+.lg-edge{fill:none;stroke:currentColor;stroke-width:1.2;color:inherit}
+.lg-cond{stroke:var(--engine-model,#1d4e89);stroke-width:1.6}
+.lg-edge-t{font-size:10px;fill:currentColor}
+.lg-muted{fill:var(--muted)}
+.lg-n{margin-top:8px}
+.lg-paths{border-collapse:collapse;font-size:13px;margin:10px 0;width:100%}
+.lg-paths th,.lg-paths td{border:1px solid var(--rule);padding:4px 8px;text-align:left;vertical-align:middle}
+.lg-paths thead th{font-size:9px}
+.lg-paths tbody th{font-size:9px;white-space:nowrap}
+.lg-paths tr.is-on{background:color-mix(in srgb,var(--engine-model,#1d4e89) 8%,transparent)}
+.lg-chip{display:inline-block;font-family:var(--mono,ui-monospace,monospace);font-size:12px;border:1px solid var(--rule);padding:1px 5px;margin:2px 4px 2px 0}
+.lg-match{font-size:11px;color:var(--muted);margin-left:6px}
+@media (max-width:640px){.lg-cols{grid-template-columns:repeat(2,minmax(0,1fr))}.lg-paths{font-size:12px}}
