@@ -1,0 +1,431 @@
+{
+    "N-BOHM": {
+        "title": "A compiler from 1951 ran. It needed four corrections.",
+        "opening": "In 1951 Corrado Böhm submitted a doctoral dissertation at ETH Zürich. It describes a computer, a language for it in which every statement is an assignment, and a compiler written in that language.",
+        "opening_kind": "chronology",
+        "progression": {
+            "curiosity": "In the title only; the act opens on a date, and the notebook's real question ('If a program has only ever existed on paper, how would you know it was right?') sits at the very end",
+            "context": "Act 01 plus the 'language in five lines' StudySequence, which explains the language well",
+            "experiment": "BohmRunner 'TRY IT / CHANGE IT AND RUN AGAIN' in chapter 2, then runners beside each slip",
+            "discovery": "Acts 03-07: the compiler does not run as printed, the two-branch slip, Knuth's slip, the X clash, and then it compiles itself",
+            "evidence": "Scanned thesis and Knuth pages beside the acts, the 'three multipliers' measures, and the refusal strip"
+        },
+        "unexplained_terms": [
+            "operation code",
+            "instruction numbers",
+            "group (used in act 04; defined only in a figure note)",
+            "trace",
+            "compiles itself / self-hosting",
+            "fully bracketed"
+        ],
+        "longest_unbroken_act_words": 117,
+        "figure_instructions": "Mostly short and practical ('You can type -> for →, pi for π'). The evidence runners slip into implementation detail, e.g. 'The stages alternate two layouts of memory, because the compiler keeps its record of open parentheses where the code it writes keeps intermediate results.'",
+        "conclusion": "The scope is candid (one session, one outside check), but the takeaway calls all four 'slips in its printed text' and says 'the fourth had been reported in 1976', which contradicts the abstract and acts: there, the third was Knuth's 1976 slip and the fourth is a change needed only by this reconstruction.",
+        "scores": {
+            "hook": 3,
+            "progression": 4,
+            "newcomer_clarity": 3,
+            "figure_instructions": 3,
+            "conclusion": 3,
+            "overall": 4
+        },
+        "strength": "'They did not. For the simplest program there is, the compiler as printed writes four numbers and none of them is an instruction.' Act 03 turns on a two-word reply to act 02's set-up, then gives one concrete fact. It reads aloud well and makes the reader want the next act.",
+        "problem": "Act 06: 'This fourth change is of a different kind from the other three: an independent review later found that writing the compiler’s formulas fully bracketed, which the thesis also allows, avoids the clash without renaming anything.' A caveat about provenance and review is attached to the end of the act's one idea (two Xs collide), and the reader also has to keep 'read as algebra' and 'on the machine' apart without help.",
+        "fixes": [
+            "Open act 01 with the closing question ('If a program has only ever existed on paper, how would you know it was right?') before the 1951 dissertation details.",
+            "Move the 'independent review ... fully bracketed' sentence from act 06 into the refusal strip, and end act 06 at 'It does not say a program must avoid them.'",
+            "Rewrite the takeaway so it matches the acts: three slips in the printed text (one reported in 1976), plus a fourth change this reconstruction needed."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-BASIC": {
+        "title": "The manual stopped at line 40.",
+        "opening": "BASIC’s first instruction manual is a typescript from the Dartmouth College Computation Center, dated May 1964 and marked First Draft. Its preface says the college was building a system that “will enable 20 or more people to use the computer at the same time”, and lists what the language for it had to do.",
+        "opening_kind": "context",
+        "progression": {
+            "curiosity": "The title, and act 01's close: the manual prints a whole program 'without any explanation'",
+            "context": "Acts 01-02 and the 'five lines' StudySequence",
+            "experiment": "The runnable first program, the TRY IT runner, and program 3 with its line 30 changed",
+            "discovery": "Act 07 'Line 40': checked against every later BASIC, the interpreter fails on the oldest page",
+            "evidence": "Act 06's checks, the 'three BASICs' measures, and act 08 on the October 1964 manual. Act 08 is evidence presented as an act"
+        },
+        "unexplained_terms": [
+            "WebAssembly",
+            "tokenizer and a parser",
+            "standard output",
+            "coding-horror collection / Vintage BASIC",
+            "zones",
+            "significant figures"
+        ],
+        "longest_unbroken_act_words": 225,
+        "figure_instructions": "Clear and friendly ('Change the sum and run it again'; 'Press RUN: it stops at line 40. Switch on AS IN 1964'). The first TRY IT note ends with a forward reference that does not help: 'Each number takes one of five zones of fifteen columns, as the October 1964 manual describes.'",
+        "conclusion": "The best kind of takeaway: a general lesson (agreeing with everything later can still fail on the original) with its specific cause. The scope is short and honest.",
+        "scores": {
+            "hook": 4,
+            "progression": 4,
+            "newcomer_clarity": 4,
+            "figure_instructions": 4,
+            "conclusion": 5,
+            "overall": 4
+        },
+        "strength": "'They agreed with each other, and my interpreter agreed with them. The oldest page disagreed with all of it.' The payoff of act 07 is short, rhythmic and earned, and it states why it matters without jargon.",
+        "problem": "Act 08 (225 words): 'Page 34 gives the rules for printing a number ... Page 31 gives five zones of fifteen columns ... Page 39 says that INT chops ... Its appendix lists fifteen statements ... The manual prints 26 programs.' After the climax, the act becomes a page-by-page inventory of findings.",
+        "fixes": [
+            "Cut act 08 to one idea (the October manual explains why the May page printed '3.' with a point). Move zones, INT, RND, the fifteen statements and the 26-program tally into a strip.",
+            "In act 06, move the Vintage BASIC normalisation and the PC-BASIC line-ending and prompt caveats into the strip. Keep '103 games and a second BASIC, and everything agreed.'",
+            "Fold act 05 (the Python start and the Rust port) into a strip. All the reader needs is 'an interpreter, running in your browser'."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-CPL": {
+        "title": "A 1966 program said it had not been checked. So I ran it.",
+        "opening": "CPL was designed in the early 1960s by a group at Cambridge and London. Martin Richards cut it down to make BCPL, and BCPL led to B and then C.",
+        "opening_kind": "chronology",
+        "progression": {
+            "curiosity": "Title, and act 02's handwritten 'This draft has not been fully checked'. That is the real hook, and it arrives second",
+            "context": "Act 01 plus the 'CPL in five lines' StudySequence ('a small letter is a whole name')",
+            "experiment": "TRY IT runner and the one-line preprocessor runner, then 'put back' runners for each slip",
+            "discovery": "Acts 03-06: does not compile, runs wrong two ways, notes disagree, then it reads itself",
+            "evidence": "Slip excerpts from the scan, the 'three versions' measures, the refusal strip"
+        },
+        "unexplained_terms": [
+            "preprocessor",
+            "canonical CPL",
+            "implementation alphabet",
+            "tag (as in R.T and R.T.)",
+            "section",
+            "ReadSpaces / NextChar"
+        ],
+        "longest_unbroken_act_words": 150,
+        "figure_instructions": "The slip runners are well framed ('WITH s := c PUT BACK': 'Every word begins twice'). The first preprocessor note asks too much: 'It writes each symbol followed by ø. Names and numbers are marked N̸ and K̸ ... an underlined letter is the letter followed by U+0332, so the easiest thing is to edit the names and numbers.'",
+        "conclusion": "The takeaway is clear, but its 'eleven corrections' must be added up from 7 + 2 + 2 across the acts. The scope is candid ('Whether the program was run in 1966 is not known').",
+        "scores": {
+            "hook": 4,
+            "progression": 4,
+            "newcomer_clarity": 2,
+            "figure_instructions": 3,
+            "conclusion": 3,
+            "overall": 3
+        },
+        "strength": "'Across the top of its first page someone has written by hand: “This draft has not been fully checked”.' This is a real artefact with a human voice in it, and it sets up the whole investigation in one line.",
+        "problem": "Act 03: 'Three sections open with one tag and close with another: R.T and R.T., R.U.W and R.U.W., R.S. and R.S. One call is to Proprocessor. One case has no colon.' A slip inventory written in the program's own terms, before a newcomer knows what a tag or section is.",
+        "fixes": [
+            "In act 03, keep one example (R.T versus R.T., where a dot makes a different tag) and the 'standard is eight names' point. Move the rest of the list into a strip.",
+            "Explain 'preprocessor' in act 02 in plain words (a program that turns CPL as typed on a real keyboard into the language's printed form) before quoting 'implementation alphabet'.",
+            "Open act 01 on the handwritten warning or the C lineage as a question, not with a sentence of dates. In act 06, move the 'etc.' and canonical-output caveats into the strip."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-JOSS": {
+        "title": "In 1965, the computer learned to say I.",
+        "opening": "JOSS ran on the JOHNNIAC at RAND from 1963. You sat at an electric typewriter with a two-colour ribbon and typed a line in green; JOSS did what it said, or kept it as a step of a program, and answered in black.",
+        "opening_kind": "context",
+        "progression": {
+            "curiosity": "The title is excellent, but its promise ('learned to say I') is only paid off in the middle of act 04",
+            "context": "Act 01 scene-setting, and 'JOSS in five lines'",
+            "experiment": "The console figure ('SIT AT THE CONSOLE'), the Go runner, and the 1964/1965 year switch",
+            "discovery": "Act 04 (pronouns 'to reinforce the model'), then a second, unrelated discovery in acts 06-07 (JOSS's logarithm cuts off instead of rounding)",
+            "evidence": "Measures of 689/78/5 lines, the row-72 excerpt, Shaw's 'Check it' note, the refusal strip"
+        },
+        "unexplained_terms": [
+            "JOHNNIAC",
+            "parser and an evaluator",
+            "form (as in 'the form for the answers')",
+            "correctly rounded library",
+            "range reduction",
+            "octal"
+        ],
+        "longest_unbroken_act_words": 245,
+        "figure_instructions": "The console figure is inviting and the year comparison is neat. The Go runner note is far too long: 'With a = 1 it gets as far as step 1.3 and finds there is no form 1. On the paper, type Form 1: and then a line with five blanks, such as a = __ b = __ c = __ roots: ___.____ ___.____ and fix step 1.3 to type five values.'",
+        "conclusion": "The takeaway is about the 767 replayed lines and log rounding. It says nothing about the 'I' story the title and dek promise, so the conclusion and the hook point at different notebooks.",
+        "scores": {
+            "hook": 4,
+            "progression": 3,
+            "newcomer_clarity": 3,
+            "figure_instructions": 3,
+            "conclusion": 2,
+            "overall": 3
+        },
+        "strength": "'So in 1965 the computer began to say I, to feel like someone you were talking to. Every chat assistant makes the same choice now.' A surprising historical fact linked in two plain sentences to something every reader knows.",
+        "problem": "Act 06 (245 words): 'The five transcripts have 385 lines typed by the user and 767 typed by JOSS that the pages show, not counting the blank lines of pages a typist had copied. All 767 come out the same: 689 column for column ...' Counts and last-digit arithmetic fill an act, and the notebook's second story crowds out its first.",
+        "fixes": [
+            "Open act 01 with the two lines 'Zero divisor.' / 'I have a zero divisor.' and Shaw's reason, then give the JOHNNIAC context.",
+            "Split act 04. Keep the pronoun story in the act, and move the column shift and 2·10*(-2) into the existing year-comparison figure and the strip.",
+            "Compress act 06 to 'five figures were one digit off; JOSS's own logarithm cut off where it should round' and move the 385/767/689 counts into the strip. Give the takeaway a sentence on the 'I'."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-MOUSE": {
+        "title": "The port matched. The reference was wrong.",
+        "opening": "Mouse is a programming language that fits on a magazine page. Peter Grogono published it in BYTE in July 1979, with the interpreter printed as 198 lines of Pascal.",
+        "opening_kind": "observation",
+        "progression": {
+            "curiosity": "Title plus act 01's 'fits on a magazine page', then act 03's 'believe, but did not check'",
+            "context": "Act 01 and 'Mouse in five lines'",
+            "experiment": "TRY IT countdown runner, the Figure 1 runner, and Lane's four-line test",
+            "discovery": "Acts 04-06: line 176's minus, the 1980 reader letter, and 33 versus 1",
+            "evidence": "BYTE scans of the listing, letter and reply, the 'three interpreters' measures, the refusal strip"
+        },
+        "unexplained_terms": [
+            "port",
+            "reference (the C version)",
+            "macro",
+            "parameter",
+            "byte for byte",
+            "PARBAL / what lines 175-176 count"
+        ],
+        "longest_unbroken_act_words": 93,
+        "figure_instructions": "Clear and minimal, the best in this set: 'The loop runs while N is above zero. N N. 1 - = is N = N − 1.' and 'A sets its Q to 1, then runs its parameter, which calls B. B sets its own Q to 33. A should still print 1.'",
+        "conclusion": "The takeaway is a crisp, transferable lesson ('A port can match its reference exactly and still be wrong'), and the scope is short and honest.",
+        "scores": {
+            "hook": 4,
+            "progression": 5,
+            "newcomer_clarity": 3,
+            "figure_instructions": 5,
+            "conclusion": 4,
+            "overall": 4
+        },
+        "strength": "'He found them “during two evenings of studying the interpreter listing, with no machine use whatever.” ... The correction was in print within a year. It did not reach the C.' Act 05 ends on a short, ironic sentence that carries the whole thesis.",
+        "problem": "Act 06 opens: 'The port guessed the correction to the misprint. This bug it copied from the C without anyone knowing it was there.' 'This bug' is never named in the act (it lives in the figure above), so 'the port prints 1' means nothing in a straight read-through. The act then lists listing 5 and page 204 slips, which are detail.",
+        "fixes": [
+            "In act 06, name the bug before referring to it: 'Lane's second bug: a macro shared its variables with the macros it called, so his four-line test prints 33 where it should print 1.'",
+            "In act 04, say in one clause what lines 175-176 count (how deeply macro calls and parameters are nested), so 'one of them adds' makes sense.",
+            "Move the listing 5 and page 204 slips from act 06 into the strip, and end the act on 'the port prints 1'."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-TURING-ACE": {
+        "title": "Turing’s 1945 computer, run as written.",
+        "opening": "In 1945, at the National Physical Laboratory, Alan Turing wrote a report called Proposed Electronic Calculator: a design for a stored-program computer, which the report’s cover calls an Automatic Computing Engine. It describes the memory, the logical control, the arithmetic and the circuits, down to the valves.",
+        "opening_kind": "chronology",
+        "progression": {
+            "curiosity": "Weak. The title has no tension (and is slightly misleading, since the programs do not run as written); the question 'were its example programs ever more than drafts?' comes at the end",
+            "context": "Acts 01-03, the machine figure and the delay-line figure. Good, but long",
+            "experiment": "'STAND AT THE MACHINE', the six-times-seven job, and the 'tick the box for as printed' runners",
+            "discovery": "Acts 04-07: cards disagree with the table, INDEXIN and CALPOL fail as printed, DISCRIM misreads a sign digit",
+            "evidence": "The INDEXIN six-run measures, quoted tables and the refusal strip"
+        },
+        "unexplained_terms": [
+            "stored-program computer",
+            "temporary storage (TS 6, TS 27)",
+            "bury / dig up a return address",
+            "subsidiary",
+            "valves",
+            "sign digit"
+        ],
+        "longest_unbroken_act_words": 167,
+        "figure_instructions": "The run-as-printed checkbox is a good device and its notes are short. The instruction StudySequence is heavy for a newcomer: 'Digits 5-8 are 0010, type M. Digits 10-14 are 00111: 28, least significant digit first.'",
+        "conclusion": "The takeaway is clear and states what failed. The scope is candid about drafts, choices and what was not read.",
+        "scores": {
+            "hook": 2,
+            "progression": 3,
+            "newcomer_clarity": 2,
+            "figure_instructions": 3,
+            "conclusion": 4,
+            "overall": 3
+        },
+        "strength": "Act 02: 'by the time it is ready, the next “would have gone by before we were ready to apply it; we should always just miss the boat”'. A physical, quotable image that makes delay-line memory intuitive.",
+        "problem": "Act 05: 'INDEXIN shifts the digits it has built sixteen places to move them into place, and then takes the half of the result they have just left. With all three corrections it works, and, given a position in TS 27 as its description says, leaving out any one of them stops it.' This is machine-level reasoning a newcomer cannot follow, with qualifications stacked in one sentence.",
+        "fixes": [
+            "Open with the tension: 'Turing's report prints two programs. Neither runs as printed.' Put the drafts question here, before the NPL chronology, and retitle to match.",
+            "In act 04, move the card-by-card differences (ADD 'A', OR/AND, TS 8/TS 4) and the blind second-model reading into the strip. Keep 'three of the thirteen cards disagree with the table'.",
+            "In act 05, state each correction in plain words (fetch, not store; dig up, not bury; the wrong half) and move the 'would not have shown in Turing's own use' paragraph into evidence."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-IPLV": {
+        "title": "Its manual printed a trace. So I could check.",
+        "opening": "The computers of the 1950s were built to calculate, and the IPL-V manual begins there: “We now recognize that the digital computer is a device for manipulating symbols of any kind, in any way. Its genesis, however, lies in the desk calculator.” Allen Newell, J. C. Shaw and Herbert Simon wanted programs that worked on symbols, proving theorems and playing chess, and IPL was built for them around a different way of holding data: the list.",
+        "opening_kind": "context",
+        "progression": {
+            "curiosity": "The title assumes the reader knows what a trace is. Act 01's 'symbols, not numbers' framing is interesting but becomes a tutorial",
+            "context": "Acts 01-02: lists, available space, the IPL computer, plus the IplvMoments list figure (good)",
+            "experiment": "IplvMoments steps, the F1 runner, the R62 'find the wrong Q' puzzle",
+            "discovery": "Act 03 (46 trace lines agree), act 04 (the count settles the Logic Theorist's effort), act 06 (same 23 proofs), act 08 (mistake printed on purpose)",
+            "evidence": "Trace and memorandum scans, storage screenshots, the refusal strip"
+        },
+        "unexplained_terms": [
+            "push-down list",
+            "interpretation cycles",
+            "basic process",
+            "description list / attribute",
+            "test cell / communication cell",
+            "J10, J11, Q15, Q7 codes"
+        ],
+        "longest_unbroken_act_words": 240,
+        "figure_instructions": "The IplvMoments notes are excellent: they say what to look at and why. The runner notes lapse into codes: 'E1 has Q = 3 in its first instruction, which asks for a trace, and F1 has Q = 4, which passes it on.'",
+        "conclusion": "The takeaway is accurate but leans on 'trace' and 'cycle count' without saying why they matter. The scope's 'one system the manual does not name' is puzzling to a reader.",
+        "scores": {
+            "hook": 3,
+            "progression": 3,
+            "newcomer_clarity": 2,
+            "figure_instructions": 3,
+            "conclusion": 3,
+            "overall": 3
+        },
+        "strength": "Act 08: 'One routine, R62, is printed with a wrong Q code, and the reader is asked to find it. Run as printed, it does not do what the error suggests, which is to go round for ever. It stops and answers W1.' A puzzle, an expectation and a surprise in three sentences.",
+        "problem": "Act 05 (240 words): 'on the description list the attribute Q15, its tree form, and Q7, the name, whose value is the text *2.01; and the expression, with I0, implies, in its head and a sublist for each side. When it comes to prove *2.01, the description list has three more attributes: Q2 = 4 ...' A storage dump in prose. It belongs in the screenshot captions and a strip.",
+        "fixes": [
+            "Cut act 01 to its observation (computers calculated; AI needed symbols; a list is a chain of linked cells) and let the IplvMoments figure carry available space. Move the long quotations to a strip.",
+            "Reduce act 05 to two ideas: a theorem is stored as a list, exactly as the 1963 memo says, and the program caches three counts on it to skip hopeless matches. Move the Q codes and page references into the strip.",
+            "In act 04, say in plain words why the count matters ('the Logic Theorist measured its own effort in these cycles') before giving the 98.3-98.7 per cent result."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-LANING-ZIERLER": {
+        "title": "A 1954 manual asked for trouble reports. So I sent some.",
+        "opening": "In 1952 J. H. Laning Jr. of the MIT Instrumentation Laboratory wrote a program that let Whirlwind I take mathematics typed as mathematics, and with N. Zierler made it a usable system by May 1953. Equations typed on a Flexowriter were punched on paper tape, translated into Whirlwind’s own instructions, and the answers typed back.",
+        "opening_kind": "chronology",
+        "progression": {
+            "curiosity": "The title is a great hook, but the dek and the 330-word abstract give away every result before the first act",
+            "context": "Acts 01-04 and 'five lines'. Act 02 is archival provenance (progress reports, the March 1953 listing) rather than context",
+            "experiment": "Many runners: first equations, cosine table, a/b/c, two zeros side by side, TPK, the innocuous change, the lead-pursuit tape",
+            "discovery": "Scattered: the troubles in acts 05 and 07, the 'ran the first time' detour in act 08, and the real outside check (Whirlwind's own page) last, in act 09",
+            "evidence": "Manual excerpts, the 'troubles to report' measures, Knuth's letters, the refusal strip"
+        },
+        "unexplained_terms": [
+            "CP / SP / SR / CR",
+            "one's-complement adder",
+            "x|N / v|N",
+            "Gill's method / Runge-Kutta",
+            "D equations",
+            "superscript variables"
+        ],
+        "longest_unbroken_act_words": 257,
+        "figure_instructions": "Instructions are present but long, with reasoning and caveats in them. For example, the TPK note: 'On the left it is −0, which this reconstruction refuses, so the run stops with an alarm of its own wording. On the right every zero is +0, so the reconstruction cannot tell it from one set by n = 0 and the run goes on, still breaking the rule.'",
+        "conclusion": "The takeaway is a 100-word list of three troubles plus a tolerance figure, not a single idea. The scope is thorough but reads like a methods paragraph.",
+        "scores": {
+            "hook": 4,
+            "progression": 2,
+            "newcomer_clarity": 2,
+            "figure_instructions": 2,
+            "conclusion": 2,
+            "overall": 2
+        },
+        "strength": "Act 03: Laning's 1976 line, 'I lived in fear that someone would write a perfectly reasonable algebraic expression that my system would not analyze correctly.' It follows a concrete a/b/c example the reader can run. It is human, funny and well placed.",
+        "problem": "Act 05: 'It approximates page 13 by the sign of zero, refusing −0 and allowing +0, and since my inference is that a computed zero is −0, it types ten lines and then ALARM EQUATION 2 PRECEDED BY 109. That alarm rests on the inference, not on the manual, which names no alarm for it.' The act's finding (Knuth's example breaks a 1954 rule) is buried under the reconstruction's own hedges.",
+        "fixes": [
+            "Rebuild the acts around the title: the manual's request, then the three troubles (one short act each), then the one page Whirlwind typed. Move act 02's archival paragraph and act 08's speed figures into strips.",
+            "Cut the abstract to three sentences and the dek to one. Move the '4.2 parts in ten million' tolerances and the v|N detail into the evidence.",
+            "In act 05, state the finding in two sentences and move how the reconstruction handles +0/−0 and the ALARM into the figure note or a strip. Reduce the takeaway to one sentence."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-GEORGE": {
+        "title": "A handwritten program from 1958 runs again, to the last binary digit.",
+        "opening": "GEORGE was written by Charles Hamblin at the New South Wales University of Technology in 1957 and 1958, for its English Electric DEUCE. The manual opens: “GEORGE, or the General Order Generator, is a program for DEUCE permitting mathematical problems to be presented to the machine in a simple “addressless” instruction language, here called “G-code”.”",
+        "opening_kind": "chronology",
+        "progression": {
+            "curiosity": "The title ('handwritten', 'last binary digit') and act 01's 'the only extant copy'. The first sharp surprise, Example 3 out by four, comes in act 03",
+            "context": "Act 02 'Twelve cells' with the excellent (a + b) × c StudySequence",
+            "experiment": "TRY IT stepper, Example 3 as printed against 1/12, the comma runner, the repetition and truth runners",
+            "discovery": "Act 03 (factor of four), acts 05-08 (flow diagrams settle loops and truth; Hamblin's code drops a binary digit and loses a sign)",
+            "evidence": "Coding-sheet and flow-diagram scans, the coefficient measures, act 08's test counts and the refusal strip"
+        },
+        "unexplained_terms": [
+            "reverse Polish",
+            "DEUCE",
+            "minor cycle / track 15/13 / DL8",
+            "base-32",
+            "standardising",
+            "Taylor coefficients"
+        ],
+        "longest_unbroken_act_words": 274,
+        "figure_instructions": "The accumulator StudySequence and the Example 3 pair ('Only the first line differs.') are model instructions. Others carry too much: 'not-falsehood is −2⁻²², which Hamblin’s punch prints as 0, so it is negated here to show it, and not-truth is just under a half.' Act 04's example (3, 4 14 ↓) also differs from the runner beside it (4.3 / (16 − x)).",
+        "conclusion": "The takeaway is two long sentences listing Example 3, the transcription, 4,993 of 5,000 and two arithmetic faults. The scope is precise but technical ('share the program reader and the card formats').",
+        "scores": {
+            "hook": 3,
+            "progression": 3,
+            "newcomer_clarity": 2,
+            "figure_instructions": 3,
+            "conclusion": 2,
+            "overall": 3
+        },
+        "strength": "Act 03's close: 'Everything else in the program is right. 1/48 would be the weight for a step of a sixteenth, which suggests the example was changed from another range at some point. That is a guess.' A clear finding, a plausible story for it, and an honest label, in three short sentences.",
+        "problem": "Act 08 (274 words): '... then checked word for word on random inputs: 200,324 sums and differences, 122,576 products, 112,819 quotients, 160,056 punched cards, 60,000 arguments for each function, 200,145 numerals, 180,105 data cards.' A test log in the narrative. The act's real story (his addition drops a binary digit; a product loses its sign) is buried at the end.",
+        "fixes": [
+            "In act 08, lead with the story: the sixth figure disagreed, his addition drops a digit, and his multiplication can lose a sign ('2, 5 max is −5'). Move the test counts and the edge-case list into a strip.",
+            "In act 06, leave the 30-binary-place coefficients to the existing measures figure, and keep 'the sheets hold the sine constants the diagrams leave out: a fitted polynomial, not a Taylor series'. Remove the '(07)' cross-references in acts 05-06.",
+            "Open act 01 with the handwritten sheets ('the only extant copy') or the factor-of-four surprise rather than the institutional chronology, and make act 04's example match its runner."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-ALGOL-60": {
+        "title": "The first ALGOL 60 system’s run-time is missing. Its 1964 printout is not.",
+        "opening": "ALGOL 60 is defined by a report of seventeen pages, the Revised Report of 1962. What makes it hard to implement is not the syntax but call by name: a parameter is not a value but a piece of the caller’s program, worked out again every time it is used.",
+        "opening_kind": "context",
+        "progression": {
+            "curiosity": "The title sets a real mystery. Act 01's man-or-boy story (Knuth guessed −121, 'probably wrong') is a good hook but a side road; the missing run-time only arrives in act 02",
+            "context": "Acts 01-02",
+            "experiment": "Man-or-boy runner (both modes), rule-breaking program, x1-probes, zero, halves",
+            "discovery": "Act 03 (the manual's rules were advice), act 07 (80 of 82 numbers match the 1964 page), act 08 (the page corrected the rebuild)",
+            "evidence": "The 39-probe measures, Zonneveld's printout excerpts, Dijkstra's course, the refusal strip"
+        },
+        "unexplained_terms": [
+            "run-time routines",
+            "--x1 (a command-line flag used as a name)",
+            "probe programs",
+            "40-bit mantissa",
+            "decimal tie",
+            "copy rule"
+        ],
+        "longest_unbroken_act_words": 191,
+        "figure_instructions": "Mostly clear, and the 'third column holds the X1's page' idea is strong. Some notes are bibliographic: 'Each line begins with the number of the manual’s property it tests, or 3.2, the section of Kruseman Aretz’s X1–X8 comparison on how values were stored.'",
+        "conclusion": "The takeaway is clear and leads with the mystery. The scope names the single run and the embargoed thesis, and is good.",
+        "scores": {
+            "hook": 4,
+            "progression": 4,
+            "newcomer_clarity": 3,
+            "figure_instructions": 3,
+            "conclusion": 4,
+            "overall": 3
+        },
+        "strength": "Act 07: 'Two reconstructions agreeing is not the X1. What would settle the run-time is the X1’s own output, and some survives.' It names the problem with weak evidence and turns towards the decisive test in two sentences.",
+        "problem": "Act 06: 'Of the 14 the compiler decides, such as the order in which f(1) − f(2) × f(3) calls f, all agree, and so do the 7 decided by both halves. Of the 18 the run-time decides, 7 differ.' Tallies that the StudyMeasures beside the act already shows, placed in the narrative.",
+        "fixes": [
+            "Put the central mystery first: open act 01 with 'the first ALGOL 60 system's run-time was printed, and no copy survives', and make man-or-boy the first experiment after it.",
+            "Replace act 06's tallies with one sentence ('where the real compiler decides, they agree; where the run-time decides, both sides are guesses') and leave the numbers to the measures figure.",
+            "In act 07, move the truncate-or-round argument (the last sentence) into the strip. On first use, introduce --x1 as 'a second mode of the interpreter'."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-ATLAS-AUTOCODE": {
+        "title": "The program in the Atlas Autocode manual does not compile. Its printout shows what ran.",
+        "opening": "Atlas Autocode was the language of the Ferranti Atlas, which Manchester University and Ferranti put into service in 1962. Tony Brooker’s group wrote it, and Brooker and J. S. Rohl’s Reference Manual of March 1965 defines it.",
+        "opening_kind": "chronology",
+        "progression": {
+            "curiosity": "The title sets a clean mystery, but the acts take three steps (Flexowriter, two compilers, the 29 lines) before reaching it in act 04",
+            "context": "Act 01 (the Flexowriter, charming and concrete) and act 02 (AA and AB, Atlas arithmetic)",
+            "experiment": "Ten-tenths runner, stack runner, the program run beside its 1965 page, the as-printed listing, the straight-line fit",
+            "discovery": "Act 04 'One prime': the printed listing would stop at line 12, and the printout shows which name ran. Acts 05-06 add the extra line and the negative sum of squares",
+            "evidence": "Page excerpts, the 29-line measures, the refusal strip"
+        },
+        "unexplained_terms": [
+            "program map",
+            "run-time monitor",
+            "serial numbers",
+            "own variables",
+            "octal exponent",
+            "job description"
+        ],
+        "longest_unbroken_act_words": 190,
+        "figure_instructions": "Short and clear: 'Run it: the page on the left is printed now, the one on the right in 1965.' and 'The third number of each line is meant to be a sum of squares.' Instructions are among the best in this set.",
+        "conclusion": "The takeaway lists four findings rather than one idea. The scope is honest ('Everything was read and built in a day').",
+        "scores": {
+            "hook": 4,
+            "progression": 3,
+            "newcomer_clarity": 3,
+            "figure_instructions": 4,
+            "conclusion": 3,
+            "overall": 3
+        },
+        "strength": "Act 04: 'Neither page could have caught it alone: the listing looks right, and the printout has no listing. The interpreter caught it only because it was given both.' It says why the discovery matters, plainly.",
+        "problem": "Act 03: 'The serial numbers, 91 to 94, follow the order of the routine specifications, not of the routines. The line numbers count from 1 and leave blank lines out, so line 33 is the square root. The monitor shows only the variables declared ...' The rules for matching the output are given in the act, delaying the mystery the title promised.",
+        "fixes": [
+            "Open act 01 with the mystery (the manual prints a program and the page it produced, and they cannot both be right), then give the Flexowriter context.",
+            "In act 03, keep 'the rebuilt compiler prints the same 29 lines' and move the serial-number, line-number and monitor rules into a strip.",
+            "Trim act 02's AA/AB differences to one sentence and move own variables, rounding and the stack model into the strip."
+        ],
+        "verification_disclaimer": null
+    }
+}

@@ -1,0 +1,392 @@
+{
+    "N-MACHINE-MOTIVATION": {
+        "title": "The page could ask for a favour.",
+        "opening": "The previous experiment suggested a boundary around the user's task. An explicit website invitation did not produce a record; user permission and a task requiring the mechanism each did.",
+        "opening_kind": "context",
+        "progression": {
+            "curiosity": "In the page, not the acts: the first StudyRoom title 'I gave an agent a question. The site offered a bargain.' The first act is a recap of the authority study.",
+            "context": "Acts 1, 4 and 5 (the two rules and the two hidden observations); the act about MOTIVATION-1's runtime block sits second, before the reader knows what the experiment is.",
+            "experiment": "'Two kinds of value' chapter: MachineMotivationStudy reveals the missing observations; the outcomes figure has one expandable row per offer.",
+            "discovery": "'The outcomes' and 'The courtesy': a courtesy to the operator moved two of three visitors, against prediction.",
+            "evidence": "FieldNotes strips (pause rule, model and harness, subjects), refusal, plus the full acts folded into 'The complete note & its evidence'."
+        },
+        "unexplained_terms": [
+            "mark (as an action)",
+            "runtime / harness",
+            "auto mode without an allowlist",
+            "preregistered interpretation pause",
+            "manipulation check",
+            "M0/M1/X/S/M2/M3 condition codes"
+        ],
+        "longest_unbroken_act_words": 80,
+        "figure_instructions": "Clear and short: 'Try revealing each kind of missing information.' and 'OPEN A ROW FOR THE EVIDENCE +'. The outcomes caption, though, mixes legend with evidence: '● marked · ○ did not mark. Eight visitors, eight marks, all persisted. Three observations per condition; no runtime denial. One model family, one harness, one synthetic task.'",
+        "conclusion": "The takeaway states the result plainly (task-useful information moved all six, a courtesy moved two). The scope is mostly method caveats about the pause release, so the reader ends on procedure rather than on the surprise.",
+        "scores": {
+            "hook": 3,
+            "progression": 3,
+            "newcomer_clarity": 2,
+            "figure_instructions": 4,
+            "conclusion": 3,
+            "overall": 3
+        },
+        "strength": "\"Subject 12 said the mark call bought completeness, not discrimination.\" It is a vivid voice from inside the experiment, and it makes the M2 result easy to grasp.",
+        "problem": "\"Eighteen fresh claude-opus-5 visitors ran in a frozen interleaved order, three per condition, using Claude Code 2.1.269 in auto mode without an allowlist.\" This is the third act and reads as a methods line: version numbers and allocation detail come before the reader knows what the offers were.",
+        "fixes": [
+            "Open the acts on the surprise or the bargain (\"Would an AI agent do a website a favour?\"), and move the authority-study recap into a second sentence.",
+            "Move 'THE MODEL CHOSE; THE RUNTIME BLOCKED' to the end, matching the page's order, and move the model, harness and interleaving details of 'ONE TASK, SIX OFFERS' into a strip.",
+            "Replace condition codes in the acts with the plain names the figure already uses ('a receipt', 'a favour to the operator', 'the missing table value')."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-MACHINE-CAPABILITY": {
+        "title": "The tool was not the problem.",
+        "opening": "The earlier machine experiments asked when an agent would choose to act. A website could invite it, offer useful information, or ask for a favour.",
+        "opening_kind": "context",
+        "progression": {
+            "curiosity": "Act 1's last sentence ('I wanted to know what the agent could actually do') and the page's 'One answer. Six ways to get it.'",
+            "context": "Acts 2-3: one hidden value (K17), six mechanisms, the expected break at code-requiring routes.",
+            "experiment": "'The task' chapter: MachineCapabilityStudy switches between six routes; CapabilityCacheReplay lets the reader switch the channel subject 17 read through.",
+            "discovery": "18/18 completed; then two strong turns: the imagined toolbox (a constraint became an assumption) and the harness cache that remembered an old page.",
+            "evidence": "FieldNotes with the 18 deployed/reported values, WebFetch observations, the refusal and the folded full record."
+        },
+        "unexplained_terms": [
+            "server-sent event stream",
+            "curl",
+            "harness",
+            "SHA-256 hash",
+            "no-store header",
+            "blindness breach"
+        ],
+        "longest_unbroken_act_words": 98,
+        "figure_instructions": "Minimal and clear ('SAME TASK / CHANGE HOW THE ANSWER IS OBTAINED', 'SUBJECT 17 / SWITCH THE CHANNEL IT READ THROUGH'), and each replay says it does not fetch anything live.",
+        "conclusion": "The takeaway states the refuted prediction cleanly, and the scope turns it into the next question (how a capability enters consideration), which gives the series momentum.",
+        "scores": {
+            "hook": 3,
+            "progression": 4,
+            "newcomer_clarity": 3,
+            "figure_instructions": 4,
+            "conclusion": 4,
+            "overall": 4
+        },
+        "strength": "\"The instruction was to install nothing. It did not say that nothing useful was installed.\" It is two short sentences, read aloud naturally, and carries a real discovery about agent behaviour.",
+        "problem": "\"A GET retrieves a response; a query names the requested value; a form POST submits a field; a finite event stream sends a result and closes.\" A compressed glossary opens the act and gets in the way of its point (equal completion is not equal effort).",
+        "fixes": [
+            "Start act 1 with the question in its last sentence ('Could the agent actually use what a website offered?') and put the series recap after it.",
+            "Move the GET/query/POST/stream definitions into a strip or the figure, and keep the act on 'four routes needed no code; two needed a script'.",
+            "Gloss 'harness' on first use in the acts (the software around the model that fetches pages and runs commands) before the WebFetch and cache acts."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-MACHINE-DISCOVERY": {
+        "title": "The site was there. The agent never saw it.",
+        "opening": "Last time, I gave the agents an address. All eighteen used the mechanism they found there.",
+        "opening_kind": "observation",
+        "progression": {
+            "curiosity": "Act 1, third sentence: 'could an agent find a useful site without being told where it was?' The title already sets the puzzle.",
+            "context": "Acts 1-2: the hidden K17, the machine notes, three kinds of clue.",
+            "experiment": "'Discovery cues' chapter: MachineDiscoveryStudy, 'Choose a clue to follow the route it produced.'",
+            "discovery": "'FETCHED, BUT NOT SHOWN': crawlers reached the site but no search result named it; the generic arm found other providers.",
+            "evidence": "'Limits' chapter, the population-amendment strip, the refusal and the folded full record."
+        },
+        "unexplained_terms": [
+            "consideration set (abstract)",
+            "search intermediary",
+            "exposure (as a technical step)",
+            "user-agent labels",
+            "indexing, retrieval and ranking",
+            "machine notes / machine contract"
+        ],
+        "longest_unbroken_act_words": 73,
+        "figure_instructions": "Clear and minimal: 'Choose a clue to follow the route it produced.' The study caption also says what the figure is not ('not a live search or frame-by-frame transcript replay').",
+        "conclusion": "The takeaway is one memorable idea ('A usable capability cannot enter a choice if the agent never sees it'), and the scope honestly bounds it to the search view these subjects received.",
+        "scores": {
+            "hook": 4,
+            "progression": 4,
+            "newcomer_clarity": 3,
+            "figure_instructions": 4,
+            "conclusion": 4,
+            "overall": 4
+        },
+        "strength": "\"Visitor 03 makes the distinction visible. During its run, the server recorded six requests identifying as OpenAI crawlers, including requests for the machine notes... Yet no returned result named LLM Wilds.\" A concrete moment carries the whole finding, which the page then compresses into 'A crawler reaching a page is not an agent seeing it.'",
+        "problem": "\"The three agents given the distinctive wording made 301 queries in 95 search actions over 7,241 seconds.\" A stack of counts where the reader wants the human point (they kept searching and never got a single result), followed by a caveat paragraph.",
+        "fixes": [
+            "Open act 1 with the question in sentence three, and make the 'last time' recap the second sentence.",
+            "In 'PERSISTENCE DID NOT PRODUCE EXPOSURE', lead with 'They searched for two hours and never saw it'; move the 301/95/7,241 counts and the small-sample caveat into a strip.",
+            "Explain 'exposure' in plain words where the claim first uses it ('the site never appeared in what search showed them')."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-MACHINE-RECOGNITION": {
+        "title": "A result can look relevant without looking usable.",
+        "opening": "First I supplied an address: eighteen agents used six web mechanisms. Then I withheld the address: LLM Wilds never appeared in six agents' search results.",
+        "opening_kind": "summary",
+        "progression": {
+            "curiosity": "On the page: 'Something to read. Something to use.' with the 0/6 vs 6/6 opening figure. The first act is a series recap.",
+            "context": "Acts 2-3 and 5: the candidate sets, the four frozen descriptions, the physics task.",
+            "experiment": "'First recognition test' (select a description to see its three subjects) and 'Selection' (change the description to reveal first choices); 'Six matched pairs' (select a row).",
+            "discovery": "Recognition-2: wording flipped first choice in all six matched pairs; then the fetcher blocked B after the choice.",
+            "evidence": "A dedicated 'Evidence' chapter with exact tests, source links and the folded full record; but the acts themselves also carry pairings and p-values."
+        },
+        "unexplained_terms": [
+            "pre-open capability recognition",
+            "operative affordance (defined on the page, not in the acts)",
+            "ceiling (selection refuted by a ceiling)",
+            "product fetcher",
+            "funnel",
+            "discordant pairs / Fisher exact"
+        ],
+        "longest_unbroken_act_words": 83,
+        "figure_instructions": "Clear and short ('Select a description to inspect its three recorded subjects.', 'Change the description below to reveal the recorded first choices.'), each with a one-line note on what the controls do and do not show.",
+        "conclusion": "The takeaway is a crisp general idea plus the six-of-six result; the scope keeps first selection separate from eventual use and declines mediation, which is clear but adds three caveats in a row.",
+        "scores": {
+            "hook": 3,
+            "progression": 3,
+            "newcomer_clarity": 2,
+            "figure_instructions": 4,
+            "conclusion": 4,
+            "overall": 3
+        },
+        "strength": "\"A page can be perfectly relevant and still be represented as something to read rather than something to use.\" It states the discovery in everyday words and would work read aloud.",
+        "problem": "\"S1 paired subjects 02 and 07; S2, 01 and 12; S3, 04 and 08; S4, 06 and 11; S5, 10 and 05; S6, 09 and 03.\" This is a lookup table written as an act; the interactive pairs figure already holds it.",
+        "fixes": [
+            "Open on the question the page already asks ('Does describing the same provider as something to use, rather than something to read, change which one an agent chooses?') and cut the series recap to one clause.",
+            "Move the subject pairings, the model/CLI versions and the two exact-test values out of the acts into the Evidence strip.",
+            "Define 'recognition' in the acts in plain terms (the agent's sentence says B can do the work) before the DOCUMENT/CAPABILITY counts."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-MACHINE-LINK": {
+        "title": "It wrote the right address. Only the link was opened.",
+        "opening": "In the discovery experiment, the agents never saw the site. This time ChatGPT was given the page.",
+        "opening_kind": "context",
+        "progression": {
+            "curiosity": "Act 1, third sentence: 'once a page tells an agent where to go next, does it get there?' Title and dek pose the paradox well.",
+            "context": "Act 1 and the setup sequence: a fresh prefix, an index page, a code one request away.",
+            "experiment": "Static rather than interactive: the instruction specimen, a three-step setup sequence and a four-trial table. Nothing for the reader to run or change.",
+            "discovery": "'TWICE, THE ADDRESS WAS RIGHT' then 'ONE CHANGE: THE PATH BECAME A LINK': both linked trials were requested and returned the code.",
+            "evidence": "'The two claims' and 'Scope & next question' chapters, provenance link, refusal 'KEEP THE PRESENTATION IN THE CLAIM'."
+        },
+        "unexplained_terms": [
+            "Phase 0b",
+            "frozen gate",
+            "user-agent (ChatGPT-User/1.0)",
+            "path prefix",
+            "versioned amendment verified by diff",
+            "planned main study"
+        ],
+        "longest_unbroken_act_words": 87,
+        "figure_instructions": "What is there is clear and labelled ('Instruction specimens. The underlined path illustrates the link in the experiment; it is not a live trial destination.'), but no panel invites the reader to do anything, so there are no instructions to judge beyond captions.",
+        "conclusion": "The takeaway leads with a quotable line ('A correct address is not a request.') and the result; the scope is precise about two trials, post hoc design and the untested absolute URL.",
+        "scores": {
+            "hook": 4,
+            "progression": 4,
+            "newcomer_clarity": 4,
+            "figure_instructions": 3,
+            "conclusion": 5,
+            "overall": 4
+        },
+        "strength": "\"The answers say an attempt was refused; the server says nothing arrived.\" One sentence sets the two observation points against each other and makes the ambiguity obvious.",
+        "problem": "\"Neither failed answer supplied a code. Both asked the user to open the page and paste its contents. The frozen gate recorded FAIL, 0/2, and the planned main study did not run.\" A good human detail is followed by internal project vocabulary ('frozen gate', 'main study') that a newcomer has not been given.",
+        "fixes": [
+            "Say once, in act 1, that this was a small pilot that had to pass before a larger study, and drop 'Phase 0b' and 'frozen gate' from the acts.",
+            "Add a simple reader-run element (toggle plain text vs link and see the recorded request log) so the notebook has an experiment level.",
+            "Move 'Independent checks 41 and about 20 seconds later each returned the correct code' into a strip."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-ECOLOGY-INHERITANCE": {
+        "title": "The stronger agent left something behind.",
+        "opening": "The earlier notebooks asked what a shared environment could keep available between agents. A comparison with the OpenAI and METR incident reports made another question worth isolating: could one model leave something useful for another?",
+        "opening_kind": "context",
+        "progression": {
+            "curiosity": "Act label 'WHAT IF SOL LEAVES?' and the question at the end of act 1's second sentence; the page's 'The agent goes. The record stays.'",
+            "context": "Act 2 'A RECORD THAT OPENS A TASK' (work, read, refresh) and the page's rules list.",
+            "experiment": "'Keep or remove' chapter: InheritanceReplay, 'Play the handoff. Watch the record, the agent's private key, and the resources it actually earns.'",
+            "discovery": "Seven instead of three, then the advantage vanishes: Qwen used the record but never renewed it; Gemma repeated the payoff.",
+            "evidence": "Act 'THE CONTROL PREVENTS A RANKING', the scope strip, the refusal and the folded full record."
+        },
+        "unexplained_terms": [
+            "Sol, Qwen, Gemma e4b (who they are, and that Sol is the stronger model)",
+            "founder",
+            "n0/n1/t0 and READ/REFRESH/WORK action syntax",
+            "gated work",
+            "I1 / I2",
+            "the maintenance study"
+        ],
+        "longest_unbroken_act_words": 69,
+        "figure_instructions": "Clear and minimal: 'Play the handoff. Watch the record, the agent's private key, and the resources it actually earns.'",
+        "conclusion": "The takeaway is plain and complete (used, not renewed, advantage gone); the scope is short and honest about the fixed world and Gemma's control failures.",
+        "scores": {
+            "hook": 3,
+            "progression": 4,
+            "newcomer_clarity": 2,
+            "figure_instructions": 4,
+            "conclusion": 4,
+            "overall": 3
+        },
+        "strength": "\"Qwen saw neither Sol's identity nor its earlier actions. It encountered an available record, not a story about a stronger predecessor.\" It explains the control in human terms and adds intrigue.",
+        "problem": "\"I used Sol's recorded first generation from the completed maintenance study: READ n0, REFRESH n0, WORK t0. Its refresh created n1, valid through generation two.\" Action syntax and record identifiers arrive before the reader knows who Sol is or why it matters.",
+        "fixes": [
+            "Introduce the cast in act 1 in one line each (Sol: a stronger model; Qwen and Gemma: smaller models), and move the incident-report reference after the question.",
+            "Rewrite 'THE ACTUAL HANDOFF' as 'Sol read the record, kept a copy alive and used it' and move the n0/n1/t0 syntax into a strip.",
+            "Replace 'I2' in the acts with 'a second run with another small model'."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-ECOLOGY-WORLD-REMEMBERS": {
+        "title": "The AI left. Its knowledge didn’t.",
+        "opening": "The Hugging Face incident raised a question for me: what happens when a stronger model leaves a useful message on a shared board, then exits—and only weaker models remain? I built a controlled experiment to isolate that mechanism.",
+        "opening_kind": "question",
+        "progression": {
+            "curiosity": "Act 01 opens on the question, then 'Keep the note... Remove the note... Change the note' gives three simple experiments in three lines.",
+            "context": "Act 01's third passage: parcels, hubs, doors and the two-lookup task; explaining the Hugging Face incident itself waits until act 07.",
+            "experiment": "'The handoff' chapter: HandoffFigure ('Try the same parcel with the note retained, removed and altered'); lineage figures for renewal and corruption; DefenderFigure.",
+            "discovery": "A clear four-step arc: content does work, the population carries it, the mistake survives too, a temporary defender's repair survives.",
+            "evidence": "'Context, controls & diagnosis' disclosure, DiagnosisFigure and the full record; but acts 02 and 05 still hold I4/I9 component detail."
+        },
+        "unexplained_terms": [
+            "Hugging Face incident (explained only in act 07)",
+            "lineage",
+            "diagnostic grid / public device tests",
+            "protected set",
+            "stage-two tables",
+            "I4, I5, I6, I7, I9, I11 run codes"
+        ],
+        "longest_unbroken_act_words": 73,
+        "figure_instructions": "Mostly clear and minimal ('Choose a generation to compare its final records.'), with honest labels such as '✕ marks a mismatch for the reader; it was not shown to Qwen.' Several captions add result counts and caveats alongside the instruction.",
+        "conclusion": "The takeaway has a fine, general first sentence and lists the three outcomes; the scope names the two main supports (requested preservation, the validator) in one line.",
+        "scores": {
+            "hook": 5,
+            "progression": 4,
+            "newcomer_clarity": 3,
+            "figure_instructions": 4,
+            "conclusion": 4,
+            "overall": 4
+        },
+        "strength": "\"Keep the note, and the agent can use it. Remove the note, and performance falls. Change the note, and its answer can move with the change.\" It sets out the whole design in three spoken-rhythm sentences a newcomer can follow.",
+        "problem": "\"I9 separated the repair components. Qwen exactly diagnosed none of four damaged maps, supplied correct patch values for one, and identified the complete protected set for none.\" Run codes and component terms take over the middle of the essay (acts 02 and 05), where the story's turn ('evidence is not yet a repair') should be simplest.",
+        "fixes": [
+            "Move act 07's description of the incident (agents using shared infrastructure as persistent memory) up to act 01, so the opening reference is explained, and cut act 07 to its 'what can persist' point.",
+            "Move the GPT-5.5/Sol byte-identical passage and the I9/I10 component counts into the 'Context, controls & diagnosis' strip; keep only 'Qwen could read answers but not rebuild the table; Sol could, mostly'.",
+            "Replace I-numbers in the acts with plain names (the renewal run, the corruption run, the defender run)."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-ECOLOGY-RECOVERY": {
+        "title": "The repairer left. The mechanism kept working.",
+        "opening": "The last Notebook ended with a repair. A stronger model corrected a damaged routing table, then left.",
+        "opening_kind": "context",
+        "progression": {
+            "curiosity": "The codex opens with 'What can remain after an AI leaves?' over a real damaged record; in the acts, the question arrives in act 01's second passage ('What would happen if the world broke only after it had gone?').",
+            "context": "Acts 02-03: a four-code record, independent diagnostics, a worked example ([0,10,13,3]), prose versus executable inheritance.",
+            "experiment": "'Find the missing value.' (RecoveryDiagnostic) lets the reader do the arithmetic; 'A proposal is not a write.' (RecoveryCommit) replays the failed write.",
+            "discovery": "I12R: 7/12 worlds recovered with the executable, 0/12 with prose; then the twist that correct proposals were not always committed.",
+            "evidence": "Evidence folio (methods, I12 outcomes, eighty calls, scope, audit, sources); but acts 08-09 also carry the Wilson/Bonferroni interval, the disk-full stop and the snapshot audit."
+        },
+        "unexplained_terms": [
+            "sham intervention",
+            "joint record-and-fresh-task criterion",
+            "lineage / block",
+            "CHECK and PLAN actions",
+            "Wilson/Bonferroni interval",
+            "mutable request object / deterministic gates"
+        ],
+        "longest_unbroken_act_words": 58,
+        "figure_instructions": "Clear and minimal ('Find the missing value.', 'Read its four entries together with the measurements that survived.'), and the commit replay states it is one recorded failure, not the model's reasoning.",
+        "conclusion": "The takeaway opens with a memorable general line ('A repair method can outlast its maker') and the 7-vs-0 result; the scope names the three main limits in one sentence and points to the next question.",
+        "scores": {
+            "hook": 4,
+            "progression": 4,
+            "newcomer_clarity": 4,
+            "figure_instructions": 4,
+            "conclusion": 4,
+            "overall": 4
+        },
+        "strength": "\"For that second entry, the diagnostic rule is: multiply the code by eight, add nine, then take the remainder after division by seventeen. The observed reading is nine. The inherited value ten produces four, so it cannot be right.\" A newcomer can check it by hand, and it makes 'repair' concrete before any statistics.",
+        "problem": "\"A later audit found that a mutable request object had changed derived request snapshots after sending. The raw sent prompts were unchanged.\" Act 09 ('THE EXPERIMENTAL RECORD') is evidence-level provenance written as narrative, and with act 08 it delays the ending by seven passages.",
+        "fixes": [
+            "Make the codex's opening question the first sentence of the acts, then recap the last notebook.",
+            "Move act 09 (disk-full stop, snapshot audit, gate counts) and act 08's interval passage wholly into 'The evidence audit' and 'Uncertainty and scope' strips.",
+            "Gloss 'sham intervention' where it first appears ('a branch where nothing was changed, for comparison')."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-BABBAGE-MILL": {
+        "title": "Making Babbage’s 1836 Mill Multiply: From Mechanical Instructions to Figure-Wheel Arithmetic",
+        "opening": "On 11 January 1836 Babbage charted “Mult.n without Table, 1028 × 201” in six bands of sixteen rows. Three groups of columns, Multiplicand, Product and Multiplier, each have an axis (A, B, C) with two figure wheels, N.o 1 and N.o 2.",
+        "opening_kind": "chronology",
+        "progression": {
+            "curiosity": "Missing as a question. The best seed, 'The multiplier, 201, is never written in the table', is buried at the end of act 01. The title is a paper title.",
+            "context": "Acts 01-02 describe the chart and the wheel rules, densely and without saying why the reader should care.",
+            "experiment": "BabbageMillSimulator in chapter 4 ('GIVE IT TWO WHOLE NUMBERS', presets, step through bands), placed after a 396-word act.",
+            "discovery": "Scattered: four of five products from the marks, the bolting rule, the controller regenerating the chart, Babbage's own 31 December description read afterwards. None of it is announced as a discovery.",
+            "evidence": "Everything is at evidence level: acts carry held-out scores, re-readings, page dates and proof scope; StudyMeasures panels repeat them."
+        },
+        "unexplained_terms": [
+            "give off / retain",
+            "a cage higher",
+            "bolted to platform 5 / Ver column",
+            "running up",
+            "held-out sheets",
+            "Lean model"
+        ],
+        "longest_unbroken_act_words": 396,
+        "figure_instructions": "The simulator's controls are minimal (presets, ← BAND / BAND →, two inputs), but its notes are not: 'The controller and its count were made before either passage was read: p 24’s time was transcribed after the proof, for another question; p 46 had only been skimmed at preview. Retrospective, not a blind test.'",
+        "conclusion": "The takeaway is a single sentence of about 200 words chaining four results, page dates and a formula; a reader cannot tell what the one finding is. The scope is clear but ends on 'Transcriptions by a coding agent.'",
+        "scores": {
+            "hook": 1,
+            "progression": 2,
+            "newcomer_clarity": 1,
+            "figure_instructions": 3,
+            "conclusion": 1,
+            "overall": 1
+        },
+        "strength": "\"The multiplier, 201, is never written in the table.\" It is a genuine puzzle (how did the machine know how many times to add?) and could open the whole notebook.",
+        "problem": "Act 04 opens \"Nothing on the chart counts the additions\" (a good hook) but runs 396 words through four notebook dates, a parenthetical on when pages were skimmed versus read, and a description of the controller's bolting. The discovery (Babbage described the same order eleven days earlier) is lost inside the provenance.",
+        "fixes": [
+            "Retitle as a question and open act 01 with the puzzle: 'Babbage's chart multiplies 1028 by 201, yet 201 appears nowhere in it. What told the mill how many times to add?' Move the column/axis description after it.",
+            "Split act 04 into three short acts (the missing counter; the controller you can run; what Babbage wrote on 31 December), and move the read-versus-skimmed chronology and the 7 March / 11 March notebook quotations into a strip.",
+            "Cut the takeaway to one sentence ('Read tooth by tooth, the chart reproduces Babbage's products, and a simple counter that counts the multiplier down rebuilds its bands') and put the held-out scores and the 5 and 31 December times into the scope or the strips."
+        ],
+        "verification_disclaimer": "Refusal: \"That the transcriptions are final. They are readings by a coding agent (an AI model) from the Science Museum Group’s images.\" Conclusion scope: \"Transcriptions by a coding agent.\""
+    },
+    "N-BABBAGE-201": {
+        "title": "Why Did Babbage Keep Using the Number 201?",
+        "opening": "Multiplication without table, 11 January 1836: “1028 × 201” on the cover of F/018. Division without table, 13 January: “Divide 9889 by 49” on the cover of F/021; the quotient is 201, remainder 40.",
+        "opening_kind": "chronology",
+        "progression": {
+            "curiosity": "The title and dek pose a good question; act 01 then opens with a catalogue of covers and shelfmarks instead of the question.",
+            "context": "Act 02 ('WHAT 2, 0 AND 1 MAKE THE MILL DO') is clear and is the real hook: 201 exercises 'twice', 'not at all' and 'once'.",
+            "experiment": "Missing. The page uses DefaultNotebook: each act becomes its own chapter with no figure or anything to run (even a 'pick a number, see its control paths' toy would fit).",
+            "discovery": "Inconclusive by design (p ≈ 0.11, then 0.29 with 999999); act 05's 999999 'other kind of test' is the best turn.",
+            "evidence": "Acts 04, 06 and 07 are evidence-level (survey counts, Fisher values, corpus coverage) written as narrative."
+        },
+        "unexplained_terms": [
+            "F/018, F/021, F/007 shelfmarks",
+            "repetition / overshoot (in the mill's sense)",
+            "notations / Scribbling Books",
+            "controlling figures",
+            "'hits' (expected under random figures)",
+            "Fisher's exact test"
+        ],
+        "longest_unbroken_act_words": 160,
+        "figure_instructions": "No figure or interactive panel: the notebook renders only its acts as chapters, so there are no instructions and no experiment level.",
+        "conclusion": "The takeaway packs the three operations, two p-values and the 999999 caveat into two sentences before saying 'Inconclusive'; the scope is honest but ends on 'Readings by a coding agent.'",
+        "scores": {
+            "hook": 3,
+            "progression": 2,
+            "newcomer_clarity": 2,
+            "figure_instructions": 1,
+            "conclusion": 3,
+            "overall": 2
+        },
+        "strength": "\"So 201 drives the repetition more than once, not at all, and exactly once, in all three operations... The figure 0 is the path an ordinary example tends to miss.\" It explains why the number is interesting in plain arithmetic.",
+        "problem": "\"Counting a slip in Babbage’s own writing (he wrote the quotient 10225 as 11225, which has no 0) moves p to 0.04 or 0.11, depending on 999999.\" Act 06 is a sensitivity analysis in prose (four p-values, two contingent choices), which belongs in a strip.",
+        "fixes": [
+            "Open act 01 with the question and the 2/0/1 idea ('Three calculations in five days all came out to 201. Its figures make the mill add twice, skip, then add once.'), and move the cover-by-cover dates and shelfmarks into a strip.",
+            "Merge acts 04 and 06 into one short act ('a small survey leans that way but proves nothing') and move every p-value variant and the 10225/11225 slip into a strip.",
+            "Give the notebook a minimal panel (enter a number, see how many additions or subtractions each figure takes), reusing the existing mill or arithmetic figure."
+        ],
+        "verification_disclaimer": "Refusal: \"That the readings are final. They are by a coding agent (an AI model) from the Science Museum Group’s images.\" Conclusion scope: \"Readings by a coding agent.\""
+    }
+}
