@@ -211,9 +211,9 @@ export const publicationLegibility: Record<string, Legibility> = {
  },
  "N-BABBAGE": {
   subject: "Charles Babbage’s two programs of 4 and 5 August 1837 for the Analytical Engine, on the sheet BAB/L/001 in the Science Museum, transcribed cell for cell from the scans and run on the engine as the sheet itself shows it, with every cell checked",
-  question: "Do the other 26 sets of Babbage’s notations run as written, and when does the engine they need change?",
-  searchTitle: "Babbage Reordered a Program in August 1837 to Save Ten Turns of the Hand: His First Programs Run as Written",
-  description: "Charles Babbage’s two programs of August 1837 for the Analytical Engine, run as written: 122 of the 123 things the sheet states agree. His margin note reorders the first to keep the mill’s table of multiples and save ten turns of the hand; the next day he keeps a, b and c as complements. Step through it in your browser.",
+  question: "Do the other 26 sets of Babbage’s notations run as written, and when does the engine they need change? Answered in part since: 2624 of 2673 statements on 35 pages agree.",
+  searchTitle: "In August 1837, Babbage Chose a Program’s Order to Avoid Losing Ten Turns of the Hand: Two of His Earliest Programs Run as Written",
+  description: "Charles Babbage’s two programs of August 1837 for the Analytical Engine, run as written: 122 of the 123 things the sheet states agree. His remark under the table explains why he kept the order of the first: another order would have destroyed the mill’s table of multiples, “causing the loss of about ten turns of the hand”; the next day he keeps a, b and c as complements. Transcribed by an AI agent, unchecked by a person. Step through it in your browser.",
   concepts: ["Charles Babbage", "Analytical Engine", "first computer program", "Science Museum", "Babbage Papers", "simultaneous equations", "history of computing", "verification", "WebAssembly"],
  }, "N-BABBAGE-CONTROL": {
   subject: "What the control mechanisms of Charles Babbage’s Sketch Books of 1836 to 1838 can compute, at the dates the pages give, proved in Lean for each reading of a page of 7 March 1836 that does not say where a repetition count comes from",

@@ -31,7 +31,7 @@ test('every note the collection names exists, under its own slug, in the Analyti
  assert.equal(NOTES.length, 8);
  for (const n of NOTES) if (n.thumb) assert.ok(CROPS[n.thumb], n.thumb);
  assert.equal(new Set(NOTES.map(n => n.thumb).filter(Boolean)).size, NOTES.filter(n => n.thumb).length, 'no thumbnail repeats');
- assert.equal(NOTES.find(n => n.id === 'N-BABBAGE')?.draft, true, 'the August 1837 note is a working draft and says so');
+ for (const n of NOTES) assert.equal(!!n.draft, getRecord(n.id)!.publication !== 'published', `${n.id}: the draft flag follows the publication record`);
 });
 
 test('the collection is its own programme, entered by the synthesis', () => {
