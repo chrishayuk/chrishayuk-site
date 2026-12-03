@@ -16,6 +16,9 @@ import { FILES } from "./rhindJob";
  * is the same rhind.wasm as the checker, run in a worker in the page by
  * public/demos/rhind-papyrus/lsp-worker.js, copied from that repository's
  * web/ folder.
+ * rhind.wasm and papyrus.json come from branch web-build/site-d21be70 (ee8bd6c):
+ * release d21be70 plus one commit that removes a phrase from two table
+ * comments, and changes no figure, check or verdict.
  *
  * Until the editor has loaded, and without JavaScript, the page is shown as
  * plain text.
