@@ -4478,5 +4478,37 @@
         "note": "The rules, runs, controller, checks and results."
       }
     ]
+  },
+  {
+    "id": "N-BABBAGE-201",
+    "version": "1.2",
+    "recordHash": "98b7cbc8a5eb99ca82ae67f93ba54932fc7bcfed410c1cf32826c0558d3839e9",
+    "revision": {
+      "kind": "clarification",
+      "summary": "Re-edited as an interactive note: the three January 1836 calculations shown together with their sheets, then run figure by figure; the survey's chance rates and sensitivity table made explorable; the machine and Fisher's test explained in plain words. Counts, p values and the inconclusive verdict unchanged, after an independent fact-check against the survey",
+      "previous": "1.1"
+    },
+    "sources": [
+      {
+        "title": "Babbage Papers, BAB/F/018–029: Multiplication, division and square root without table, 11–15 January 1836, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+        "note": "Covers of F/018 and F/021 read for their operands; the square root’s radicand decoded from the table."
+      },
+      {
+        "title": "Babbage Papers, BAB/F/007: Extraction of square root, 8 April 1835, with a pasted working, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000014",
+        "note": "The link is to Series F; the cover image 216/388 was read at full resolution in part."
+      },
+      {
+        "title": "Babbage Papers, Scribbling Books Vols. II–IV (BAB/S/1/02–04), Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+        "note": "The hand-worked examples, 1835–1839; the link is to Vol. II."
+      },
+      {
+        "title": "C. Hay, analytical-engine (GitHub)",
+        "url": "https://github.com/chrishayuk/analytical-engine",
+        "note": "The survey, its readings and its counts."
+      }
+    ]
   }
 ]

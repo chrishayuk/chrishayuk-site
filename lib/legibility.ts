@@ -254,7 +254,7 @@ export const publicationLegibility: Record<string, Legibility> = {
   subject: "Whether Babbage chose the operands of his January 1836 charts (multiplier, quotient and root 201) to exercise the mill’s control paths: a survey of his worked examples, 1835–1839, with a sensitivity analysis",
   question: "Did Babbage choose worked examples for what they would make the mill do?",
   searchTitle: "Why Did Babbage Keep Using the Number 201?",
-  description: "In one week of January 1836 Babbage multiplied by 201, divided to 201 and extracted a root of 201. A survey of his other worked examples is suggestive and inconclusive, and a root of 999999 points another way.",
+  description: "In one week of January 1836 Babbage multiplied by 201, divided to 201 and extracted a root of 201. A survey of his other worked examples is inconclusive, and admitting a root of 999999 weakens it further.",
   concepts: ["Charles Babbage", "Analytical Engine", "mechanical notation", "Series F", "test cases", "history of computing"],
  },
  "N-BABBAGE-MILL": {

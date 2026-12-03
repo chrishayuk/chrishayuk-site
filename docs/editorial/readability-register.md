@@ -83,6 +83,8 @@ Ordered by editorial weakness and the importance of the research:
 4. **Nine Chapters (2).** Lead with the mathematical puzzle and the counting-board experiment. The commentators come afterwards, and the Chinese terms are explained where they first appear.
 5. **Laning–Zierler (2).** Bring the decisive Whirlwind evidence forward; keep the title, and shorten the abstract.
 
+Status, 2026-12-03: Mill (1.3) and 201 (1.2) revised. Mill 1.4 follow-ups are listed under subsequent assessments. Q-LM is next.
+
 After each revision, a fresh reviewer reads the note as a curious newcomer and the result is recorded below.
 
 ### Factual slips found by the assessment
@@ -106,6 +108,7 @@ Each was checked against the note's own acts and figures before it was fixed.
 | 2026-12-03 | Ten Turns of the Hand | 1.1 | 1.0 baseline restored after an accidental revert; opens with the puzzle of operation 2 |
 | 2026-12-03 | George, Mouse, Q-LM transplant | 1.3, 1.3, 1.1 | Corrections from Assessment 1 |
 | 2026-12-03 | Babbage Mill | 1.3 | Visual and readability re-edit. It opens with the missing multiplier, which the reader recovers from the six products. Eleven manuscript crops; a question and RECORD/MODEL/PROOF/OPEN strips on every chapter; fact-checked (3 must-fix, applied) |
+| 2026-12-03 | Babbage 201 | 1.2 | Visual and interactive re-edit. It opens with the three January 1836 calculations side by side, each with its sheet; a calculator runs them figure by figure and shows which path each figure takes; a grid of all 900 three-figure numbers shows how rare 201 is; the survey's sensitivity table becomes two choices the reader can change. Four new crops. Fact-checked (2 must-fix, 6 should-fix, 6 minor, all applied; the must-fixes were a contradictory caveat at p ≈ 0.048 and "nothing else on the cover" where only the title region was read). Verdict, counts and p values unchanged |
 
 ## Subsequent assessments
 
@@ -114,3 +117,5 @@ Each was checked against the note's own acts and figures before it was fixed.
 | Date | Note | Version read | Reviewer | Hook | Progression | Clarity | Figures | Conclusion | Overall | What changed |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 2026-12-03 | Babbage Mill | 1.3 draft | Fresh agent, page text only | 4 | 2 | 2 | 3 (puzzle 5, simulator 2) | 3 | 3 (was 1 in Assessment 1) | Glosses for Ver and running up; an instruction line for the simulator; plain-language bolting and unknowns acts, with the detail moved to OPEN strips; a closing sentence answering the opening question. Not done: moving the bolting chapter later, since act labels are anchors |
+| 2026-12-03 | Babbage Mill | 1.3 as published | Second fresh agent, the live page, interactives played at 1280 and 390 px | 3 | 3 | 2 | puzzle 3, simulator 2, bolting chapter 2 | 3 | 2.5 | Recorded separately from the draft review above. With the interactives played, the puzzle scored lower than on the page text: the page computes 2, 0, 1 for the reader instead of asking. The simulator's counter is never seen running up, its final product shows before the run, and its rows clip at 390 px. The bolting chapter still lacks a reason to care. To do in Mill 1.4: the reader enters the multiplier; simulator fixes; a bridge sentence for bolting; the missing ablation in chapter 2's figure. The working-passage selection now includes the controller passage. |
+| 2026-12-03 | Babbage 201 | 1.2 draft | Fresh agent, local build, interactives played at 1280 and 390 px | 3 | 3 | 2 | 4 (calculator strong; grid feedback thin) | 4 (honesty of the result 5) | 3 (was 2 in Assessment 1) | Before publication: the machine and its mill defined in act 01; Fisher's test and p explained in plain words; "hits" renamed expected matches; the status box moved below the three calculations; the grid says which figure a number lacks; act 06 says 999999 goes against the prediction only when counted as mechanical; the duplicate "what would settle it" strip removed; "coding agent" in the closing made "AI agent" |
