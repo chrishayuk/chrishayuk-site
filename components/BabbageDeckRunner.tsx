@@ -8,6 +8,11 @@ import { useCallback, useEffect, useRef, useState } from "react";
  * the analytical-engine repository, compiled for WASI. The files in
  * public/demos/babbage-control/ are copied unedited from that repository's
  * web/ folder (babbage.wasm, worker.js, wasi.js); rebuild them there.
+ * babbage.wasm in babbage-control/ is built from branch web-build/control-a9093f5
+ * (c9ab4d5) and in babbage-1843/ from web-build/note-g-a9a0b50 (c05db7e): each
+ * is its pin plus one commit that changes only comments in the transcription
+ * files, and gives the same output as the pin's own build on every command and
+ * input tried.
  */
 
 type Run = {
