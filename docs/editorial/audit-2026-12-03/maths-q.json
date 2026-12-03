@@ -1,0 +1,431 @@
+{
+    "N-RHIND-PAPYRUS": {
+        "title": "A scribe wrote 15 where his working says 14",
+        "opening": "The Rhind Mathematical Papyrus was copied by the scribe Ahmose about 1550 BCE, by his own account from an older original. It opens with a table of 2 divided by each odd number from 3 to 101, and goes on to problems: loaves shared among men, quantities and their parts, granaries, fields and pyramids.",
+        "opening_kind": "context",
+        "progression": {
+            "curiosity": "Title and plate of Problem 27 carry it; in act 01 the 15-for-14 arrives only at sentence five, after two sentences of catalogue background",
+            "context": "Act 02 (fractions as parts of one, division by doubling) plus the notation panel; good but comes after the notation 3 2̅ has already been used in act 01",
+            "experiment": "Strong: the Problem 27 runner with three guided edits (write 14, take a tick off), the hover, and the generator box, all in chapter 1-2",
+            "discovery": "Diffuse: acts 03-07 split 956 lines into 845/111/113/75/4/34; the 60-for-80 and 2 ÷ 59 findings are interesting but each is hedged in-line",
+            "evidence": "Ledger, measures, acts 05-10 and a long refusal; act 10 (the Codex review) sits in the narrative rather than the strips"
+        },
+        "unexplained_terms": [
+            "diagnostic records",
+            "rhind decisions",
+            "hieratic",
+            "false position (only in a figure note)",
+            "3 2̅ notation in act 01 before it is explained in act 02",
+            "routes / eligible columns"
+        ],
+        "longest_unbroken_act_words": 196,
+        "figure_instructions": "The Problem 27 guide is the model for the site: each step has a one-line action and a notice saying what changed. The generator and 2 ÷ 59 panels are clear; the hover note is long and partly self-describing (“This is what the editor shows … and what the VS Code extension shows: the same language server, rhind lsp, running here in the page”).",
+        "conclusion": "The takeaway leads with the 845/956 count and three record kinds before the story of Problem 27, and closes on ‘a structured, executable object’; the scope is honest and compact.",
+        "scores": {
+            "hook": 3,
+            "progression": 4,
+            "newcomer_clarity": 3,
+            "figure_instructions": 4,
+            "conclusion": 3,
+            "overall": 3
+        },
+        "strength": "“In Problem 27 a quantity and its fifth make 21. The scribe finds 3 2̅ and multiplies it by 5, and his row for 4 has 15, where four times 3 2̅ is 14.” A concrete, checkable slip a reader can verify in their head; it is the whole hook of the note.",
+        "problem": "Act 03: “Those 111 lines give 113 diagnostic records, since one written figure can give two. They are of three kinds. In 75 the figure differs from the working only by the sign for “part”…” A run of counts about the tool’s bookkeeping in the main narrative; the reader needs one sentence (most mismatches are a notation dispute, a few are real slips, and the editors knew most of them) and the numbers can live in the ledger that already sits beside it.",
+        "fixes": [
+            "Open act 01 on Problem 27 (“A quantity and its fifth make 21 … his row for 4 has 15”) and move Ahmose, the 2 ÷ n table and the problem catalogue to the second paragraph.",
+            "Explain the overbar notation (5̅ is a fifth, 3 2̅ is three and a half) the first time it appears in act 01, not in act 02.",
+            "Fold acts 03-04 into two plain sentences and move act 08 (routes) and act 10 (the review history) into evidence strips; keep 60-for-80 and 2 ÷ 59 as the two short ‘discoveries’."
+        ],
+        "verification_disclaimer": "Figure note on the review panel: “The review is a model’s.” Not a ‘not checked by a person’ line, but the same register; nothing stronger in acts, dek, abstract, refusals or conclusion."
+    },
+    "N-NINE-CHAPTERS": {
+        "title": "The Nine Chapters writes 18/52 as the board leaves it",
+        "opening": "The Nine Chapters on the Mathematical Art is a Chinese book of problems and procedures, put together under the Han from older material, with a commentary by Liu Hui (263), notes by Li Chunfeng (656) and, in the 1770s, Dai Zhen’s collation notes. Chapter 8, 方程 (fangcheng), is on what we would call simultaneous linear equations.",
+        "opening_kind": "chronology",
+        "progression": {
+            "curiosity": "Title (18/52) is a puzzle, but the act never says why an unreduced fraction is interesting; the first sentence is a dated list of commentators",
+            "context": "Acts 01-02: counting board, rods, columns, 法 and 實, red and black; dense and loaded with untranslated terms",
+            "experiment": "Strong: Problem 2 runner and a four-step guide (Problem 6 signs, lowest terms, over 104)",
+            "discovery": "Several competing discoveries (denominators, Problem 6, Dai Zhen’s 145/99, Liu Hui’s 77, Hart’s order dependence), each immediately qualified as already known",
+            "evidence": "Acts 06-12 are evidence written as narrative (review, editions, literature); the refusal repeats much of it"
+        },
+        "unexplained_terms": [
+            "實 (only 法 is glossed)",
+            "徧乘 / 直除",
+            "算",
+            "約",
+            "Weiboxie / Sibu congkan",
+            "rule of signs (正負術)"
+        ],
+        "longest_unbroken_act_words": 435,
+        "figure_instructions": "The step guide is clear (“6 becomes -6 and 1 becomes -1 in the Set lines”), but several notes explain the tooling rather than the idea, e.g. “Solve by cross cross-multiplies each pair of columns; Count 145 is checked against every rule of counting, and the line says which give it.”",
+        "conclusion": "The takeaway is a 150-word paragraph that restates every result (38/39, Problem 6, denominators, 77, Hart) and ends on the ‘structured, executable object’ formula; too long to land a single point.",
+        "scores": {
+            "hook": 2,
+            "progression": 2,
+            "newcomer_clarity": 1,
+            "figure_instructions": 4,
+            "conclusion": 2,
+            "overall": 2
+        },
+        "strength": "“In Problem 2, two kinds of grain, the text’s answer for a bundle of the top grade is 1 斗 and 18/52 … Not 9/26. Worked as the text says, the board leaves its 法 at 52.” A small, surprising fact with an explanation the reader can check on the board.",
+        "problem": "Act 09 (435 words): “Guo’s working holds up to 116 rods, since all five columns are set at the start, and Hart’s comes to 59 operations and 5 placings under Guo’s rule. The number 77 does not choose between them.” The best idea in the note (two readings of 算, one number that cannot decide) is buried at the end of the longest act under citation detail, figure numbers and rod-count rules.",
+        "fixes": [
+            "Open on Problem 2 (“The answer is 1 and 18/52, not 9/26. Why would anyone leave a fraction unreduced?”) and move the Liu Hui / Li Chunfeng / Dai Zhen chronology into a strip.",
+            "Gloss 實 (dividend), 算 (a count: an operation or a rod) and 徧乘 / 直除 in one line each at first use, and keep the Chinese as a parenthesis rather than the term itself.",
+            "Cut acts 06-07 (Dai Zhen’s counts, workspace) and 10-12 (review, reading the text, earlier work) to strips; split act 09 into ‘two readings of 77’ (narrative, 3 sentences) and the rod-order detail (evidence)."
+        ],
+        "verification_disclaimer": "Conclusion scope: “The literature was searched by a second model, not read here.” Review figure note: “The review is a model’s.” Same register as the ‘not checked by a person’ wording, though not that phrase."
+    },
+    "N-NINE-CHAPTERS-124": {
+        "title": "Liu Hui’s 124 is the most rods the board holds",
+        "opening": "Problem 18 of chapter 8 of the Nine Chapters asks the prices of five grains from five conditions: five columns of six figures on a counting board. Liu Hui, in his commentary of 263, works it twice.",
+        "opening_kind": "context",
+        "progression": {
+            "curiosity": "Title states the answer; the real question (does the second number decide what 77 could not?) arrives at the end of act 01: “This note asks the same of the 124.”",
+            "context": "Act 01 explains the two readings of 算 clearly but leans on the earlier note",
+            "experiment": "Guo’s working as a runnable page; measure panels for operations vs rods",
+            "discovery": "Acts 03-04: operations cannot give 124, rods give exactly 124 just before the text clears a column; clean and well ordered",
+            "evidence": "Act 05 (step-working, the reader’s single-take question), act 07 (what is known), refusal; act 02 carries extraction detail that belongs in a strip"
+        },
+        "unexplained_terms": [
+            "實",
+            "法",
+            "Guo’s note 40 rule",
+            "訖廢去第三行 (translated only later)",
+            "taking / clears",
+            "position at a time"
+        ],
+        "longest_unbroken_act_words": 307,
+        "figure_instructions": "Few panels and mostly clear; the runner note (“Each Gives line is a figure the text or Guo’s notes state … The Count line is checked under every rule…”) assumes the reader knows the page syntax, and there is no guided step to the peak.",
+        "conclusion": "Takeaway is crisp (operations miss, rods hit exactly, reading already published); the scope is honest about chance, one working and the 125 caveat.",
+        "scores": {
+            "hook": 3,
+            "progression": 4,
+            "newcomer_clarity": 2,
+            "figure_instructions": 3,
+            "conclusion": 4,
+            "overall": 3
+        },
+        "strength": "“The 77 could not decide between the readings: each reading has a path that reaches it. The 124 can, on the evidence there is.” The closing act states the payoff in two short sentences a newcomer can follow.",
+        "problem": "Act 04: “次以第三行去右行及第二行第四行下位: the third clears the 實 of the right, the second and the fourth, 35, 32 and 28 times. 又以減右行下位不足減乃止: the third from the left as far as it goes, 23 times, with the printed 右 read as 左…” The climactic act is a clause-by-clause transcript; the reader loses the build-up to ‘the board now holds 124’.",
+        "fixes": [
+            "Open with the puzzle: “Liu Hui says his method takes 124 算. Is that 124 operations or 124 rods?” then give the Problem 18 setup.",
+            "In act 04 keep the rule of rods and the punchline (116 rods set, peaks at 124 just before the text clears a column) and move the clause-by-clause operations into a step-through panel or strip.",
+            "Move act 02’s extraction provenance (Codex, figure 8-8, note 61 sign) to the refusal; keep one sentence that Guo’s working runs and all seven stated figures agree."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-TPK": {
+        "title": "Knuth and Trabb Pardo’s TPK, run: none of their three programs is accepted as printed",
+        "opening": "In The Early Development of Programming Languages (Stanford, 1976), Donald Knuth and Luis Trabb Pardo compare about twenty early languages by writing one program, TPK, in each. Read eleven numbers.",
+        "opening_kind": "context",
+        "progression": {
+            "curiosity": "Title is strong; act 01 ends on a clear question: “would each printed program have been accepted by the system it was written for?”",
+            "context": "Act 01 explains TPK in plain steps and the ‘replicas’ caveat",
+            "experiment": "Runnable programs for every system, with toggles (Turing’s tables as printed, BASIC AS IN 1964)",
+            "discovery": "Acts 02-04 each give one refusal with a concrete reason (Böhm’s reserved letters is the best); act 06-09 six other answers",
+            "evidence": "Act 05 (what was known), acts 10-12 (values, costs, negatives), refusal; act 12 is evidence-level detail in the narrative"
+        },
+        "unexplained_terms": [
+            "value part / specification (ALGOL heading)",
+            "value array and RVA, VAP, TRAD",
+            "stop 0–25",
+            "v|N",
+            "minor cycles",
+            "interpretation cycles"
+        ],
+        "longest_unbroken_act_words": 299,
+        "figure_instructions": "Mostly minimal and pointed (“Look at the card after 4: 79.7062.”). A few notes assume insider knowledge: “On the left a computed zero is −0, which this reconstruction refuses as an index; on the right every zero is +0.”",
+        "conclusion": "Takeaway states the result cleanly (none of three accepted as printed, Knuth fixed one in 2014); scope is short and fair.",
+        "scores": {
+            "hook": 4,
+            "progression": 4,
+            "newcomer_clarity": 3,
+            "figure_instructions": 4,
+            "conclusion": 4,
+            "overall": 4
+        },
+        "strength": "Act 03: “But it names a group S and a variable X, and chapter 6 of the thesis uses those two letters for the polynomials its compiler builds. Compiled by Böhm’s own method, the program’s S and X collide with the compiler’s, and the machine stops after 142 steps having printed nothing.” A vivid, explainable discovery in two sentences.",
+        "problem": "Act 02: “Given the heading as printed in a program of its own, it accepts it without comment, but compiles t as a value array, with the operations RVA and VAP where value t; real t; gives TRAD.” Compiler opcodes in the narrative; the newcomer needs ‘the compiler misreads t as an array’ and the opcodes belong in the panel or strip.",
+        "fixes": [
+            "Put one sentence in act 01 on why it matters: a printed program that its own system would refuse tells us how far paper readings of early languages drift.",
+            "Strip act 02 of RVA/VAP/TRAD and stop numbers; say plainly ‘the X1 refuses a labelled program and misreads the parameter as an array’.",
+            "Move acts 11 (costs) and 12 (negative input) into evidence strips, leaving one sentence each in the narrative (GEORGE’s 79.7062; JOSS refuses rather than prints a wrong number)."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-ABSYS": {
+        "title": "Absys did not unify two unknowns. It waited.",
+        "opening": "In a paper given in 1967, Michael Foster, of the Computer Research Group at Aberdeen, described a system in which “the basic elements … are not instructions to do something, as are the statements of Algol, but assertions about the data, such as a=b or a+b=c.” His paper was called Assertions: Programs Written without Specifying Unnecessary Order.",
+        "opening_kind": "chronology",
+        "progression": {
+            "curiosity": "Title is a good hook (‘It waited.’); act 01 has the real stake (a logic language five years before Prolog) buried in its middle",
+            "context": "Act 01: Aberdeen, Elliott 4120, assertions; adequate",
+            "experiment": "Five-assertion runner (X = Y kept, Z = 42 wakes it) is an excellent first experiment; fair vs depth-first panels",
+            "discovery": "Act 02 (the equation that waits) and act 05 (setdiff favours one order) are real discoveries; act 04 (5,040 orders) is clear",
+            "evidence": "Acts 06-07 (misprints, 1982 list of relations) and a very long refusal including the SWI-Prolog correction history"
+        },
+        "unexplained_terms": [
+            "unify (title)",
+            "binding environment",
+            "derivation / hibernates",
+            "fair search rule / safe computation rule",
+            "literal",
+            "completion (Clark)"
+        ],
+        "longest_unbroken_act_words": 321,
+        "figure_instructions": "The panel notes are short and say what to look for (“X = Y cannot be decided, so it is kept. Z = 42 wakes it. X = 17 contradicts what is known, and no derivation survives.”); among the clearest in this set.",
+        "conclusion": "Takeaway is a long list of reproduced results plus the setdiff and 1982 subtleties; scope is tight and honest.",
+        "scores": {
+            "hook": 4,
+            "progression": 3,
+            "newcomer_clarity": 2,
+            "figure_instructions": 4,
+            "conclusion": 3,
+            "overall": 3
+        },
+        "strength": "“Prolog would make the two variables one. Absys kept the equation, and waited.” Two short sentences that explain the whole title to anyone who knows Prolog exists.",
+        "problem": "Act 07 (321 words): “It now returns one for each of its variables that is bound, and puts returned relations at the head of the list. So a relation goes back on the list for each of its variables that is bound, even after it has run: w*2 = 14 is there twice…” An implementation-ordering detail told at full length in the narrative; it is evidence, not story.",
+        "fixes": [
+            "Open on the claim: “Was there a logic programming language five years before Prolog?” then Foster’s 1967 quote.",
+            "Define ‘binding environment’, ‘derivation’ and what Prolog’s unification does in one plain sentence each in act 02.",
+            "Move act 06 (misprints) and most of act 07 (1982 list order, backtracking vs fair) into strips; keep one sentence in the narrative that a 1982 trace settles the order only if copied from a run."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-Q-SYSTEMS": {
+        "title": "A Q-system rule never replaced anything.",
+        "opening": "In October 1969 a program written in ALGOL by Alain Colmerauer was running on the CDC 6400 of the Université de Montréal. It ran his Q-systems, the rule language of TAUM, the university’s project to translate English into French by computer.",
+        "opening_kind": "chronology",
+        "progression": {
+            "curiosity": "Title is a good paradox; the best hook (Colmerauer considered Q-systems the ancestor of Prolog) is sentence four of act 01, and the act never asks a question",
+            "context": "Act 01 explains the graph-of-groupings idea clearly",
+            "experiment": "Section 8 example stepper, the paraphrase treatment, the shared-strings edit; well chosen",
+            "discovery": "Acts 03 (both ways, 18 paraphrases line for line) and 05 (deleting one string deletes its neighbours) are good discoveries",
+            "evidence": "Acts 04, 07 (non-stopping rules, reversed order), refusal; act 02 carries rule syntax and order-test detail in the narrative"
+        },
+        "unexplained_terms": [
+            "phase (first/second)",
+            "normalised sentence/tree",
+            "-INV-",
+            "converges",
+            "AⁿBⁿCⁿ",
+            "A*(U*) rule syntax"
+        ],
+        "longest_unbroken_act_words": 289,
+        "figure_instructions": "Notes are short and point at what to see (“Application 2: the rule matches the [(A) it has just made.”); some are repository pointers rather than instructions (“QSYS-E03 and QSYS-E06 in docs/research.md; tests/research.rs asserts the numbers.”).",
+        "conclusion": "Takeaway explains the central idea (a rule adds, never replaces) and the two mismatches; scope is brief and fair.",
+        "scores": {
+            "hook": 3,
+            "progression": 3,
+            "newcomer_clarity": 2,
+            "figure_instructions": 4,
+            "conclusion": 3,
+            "overall": 3
+        },
+        "strength": "“Given a graph that carries LE + FAIT + QUE + LE + FAIT + QUE and also LE + FAIT + QUE + BENOIT, sharing their first three arrows, the rules remove both: nothing is left of either.” A small concrete surprise that follows from the design and can be tried in the panel.",
+        "problem": "Act 02 (289 words): “The rules of the report’s largest example were put in 32 orders (its last two phases have one rule each, so the orders differ in the first two); every order printed the same graphs. The printout is sorted, so this compares what was made, not the order it was made in.” The act meant to explain the core idea runs on into test methodology.",
+        "fixes": [
+            "Lead with the Prolog-ancestor line and a question (“What does a rule do if it never deletes anything?”), then the 1969 Montréal setting.",
+            "Cut act 02 to the add-a-path idea and the AⁿBⁿCⁿ example; move the 32 orders test and rule syntax to a strip.",
+            "Explain ‘phase’ and ‘normalised tree’ at first use, and replace repository IDs in figure notes with what to look at."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-Q-SYSTEMS-POSSIBILITIES": {
+        "title": "A Q-system can hold a trillion strings, but never sees two become one.",
+        "opening": "Colmerauer made the Q-systems to hold every partial grouping of a sentence at once, economically, in one graph: each path from its entry to its exit carries one string, and paths that share words share arrows. The first note rebuilt the machine from his report of 1970 and checked it against every result the report prints.",
+        "opening_kind": "context",
+        "progression": {
+            "curiosity": "Title is a strong contrast (a trillion strings, but never sees two become one); the act opens with recap, and its question (“what the machine can do with the economy”) is sentence three",
+            "context": "Act 01 is a good, concrete build of 2ⁿ strings in 2n arrows",
+            "experiment": "Parity runner and A + B == C panels with clear before/after notes",
+            "discovery": "Act 02 (parity costs 8,190 for two results) is the payoff and well argued; act 05 (‘the loss is the point’) is a second good turn",
+            "evidence": "Acts 03, 06, 07 and the refusal; act 03 (merging machine) is long and mostly evidence"
+        },
+        "unexplained_terms": [
+            "parity",
+            "application (as a unit of cost)",
+            "purifying",
+            "Pell numbers",
+            "shared forests of chart parsers",
+            "-DET- listing"
+        ],
+        "longest_unbroken_act_words": 321,
+        "figure_instructions": "Clear and brief (“Sixteen strings in; two out, B + C + A and C + C. A + A + A + A had no A + B, and is gone.”), though several notes are only experiment IDs (“QSYS-E08 and E11.”).",
+        "conclusion": "Takeaway states the key contrast (fan-out cheap, fan-in paid per path) and the second-phase dependency; long but coherent.",
+        "scores": {
+            "hook": 4,
+            "progression": 3,
+            "newcomer_clarity": 2,
+            "figure_instructions": 4,
+            "conclusion": 3,
+            "overall": 3
+        },
+        "strength": "“The graph shares what is the same before a rule. It cannot share what becomes the same after one.” The whole note in two sentences, readable aloud.",
+        "problem": "Act 03 (321 words): “The count is what is kept, not everything: the order the copies would have been made in, the separate arrows and vertices each would have had, and the 8,190 applications a -DET- listing would show are gone. It is the same idea as the shared forests of later chart parsers.” An experiment of the author’s own, told in full in the narrative, with jargon the reader has not met.",
+        "fixes": [
+            "Open on the contrast: “A graph of 80 arrows can hold a trillion sentences. So why does it take 8,190 steps to find out whether twelve choices hold an even number of As?”",
+            "Move the A == A. edge cases and derivation-recording setting from act 03 into a strip; keep ‘merging takes parity from 8,190 to 46’ in the narrative.",
+            "Move act 07 (other computations) to evidence, and gloss parity and ‘application’ in act 02."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-Q-SYSTEMS-NEXT-TOKEN": {
+        "title": "Can a language from 1969 predict the next token?",
+        "opening": "Colmerauer’s Q-systems hold a set of strings as a graph: every path from its entry to its exit carries one string, and strings that share words share arrows. The first two notes rebuilt the machine from his report of 1970 and measured it.",
+        "opening_kind": "context",
+        "progression": {
+            "curiosity": "Title is the best hook in this set (a 1969 language and next-token prediction); act 01 states the question by its end",
+            "context": "Act 01 defines a language model in one sentence and links it to the graph; good",
+            "experiment": "Weak: one stepper of the paraphrase graph (with a good note); the rest are measure panels",
+            "discovery": "Act 04 (graph exact and closed vs trigram generalising and overgenerating) and act 05-06 (the grammar is open) are a clean arc",
+            "evidence": "Act 02-03 detail, refusal; mostly in proportion"
+        },
+        "unexplained_terms": [
+            "entropy / bits",
+            "dynamic programming (abstract)",
+            "deterministic graph",
+            "levels of embedding",
+            "partial derivation",
+            "uniform distribution"
+        ],
+        "longest_unbroken_act_words": 220,
+        "figure_instructions": "The one interactive note is excellent (“Nine of the eighteen begin RICHARD, six LE and three L, so the first word is RICHARD with probability 1/2”); other panels end on repository pointers rather than instructions.",
+        "conclusion": "Takeaway gives the closed-vs-open contrast clearly, if long; the scope is honest (modern experiment, only an unsmoothed trigram).",
+        "scores": {
+            "hook": 4,
+            "progression": 4,
+            "newcomer_clarity": 3,
+            "figure_instructions": 3,
+            "conclusion": 4,
+            "overall": 4
+        },
+        "strength": "“The two fail in opposite ways. The graph is exact and closed: it is a model of the sentences of the trees it was built from, the paraphrases of a given meaning, and nothing else. The trigram generalises and overgenerates.” A crisp discovery that a newcomer can carry away.",
+        "problem": "Act 05: “Then a probability for each choice. An argument the prefix has not yet reached is left unknown; when it is needed it becomes a name, or, one time in four, a clause whose own arguments are unknown.” The open model’s construction is explained procedurally without saying first why it matters (it can predict sentences deeper than any graph).",
+        "fixes": [
+            "Open act 01 on the question in the title (“Could a rule system from 1969 do what a language model does?”) before the graph recap.",
+            "In act 05 lead with the result (‘read as a grammar, the rules predict sentences of any depth’) and move the 8,414-tree check and the one-in-four prior to a strip.",
+            "Add one guided interaction: type a prefix and see the next-word shares on the paraphrase graph."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-Q-LM": {
+        "title": "From Q-systems to Q-LM.",
+        "opening": "The third Q-systems note ended on a question: can the rules be learned from the sentences? Q-LM is the attempt.",
+        "opening_kind": "question",
+        "progression": {
+            "curiosity": "Opening question is good; the title (“From Q-systems to Q-LM.”) gives no reason to read",
+            "context": "Act 01 is a data-split description (105,138 / 13,143 / 13,143) rather than context",
+            "experiment": "Missing: no runnable or explorable figure, only measure panels",
+            "discovery": "Act 02 (a category that holds both a name and a clause) is a real discovery; then acts 03-04 are corrections that dismantle the headline",
+            "evidence": "Acts 03-07 are mostly evidence and correction history; refusal and conclusion repeat them"
+        },
+        "unexplained_terms": [
+            "inside–outside",
+            "bits per token",
+            "substitutability (Clark and Eyraud)",
+            "rotary positions",
+            "RMSNorm / gated feed-forward / tied embeddings",
+            "prefix probabilities (Jelinek and Lafferty)"
+        ],
+        "longest_unbroken_act_words": 216,
+        "figure_instructions": "Static panels only; notes are file pointers (“docs/results-architectures.md. Bits per token; lower is better.”). Nothing to run, change or explore.",
+        "conclusion": "Takeaway recounts the corrections more than the discovery; the scope is clear and properly modest.",
+        "scores": {
+            "hook": 3,
+            "progression": 2,
+            "newcomer_clarity": 1,
+            "figure_instructions": 2,
+            "conclusion": 3,
+            "overall": 2
+        },
+        "strength": "“From 1,000 sentences, one learned category holds both BENOIT and LE FAIT QUE BEAUCEVILLE EST CONSTATE PAR BEAUCEVILLE: a name and an embedded clause, interchangeable as arguments.” A concrete, surprising thing a learner found.",
+        "problem": "Act 03: “The QLM-003 write-up scored the grammar after five rounds of inside–outside, and put it far ahead of the transformer at depth: 1.59 bits per token on deeper sentences, and 34 to 44 deeper samples in 300. Nothing had chosen five rounds.” The narrative is about the project’s own versions and experiment IDs; a newcomer meets a correction to a result they never saw, in units never explained.",
+        "fixes": [
+            "Retitle around the discovery (e.g. a learner that finds a clause can stand where a name stands) and keep the opening question.",
+            "Tell the corrections as one short turn (‘the first lead was an artefact of stopping early and of one weak opponent’) and move QLM-003, QLM-ARCH-001 and the round counts into strips.",
+            "Explain bits per token and rotary positions in a sentence each at first use; drop RMSNorm, GELU and tied embeddings from the acts."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-Q-LM-SCALE": {
+        "title": "The language model that gets smaller as it learns.",
+        "opening": "The learner of the last note groups substrings that share a context into categories, and fits their rules by inside–outside. QLM-SCALE-001 asks how its cost grows: with the amount of text, or with the amount of new structure the text holds.",
+        "opening_kind": "context",
+        "progression": {
+            "curiosity": "Title is a good paradox; the opening is a recap with an experiment ID, and the question arrives in jargon",
+            "context": "Act 01 is plan criteria (within 20%, linear time) rather than background",
+            "experiment": "Missing: two static measure panels only",
+            "discovery": "Act 02 (largest at 300 sentences, then collapses to 1,772 rules) and act 04-05 (TinyStories: nothing merges, because no context recurs) are clear findings",
+            "evidence": "Acts 03, 06, 07 are evidence-level (PPMI, Kneser–Ney, E1-E4, 0.12 vs 0.17 bits)"
+        },
+        "unexplained_terms": [
+            "inside–outside",
+            "PPMI",
+            "Kneser–Ney 5-gram",
+            "class trigram",
+            "dense left-corner relation",
+            "bits per token"
+        ],
+        "longest_unbroken_act_words": 226,
+        "figure_instructions": "Static panels whose notes are file paths (“A feasibility run, not a modelling result: docs/results-qlm-scale-001-tinystories.md.”); nothing to try.",
+        "conclusion": "Takeaway packs two separate stories (shrinking on synthetic, failure on TinyStories, plus v2 vs transformer) into one paragraph; scope is fair.",
+        "scores": {
+            "hook": 3,
+            "progression": 3,
+            "newcomer_clarity": 1,
+            "figure_instructions": 2,
+            "conclusion": 3,
+            "overall": 2
+        },
+        "strength": "“In natural text, whole-sentence contexts almost never recur, so two substrings rarely share one, and nearly every substring becomes a category of its own.” A plain, read-aloud explanation of why the method breaks.",
+        "problem": "Act 06: “Its stages E1 to E3 give each word a vector of the words up to one, two or four places either side, weight it by PPMI, reduce it to 128 dimensions, and cluster the words into nodes, each word keeping its identity, with memberships in one or more nodes; the best settings use one.” Methods-section prose in the narrative, for a technique the act itself says is already known.",
+        "fixes": [
+            "Open on the paradox in the title: “Most models grow as they learn. This one got 584 times cheaper. Then it met children’s stories.”",
+            "Replace the plan criteria in act 01 with one sentence of what ‘scaling’ would mean, and move the criteria to a strip.",
+            "Collapse acts 06-07 to two sentences (a known class-model fix helps with little data; a small transformer wins with more) and move E1-E4, PPMI and the 0.12/0.17 split to evidence."
+        ],
+        "verification_disclaimer": null
+    },
+    "N-Q-LM-TRANSPLANT": {
+        "title": "Can you transplant a relationship inside a transformer?",
+        "opening": "Q-LM’s semantic worlds are small and made up: 24 countries on 4 continents, each with one capital, and 48 people, each living in one city, every name an invented word. Most facts can be stated in two phrasings, such as “C has capital K .” and “the capital of C is K .”, and some statements are held out of training.",
+        "opening_kind": "context",
+        "progression": {
+            "curiosity": "Title question is a good hook; act 01 opens with the dataset and never restates the question or why it matters",
+            "context": "Act 01 sets up worlds, models and baseline abilities (carry, compose, reverse) in one dense act",
+            "experiment": "Missing: three static measure panels, nothing to run",
+            "discovery": "Act 02 (it moved the answer, not the fact) is a genuine and well-told twist; act 05 (a question neither donor asked) is the payoff",
+            "evidence": "Acts 03, 06, 07 and refusal, dense with experiment IDs (LARQL-QLM-SEM-001, TRANSPORT-001, ENRICH-001, RESOLVE-001, EXTERNAL-001)"
+        },
+        "unexplained_terms": [
+            "block",
+            "state / last-position state / residual stream",
+            "attention heads and patching",
+            "relation subspace",
+            "feed-forward",
+            "plan’s criterion / amendment"
+        ],
+        "longest_unbroken_act_words": 279,
+        "figure_instructions": "Static panels; notes are experiment IDs (“LARQL-QLM-TRANSPORT-001, means over 9 models of each architecture.”). No instruction because nothing is interactive.",
+        "conclusion": "Takeaway is clear on the headline numbers (70%, 51%, 0%, 90%) but assumes the reader knows what a relation component and a block are; scope is concise and honest.",
+        "scores": {
+            "hook": 3,
+            "progression": 3,
+            "newcomer_clarity": 1,
+            "figure_instructions": 2,
+            "conclusion": 3,
+            "overall": 2
+        },
+        "strength": "“But a donor with the same answer through another relation and another subject … works just as well … What moved was the answer.” A clean control-reveals-the-truth moment, echoed by the principle line.",
+        "problem": "Act 07: “In LARQL-QLM-EXTERNAL-001, a provider had to read them from the activations alone. In Llama it read the relation in 93% of held-out prompts, but the entity in only 76%; in the custom model, 91% and 40%. with an edited graph, Llama stated the edited answer in 62%…” Experiment IDs, undefined ‘provider’, a stack of percentages and a lower-case sentence start: this is a results table read aloud.",
+        "fixes": [
+            "Open with the question in plain words: “If a model knows where you live and where you were born, can you lift ‘born in’ out of one question and drop it into another?” then the invented worlds.",
+            "Define block, state and relation component in one sentence each in act 01; replace every LARQL-QLM-* ID in the acts with a plain description and move IDs to strips.",
+            "Move act 03 (heads) and the EXTERNAL-001 half of act 07 to evidence; fix “40%. with an edited graph” to a capitalised sentence."
+        ],
+        "verification_disclaimer": null
+    }
+}
