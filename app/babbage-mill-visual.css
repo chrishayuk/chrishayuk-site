@@ -1,0 +1,29 @@
+/* "Where is the multiplier?", re-edited: the six bands, read one by one. */
+.mv-recover{margin:8px 0 24px}
+.mv-recover>figcaption{font-size:10px;margin-bottom:10px}
+.mv-bands{list-style:none;margin:0 0 10px;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+.mv-bands li{border:1px solid var(--rule);padding:6px;display:flex;flex-direction:column;gap:3px;min-width:0}
+.mv-bands li .record-voice{font-size:9px}
+.mv-bands strong{font-family:var(--mono,ui-monospace,monospace);font-size:12px;font-weight:400;overflow-wrap:anywhere}
+.mv-bands li.is-now{border-color:var(--engine-model,#1d4e89);box-shadow:inset 0 0 0 1px var(--engine-model,#1d4e89)}
+.mv-bands li.is-done{background:color-mix(in srgb,var(--engine-model,#1d4e89) 8%,transparent)}
+.mv-kind{font-size:9px;letter-spacing:.08em;color:var(--engine-model,#1d4e89);min-height:1em}
+.mv-now,.mv-found{border:1px solid var(--rule);padding:10px 12px}
+.mv-ask{margin:0 0 8px;font-size:15px}
+.mv-ask b{font-family:var(--mono,ui-monospace,monospace);font-weight:600}
+.mv-choices,.mv-controls{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.mv-controls{margin:8px 0 0}
+.mv-choices button,.mv-controls button{border:1px solid var(--rule);background:transparent;color:inherit;padding:6px 12px;font-size:11px;letter-spacing:.08em;cursor:pointer}
+.mv-choices button:hover{border-color:var(--engine-model,#1d4e89)}
+.mv-controls button:disabled{opacity:.4;cursor:default}
+.mv-miss{margin:0 0 8px;font-size:13px;color:var(--engine-open,#8a5a00)}
+.mv-said{font-size:10px;margin:0 0 8px}
+.mv-crop{display:block;width:100%;height:auto;margin:4px 0}
+.mv-cover{max-width:420px}
+.mv-credit{font-size:9px;margin:2px 0 0}
+.mv-figs{font-size:15px;margin:0 0 6px}
+.mv-figs b{font-family:var(--mono,ui-monospace,monospace);font-size:18px;margin:0 6px}
+.mv-answer{font-size:17px;margin:0 0 8px}
+.mv-answer strong{font-family:var(--mono,ui-monospace,monospace);font-size:22px}
+@media (max-width:640px){.mv-bands{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.mv-howto{font-size:14px;margin:0 0 8px;color:var(--muted)}

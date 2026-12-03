@@ -1,0 +1,189 @@
+[
+ {
+  "file": "1836-01-11-f018-cover-1028-x-201.jpg",
+  "width": 1250,
+  "height": 640,
+  "shelfmark": "BAB/F/018, the cover (image 270)",
+  "zoom_path": "216/270/Babbage_Papers__Multiplication_without_Table_1836_Jan_11.ptif",
+  "region": [
+   1636,
+   892,
+   1250,
+   640
+  ],
+  "rotated_180": false,
+  "what_it_shows": "“Mult.n without Table / 11 Jan 1836 / 1028 × 201”. The multiplier is written here, on the cover, and nowhere in the table inside.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+  "made_with": "analytical-engine scripts/smg_cache.py crop(), from cached tiles; downscaled to 1600 px wide where wider"
+ },
+ {
+  "file": "1836-01-11-f018-heads.jpg",
+  "width": 1600,
+  "height": 235,
+  "shelfmark": "BAB/F/018, Multiplication without table, sheet 1 of 2, 11 January 1836 (image 271), the heads",
+  "zoom_path": "216/271/Babbage_Papers__Multiplication_without_Table_1836_Jan_11.ptif",
+  "region": [
+   0,
+   0,
+   7805,
+   1144
+  ],
+  "rotated_180": false,
+  "what_it_shows": "Three groups of columns, “Multiplicand”, “Product” and “Multiplier”, each with an axis (A, B, C), its Ver and Cir columns and figure wheels N.o 1 and N.o 2. In the rows above band 1, “Figures upon Axis A” holds 1028 and “Figures upon Axis B” 000000. No column holds 201.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+  "made_with": "analytical-engine scripts/smg_cache.py crop(), from cached tiles; downscaled to 1600 px wide where wider"
+ },
+ {
+  "file": "1836-01-11-f018-band1.jpg",
+  "width": 1600,
+  "height": 527,
+  "shelfmark": "BAB/F/018, Multiplication without table, sheet 1 of 2, 11 January 1836 (image 271), band 1: the Product and Multiplier groups",
+  "zoom_path": "216/271/Babbage_Papers__Multiplication_without_Table_1836_Jan_11.ptif",
+  "region": [
+   2640,
+   1115,
+   5165,
+   1702
+  ],
+  "rotated_180": false,
+  "what_it_shows": "In the Multiplier group, “Step up from one to two”, with the figure wheels marked “Zeros” and “Figs”. The Product group has no words in this band. At its foot “Figures upon Axis B” reads 000000; the band number 1 is in the right margin.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+  "made_with": "analytical-engine scripts/smg_cache.py crop(), from cached tiles; downscaled to 1600 px wide where wider"
+ },
+ {
+  "file": "1836-01-11-f018-band2.jpg",
+  "width": 1600,
+  "height": 527,
+  "shelfmark": "BAB/F/018, Multiplication without table, sheet 1 of 2, 11 January 1836 (image 271), band 2: the Product and Multiplier groups",
+  "zoom_path": "216/271/Babbage_Papers__Multiplication_without_Table_1836_Jan_11.ptif",
+  "region": [
+   2640,
+   2817,
+   5165,
+   1701
+  ],
+  "rotated_180": false,
+  "what_it_shows": "In the Product group, “Add to N.os one”, with “Carry” and “Zeros” lower down; the Multiplier group has no words. (“Give off and retain” stands in the Multiplicand group, outside this crop.) At the foot, 001028.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+  "made_with": "analytical-engine scripts/smg_cache.py crop(), from cached tiles; downscaled to 1600 px wide where wider"
+ },
+ {
+  "file": "1836-01-11-f018-band3.jpg",
+  "width": 1600,
+  "height": 531,
+  "shelfmark": "BAB/F/018, Multiplication without table, sheet 1 of 2, 11 January 1836 (image 271), band 3: the Product and Multiplier groups",
+  "zoom_path": "216/271/Babbage_Papers__Multiplication_without_Table_1836_Jan_11.ptif",
+  "region": [
+   2640,
+   4518,
+   5165,
+   1714
+  ],
+  "rotated_180": false,
+  "what_it_shows": "As band 2: “Add to N.os one” and “Carry” in the Product group, nothing written in the Multiplier group. At the foot, 002056.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+  "made_with": "analytical-engine scripts/smg_cache.py crop(), from cached tiles; downscaled to 1600 px wide where wider"
+ },
+ {
+  "file": "1836-01-11-f019-band4.jpg",
+  "width": 1600,
+  "height": 523,
+  "shelfmark": "BAB/F/019, sheet 2 of 2 (image 273), band 4: the Product and Multiplier groups",
+  "zoom_path": "216/273/Babbage_Papers__Multiplication_without_Table_1836_Jan_11.ptif",
+  "region": [
+   2640,
+   1115,
+   5165,
+   1689
+  ],
+  "rotated_180": false,
+  "what_it_shows": "“Step up from one to two” in the Product group and “Step up from two to one” in the Multiplier group, each with “Zeros” and “Figs”. At the foot, 020560.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000503",
+  "made_with": "analytical-engine scripts/smg_cache.py crop(), from cached tiles; downscaled to 1600 px wide where wider"
+ },
+ {
+  "file": "1836-01-11-f019-band5.jpg",
+  "width": 1600,
+  "height": 525,
+  "shelfmark": "BAB/F/019, sheet 2 of 2 (image 273), band 5: the Product and Multiplier groups",
+  "zoom_path": "216/273/Babbage_Papers__Multiplication_without_Table_1836_Jan_11.ptif",
+  "region": [
+   2640,
+   2804,
+   5165,
+   1696
+  ],
+  "rotated_180": false,
+  "what_it_shows": "“Step up from two to one” in the Product group, “Step up from one to two” in the Multiplier group. At the foot, 205600, with “1028” written small under it.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000503",
+  "made_with": "analytical-engine scripts/smg_cache.py crop(), from cached tiles; downscaled to 1600 px wide where wider"
+ },
+ {
+  "file": "1836-01-11-f019-band6.jpg",
+  "width": 1600,
+  "height": 529,
+  "shelfmark": "BAB/F/019, sheet 2 of 2 (image 273), band 6: the Product and Multiplier groups",
+  "zoom_path": "216/273/Babbage_Papers__Multiplication_without_Table_1836_Jan_11.ptif",
+  "region": [
+   2640,
+   4500,
+   5165,
+   1707
+  ],
+  "rotated_180": false,
+  "what_it_shows": "“Add to N.os one.” and “Carry” in the Product group; the Multiplier group has no words. At the foot, 206628.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000503",
+  "made_with": "analytical-engine scripts/smg_cache.py crop(), from cached tiles; downscaled to 1600 px wide where wider"
+ },
+ {
+  "file": "1835-12-31-vol2-p46-to-multiply-without-table.jpg",
+  "width": 1600,
+  "height": 854,
+  "shelfmark": "Scribbling Book Vol. II (BAB/S/1/02), p 46, 31 December 1835 (image 322/980)",
+  "zoom_path": "322/980/Scribbling_Book_Volume_II__1835_November_1837_February.ptif",
+  "region": [
+   305,
+   91,
+   2225,
+   1188
+  ],
+  "rotated_180": false,
+  "what_it_shows": "“31 Dec 1835 / To mult.y without table / A has p & B has q digit[s] d = N.o of decimals / A being least / Put A on a Register ⟨and stepping⟩ axis B on any other and Product on stepping axis / Set Register feeler on ⟨highest⟩ digit of A / Step up which conveys highest digit to mult. app.s below / Gather up the mult. wh. below and at each tooth add Mult.nd over to Product / Continue untill all the fig of Mult.er are used / Step down number of decimals = d / Time = 1 + p + sum of digits in p + d”. Struck-through words are left out.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+  "made_with": "analytical-engine scripts/smg_cache.py crop(), from cached tiles; downscaled to 1600 px wide where wider"
+ },
+ {
+  "file": "1836-f020-bolting-plates-first-block.jpg",
+  "width": 1600,
+  "height": 619,
+  "shelfmark": "BAB/F/020, Bolting plates to multiply without table, undated (image 278): the heads and the first block",
+  "zoom_path": "216/278/Babbage_Papers.ptif",
+  "region": [
+   0,
+   206,
+   4709,
+   1822
+  ],
+  "rotated_180": false,
+  "what_it_shows": "The same three groups, with no numbers. In the Multiplier group, “Step up from one to two”. Then five additions: in the Multiplicand group “Give off from N.o one Retain on N.o two” and “Give off from N.o two Retain on N.o one” in turn, and in the Product group “Add to N.os one”, then “add” four times.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000504",
+  "made_with": "analytical-engine scripts/smg_cache.py crop(), from cached tiles; downscaled to 1600 px wide where wider"
+ },
+ {
+  "file": "1836-f020-bolting-plates-second-and-third-blocks.jpg",
+  "width": 1600,
+  "height": 642,
+  "shelfmark": "BAB/F/020, the second and third blocks",
+  "zoom_path": "216/278/Babbage_Papers.ptif",
+  "region": [
+   0,
+   2028,
+   4709,
+   1890
+  ],
+  "rotated_180": false,
+  "what_it_shows": "Each block opens with “add — Notice given of stepping up” in the Product group (the sixth and the third addition), then “Step up from one to two” in the Product group and “Step up from two to one” in the Multiplier group, then “Add to N.o two”; one more “add” stands between the blocks. The third block’s step repeats the second’s entry for entry.",
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000504",
+  "made_with": "analytical-engine scripts/smg_cache.py crop(), from cached tiles; downscaled to 1600 px wide where wider"
+ }
+]

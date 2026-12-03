@@ -4446,5 +4446,37 @@
         "note": "The subject-enrichment account tested by ENRICH-001, as the repository cites it."
       }
     ]
+  },
+  {
+    "id": "N-BABBAGE-MILL",
+    "version": "1.3",
+    "recordHash": "b3c7d54cb5e91980ba18b9feb4f837c7316e40aa0bfe7d353070786729e617d5",
+    "revision": {
+      "kind": "clarification",
+      "summary": "A visual and readability re-edit with no change of result: the note opens with the multiplier the table never writes, and the reader recovers it from Babbage’s six products; every chapter now shows Babbage’s pages (eleven crops of the Science Museum Group’s scans: the cover, the six bands, the notebook page of 31 December 1835 and F/020), the question it raises, something to try, a shorter account and RECORD, MODEL, PROOF and OPEN strips carrying every condition of 1.2; fact-checked, with a fresh reader’s review",
+      "previous": "1.2"
+    },
+    "sources": [
+      {
+        "title": "Babbage Papers, BAB/F/018–020: Multiplication without table, 11 January 1836, and Bolting plates, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+        "note": "Read from the Science Museum Group’s images at full resolution: F/018 (aa110000502), F/019 (aa110000503), F/020 (aa110000504). The crops in this note are from F/018, F/019 and F/020, their covers, and Vol. II p 46."
+      },
+      {
+        "title": "Babbage Papers, Scribbling Book Vol. II (BAB/S/1/02, 1835–1837), Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+        "note": "p. 24 (5 Dec 1835: “Simple Mult … S + n = time”), pp. 14–15 (30 Nov 1835), pp. 46–47 (31 Dec 1835: “To mult.y without table”), p. 42 (21–23 Dec 1835), p. 68 (about 18–20 Feb 1836), p. 84 (7 March 1836), p. 88 (11 March 1836); also pp. 92, 94. Read in sources/notes/bolting-plates-sources.md, repetition-count-1836-1842.md, counting-running-up-1836.md, running-up-designs-1836.md and next-running-up-1836-1837.md."
+      },
+      {
+        "title": "Babbage Papers, BAB/F/021–032: division, square root and the ordinary cycle, January 1836, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505",
+        "note": "The held-out sheets of the engagement test; the link is to F/021, sheet 1 of 4 of division."
+      },
+      {
+        "title": "C. Hay, analytical-engine (GitHub)",
+        "url": "https://github.com/chrishayuk/analytical-engine",
+        "note": "The rules, runs, controller, checks and results."
+      }
+    ]
   }
 ]
