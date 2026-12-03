@@ -105,7 +105,12 @@ Each was checked against the note's own acts and figures before it was fixed.
 | 2026-12-02 | Mill, 201 | 1.2, 1.1 | Disclaimer removal only |
 | 2026-12-03 | Ten Turns of the Hand | 1.1 | 1.0 baseline restored after an accidental revert; opens with the puzzle of operation 2 |
 | 2026-12-03 | George, Mouse, Q-LM transplant | 1.3, 1.3, 1.1 | Corrections from Assessment 1 |
+| 2026-12-03 | Babbage Mill | 1.3 | Visual and readability re-edit. It opens with the missing multiplier, which the reader recovers from the six products. Eleven manuscript crops; a question and RECORD/MODEL/PROOF/OPEN strips on every chapter; fact-checked (3 must-fix, applied) |
 
 ## Subsequent assessments
 
 (Record each fresh-reader review here: note, version, reviewer, scores, and what changed as a result.)
+
+| Date | Note | Version read | Reviewer | Hook | Progression | Clarity | Figures | Conclusion | Overall | What changed |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-03 | Babbage Mill | 1.3 draft | Fresh agent, page text only | 4 | 2 | 2 | 3 (puzzle 5, simulator 2) | 3 | 3 (was 1 in Assessment 1) | Glosses for Ver and running up; an instruction line for the simulator; plain-language bolting and unknowns acts, with the detail moved to OPEN strips; a closing sentence answering the opening question. Not done: moving the bolting chapter later, since act labels are anchors |
