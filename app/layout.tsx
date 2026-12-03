@@ -38,6 +38,7 @@ import "./babbage-control-visual.css";
 import "./babbage-series-f-visual.css";
 import "./babbage-note-g-visual.css";
 import "./babbage-mill-visual.css";
+import "./babbage-201-visual.css";
 import "./absys-demo.css";
 import "./q-systems-demo.css";
 import "./attention-demo.css";

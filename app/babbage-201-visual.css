@@ -1,0 +1,63 @@
+/* "Why did Babbage keep using the number 201?", re-edited: three calculations, their paths, the survey. */
+.t2-three,.t2-paths,.t2-grid-wrap,.t2-sens,.t2-back{margin:8px 0 24px}
+.t2-three>figcaption,.t2-paths>figcaption,.t2-grid-wrap>figcaption,.t2-sens>figcaption,.t2-back>figcaption{font-size:10px;margin-bottom:10px}
+.t2-cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.t2-card{border:1px solid var(--rule);padding:10px 12px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.t2-card>.record-voice{font-size:9px}
+.t2-sum{margin:0;font-family:var(--mono,ui-monospace,monospace);font-size:22px;line-height:1.2;overflow-wrap:anywhere}
+.t2-sum b{color:var(--engine-model,#1d4e89)}
+.t2-rest{margin:0;font-size:13px;color:var(--muted)}
+.t2-show,.t2-presets button,.t2-choice button{align-self:flex-start;border:1px solid var(--rule);background:transparent;color:inherit;padding:5px 10px;font-size:10px;letter-spacing:.08em;cursor:pointer}
+.t2-show:hover,.t2-presets button:hover,.t2-choice button:hover{border-color:var(--engine-model,#1d4e89)}
+.t2-presets button[aria-pressed=true],.t2-choice button[aria-pressed=true]{border-color:var(--engine-model,#1d4e89);background:color-mix(in srgb,var(--engine-model,#1d4e89) 10%,transparent)}
+.t2-sheet{grid-column:1/-1}
+.t2-where{font-size:13px;margin:0 0 4px}
+.t2-crop{margin:4px 0 8px}
+.t2-crop img{display:block;width:100%;height:auto}
+.t2-crop figcaption{font-size:9px;margin-top:2px}
+.t2-why{font-size:19px;margin:14px 0 2px}
+.t2-credit{font-size:9px;margin:0}
+.t2-presets,.t2-choice{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 8px}
+.t2-choice .record-voice{font-size:9px;margin-right:4px}
+.t2-inputs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px;font-family:var(--mono,ui-monospace,monospace)}
+.t2-inputs input,.t2-inputs select{font:inherit;font-size:14px;border:1px solid var(--rule);background:transparent;color:inherit;padding:4px 6px;max-width:11em}
+.t2-figs{list-style:none;margin:0 0 8px;padding:0;display:flex;flex-direction:column;gap:4px}
+.t2-fig{display:grid;grid-template-columns:2.2em 1fr auto;gap:8px;align-items:center;border:1px solid var(--rule);padding:5px 8px}
+.t2-digit{font-family:var(--mono,ui-monospace,monospace);font-size:22px;text-align:center}
+.t2-ops{display:flex;flex-wrap:wrap;gap:3px}
+.t2-ops i{font-style:normal;font-family:var(--mono,ui-monospace,monospace);font-size:11px;padding:1px 5px;border:1px solid var(--rule)}
+.t2-ops .t2-ok{border-color:color-mix(in srgb,var(--engine-model,#1d4e89) 50%,transparent)}
+.t2-ops .t2-over{border-style:dashed;color:var(--engine-open,#8a5a00)}
+.t2-ops .t2-step,.t2-ops .t2-none{color:var(--muted);border-style:dotted}
+.t2-path{font-size:9px;white-space:nowrap}
+.t2-skip{background:color-mix(in srgb,var(--engine-open,#8a5a00) 7%,transparent)}
+.t2-result{font-size:15px;margin:0 0 8px}
+.t2-result b{font-family:var(--mono,ui-monospace,monospace)}
+.t2-badges{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}
+.t2-badges span{font-size:10px;letter-spacing:.08em;border:1px solid var(--rule);padding:3px 8px;opacity:.55}
+.t2-badges span.is-on{opacity:1;border-color:var(--engine-model,#1d4e89);color:var(--engine-model,#1d4e89)}
+.t2-verdict,.t2-pick,.t2-rate,.t2-p{font-size:14px;margin:0 0 6px}
+.t2-miss{color:var(--engine-open,#8a5a00);font-size:13px}
+.t2-grid{display:grid;grid-template-columns:repeat(30,minmax(0,1fr));gap:1px;max-width:540px;margin:0 0 8px}
+.t2-grid button{aspect-ratio:1;border:0;padding:0;background:color-mix(in srgb,var(--rule) 60%,transparent);cursor:pointer}
+.t2-grid button.is-hit{background:var(--engine-model,#1d4e89)}
+.t2-grid button.is-pick{outline:2px solid var(--engine-open,#8a5a00);outline-offset:0;position:relative;z-index:1}
+.t2-pick b{font-family:var(--mono,ui-monospace,monospace);font-size:17px}
+.t2-rates{border-collapse:collapse;font-size:12px;margin:0 0 8px}
+.t2-rates th,.t2-rates td{border:1px solid var(--rule);padding:3px 8px;text-align:right;font-weight:400}
+.t2-rates th{font-size:9px;letter-spacing:.08em}
+.t2-caveat{font-size:13px;color:var(--muted);margin:0}
+.t2-sides{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:4px 0 8px}
+.t2-side{border:1px solid var(--rule);padding:8px 10px;min-width:0}
+.t2-side .record-voice{font-size:9px;margin:0 0 6px}
+.t2-side ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:3px}
+.t2-side li{display:grid;grid-template-columns:5.5em 1fr auto;gap:6px;font-size:12px;align-items:baseline}
+.t2-side li b{font-family:var(--mono,ui-monospace,monospace);font-weight:400}
+.t2-side li i{font-style:normal;color:var(--muted)}
+.t2-side li.is-hit i,.t2-side li.is-hit b{color:var(--engine-model,#1d4e89)}
+.t2-p b{font-family:var(--mono,ui-monospace,monospace)}
+.t2-back ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.t2-back li{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;border:1px solid var(--rule);padding:6px 10px}
+.t2-back b{font-family:var(--mono,ui-monospace,monospace);font-weight:400;font-size:16px}
+.t2-back span{font-size:12px;color:var(--muted)}
+@media (max-width:720px){.t2-cards,.t2-sides{grid-template-columns:1fr}.t2-fig{grid-template-columns:2em 1fr}.t2-path{grid-column:2}}

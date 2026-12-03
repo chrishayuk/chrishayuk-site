@@ -1,0 +1,66 @@
+[
+ {
+  "file": "1835-f001-multiply-a-b-c-d-by-1021.jpg",
+  "width": 1500,
+  "height": 300,
+  "moment": "about 1835",
+  "shelfmark": "BAB/F/001 (image 216/275), the title over the table",
+  "zoom_path": "216/275/Babbage_Papers.ptif",
+  "region": [
+   1340,
+   720,
+   1500,
+   300
+  ],
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000014",
+  "what_it_shows": "“Multiply a, b, c, d, by 1021.” over the left half of the table, with a heavy rule under it."
+ },
+ {
+  "file": "1836-01-13-f024-quotient-201-remainder-04000.jpg",
+  "width": 1600,
+  "height": 999,
+  "moment": "13 Jan 1836",
+  "shelfmark": "BAB/F/024 (Division without Table, sheet 4 of 4), band 2, right-hand end",
+  "zoom_path": "216/288/Babbage_Papers__Division_without_Table_1836_Jan_13.ptif",
+  "region": [
+   6700,
+   2780,
+   2642,
+   1650
+  ],
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000508",
+  "what_it_shows": "Band 2 of the last sheet of the division: “2 0 1” in the quotient cages at the top right; “04000” at the foot of Figures upon Axis B at the left; short up arrows and “Figs Zeros”; the band number 11 in the margin."
+ },
+ {
+  "file": "1836-01-15-f026-figs-on-dividend-axis-040601.jpg",
+  "width": 800,
+  "height": 820,
+  "moment": "15 Jan 1836",
+  "shelfmark": "BAB/F/026 (Square Root, sheet 1 of 4), the Figs on Dividend Axis column",
+  "zoom_path": "216/293/Babbage_Papers__Square_Root_1836_Jan_15.ptif",
+  "region": [
+   3450,
+   450,
+   800,
+   820
+  ],
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000510",
+  "what_it_shows": "The column head “Figs on Dividend Axis” and, under the head, “040601”: the number whose root is taken. No radicand was found in the title region of the cover that was read."
+ },
+ {
+  "file": "1835-04-f007-pasted-root-by-odd-numbers.jpg",
+  "width": 1600,
+  "height": 1160,
+  "moment": "April 1835",
+  "shelfmark": "BAB/F/007, pasted note stamped “BAB.[F]7[2]” (image 216/388), the first stage visible",
+  "zoom_path": "216/388/Babbage_Papers__Extraction_of_Square_Root_1835_Apr_8.ptif",
+  "region": [
+   0,
+   1480,
+   1792,
+   1300
+  ],
+  "smg_url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000014",
+  "what_it_shows": "Part of the hand working pasted on F/007’s cover: from 199700, the odd numbers 19981, 19983 … 19997 are subtracted in turn, nine subtractions; the tenth, 19999, overshoots: “Sign changes”, and it is “Added” back. In the margin, 19983, then 19987, 19991, 19995 and 19999, each of those four with a 4 written over it [?the next odd number but one, formed by adding 4]; a “−1” below. Later stages, outside this crop, do the same with 199981 … and 1999981 …."
+ }
+]
