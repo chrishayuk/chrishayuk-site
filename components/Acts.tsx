@@ -1,6 +1,7 @@
 import { actAnchor } from "@/lib/record-knowledge";
 import { Statement } from "@chrishayuk/hause/components/forms/Statement";
 import { Observation } from "@chrishayuk/hause/components/forms/Observation";
+import { Reveal } from "@chrishayuk/hause/components/Reveal";
 import { Question } from "@chrishayuk/hause/components/forms/Question";
 import { Claim } from "@chrishayuk/hause/components/forms/Claim";
 import { Evidence } from "@chrishayuk/hause/components/forms/Evidence";
@@ -15,6 +16,16 @@ import { Connection } from "@chrishayuk/hause/components/forms/Connection";
 import { DemoConnection } from "./DemoConnection";
 import { NotebookRefusal } from "./NotebookRefusal";
 import { NotebookScreening } from "./NotebookScreening";
+/** An observation in short paragraphs (text split on blank lines), with the same markup as hause's Observation. */
+function Paragraphs({ label, text }: { label?: string; text: string }) {
+  if (!text.includes("\n\n")) return <Observation label={label} text={text}/>;
+  return <Reveal className="hause-grid py-12 sm:py-16">
+    <div className="col-span-12 md:col-start-3 md:col-span-8">
+      {label && <p className="voice-evidence text-xs tracking-[0.14em] uppercase mb-3 opacity-60">{label}</p>}
+      {text.split(/\n\n+/).map((para, k) => <p key={k} className={`voice-system text-lg sm:text-xl leading-relaxed opacity-90${k ? " mt-4" : ""}`}>{para}</p>)}
+    </div>
+  </Reveal>;
+}
 const isHauseStatus = (s: Status): s is HauseStatus => (STATUSES as readonly string[]).includes(s);
 export function Acts({ acts, anchored = false, offset = 0, priority = false, staticRefusals = false, frozen = false }: { acts: Act[]; anchored?: boolean; offset?: number; priority?: boolean; staticRefusals?: boolean; frozen?: boolean }) {
   return <div className="acts">{acts.map((act,i) => {
@@ -22,7 +33,7 @@ export function Acts({ acts, anchored = false, offset = 0, priority = false, sta
       case "statement": return <Statement key={i} text={act.text}/>;
       case "summary": return <section key={i} className="act-summary" data-hause-act="summary"><p className="record-voice">{act.label}</p><ol>{act.lines.map((line, n) => <li key={n}><span className="record-voice" aria-hidden="true">{String(n+1).padStart(2,"0")}</span><p>{line}</p></li>)}</ol>{act.detail ? <p className="act-summary-detail">{act.detail}</p> : null}</section>;
       case "connection": return act.demonstration && !frozen ? <DemoConnection key={i} text={act.text} links={act.links} demonstration={act.demonstration}/> : <Connection key={i} text={act.text} links={act.links}/>;
-      case "observation": return <div key={i} className="sourced-observation"><Observation label={act.label} text={act.text}/>{act.references?.length ? <p className="act-references record-voice">{act.references.map(ref => <a key={ref.url} href={ref.url}>{ref.label} ↗</a>)}</p> : null}</div>;
+      case "observation": return <div key={i} className="sourced-observation"><Paragraphs label={act.label} text={act.text}/>{act.references?.length ? <p className="act-references record-voice">{act.references.map(ref => <a key={ref.url} href={ref.url}>{ref.label} ↗</a>)}</p> : null}</div>;
       case "question": case "claim": {
         if (!isHauseStatus(act.status)) return <section key={i} className="domain-act"><p className="record-voice">{act.status}</p><h2>{act.text}</h2><p>{act.detail}</p></section>;
         return act.kind === "question" ? <Question key={i} {...act} status={act.status}/> : <Claim key={i} {...act} status={act.status}/>;

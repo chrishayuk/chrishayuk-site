@@ -1,8 +1,7 @@
 /** Crops of Babbage's pages for "Before the Punched Card": those the collection
  * page already uses, and the note's own (public/media/notebook/babbage-drums,
  * with its manifest). Made with the analytical-engine repository's
- * scripts/smg_cache.py crop(); what each shows is an AI agent's reading,
- * unchecked by a person. */
+ * scripts/smg_cache.py crop(); what each shows is an AI agent's reading. */
 import { CROPS } from "./babbage-engine-crops.ts";
 
 export type DCrop = { file: string; src: string; width: number; height: number; shelfmark: string; shows: string; url?: string; credit?: string };

@@ -16,7 +16,7 @@ export default function Page() {
     <BabbagePlayground/>
     <footer className="demo-provenance">
       <p className="record-voice">INTERACTIVE STUDY / RUNS IN YOUR BROWSER</p>
-      <p>Nothing on this page is a recording. babbage is a Rust program compiled to WebAssembly, and each program runs in your browser; nothing you type is sent anywhere. The tables were transcribed from the Science Museum’s scans by a coding agent and have not been checked by a person. The engine has only the rules the sheet shows; each is listed, with what it rests on, in the repository. The worked example’s numbers are chosen here, not Babbage’s.</p>
+      <p>Nothing on this page is a recording. babbage is a Rust program compiled to WebAssembly, and each program runs in your browser; nothing you type is sent anywhere. The tables were transcribed from the Science Museum’s scans by a coding agent. The engine has only the rules the sheet shows; each is listed, with what it rests on, in the repository. The worked example’s numbers are chosen here, not Babbage’s.</p>
       <details><summary>Sources</summary><p className="record-voice">
         C. BABBAGE, “NOTATIONS OF CALCULATION”, NOS. 1 AND 2, 4–5 AUGUST 1837, BAB/L/001, THE BABBAGE PAPERS, SCIENCE MUSEUM GROUP<br/>
         R. ROJAS, “THE FIRST COMPUTER PROGRAM”, ARXIV:2303.13740, 2023<br/>

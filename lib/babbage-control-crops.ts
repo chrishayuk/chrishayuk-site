@@ -2,7 +2,7 @@
  * the collection page already uses, and the note's own
  * (public/media/notebook/babbage-control, with its manifest). Made with the
  * analytical-engine repository's scripts/smg_cache.py crop(); what each shows is
- * an AI agent's reading, unchecked by a person. */
+ * an AI agent's reading. */
 import { CROPS } from "./babbage-engine-crops.ts";
 import type { DCrop } from "./babbage-drums-crops.ts";
 

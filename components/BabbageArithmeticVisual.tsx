@@ -151,7 +151,7 @@ export function ChartBesideRun() {
       <button type="button" onClick={() => setI(Math.min(n - 1, at + 1))} disabled={at === n - 1}>NEXT →</button>
       <span className="av-score" aria-live="polite"><b>{al.hits} of {c.states.length}</b> chart states written, in order · result {r.result.join(", ")}, remainder {r.remainder}</span>
     </div>
-    <p className="dv-note">Figures and first alignment supplied ({c.setup.figures} figures, {cages} cages): the digit counting is not rebuilt. {op === "div" ? "The chart’s twelfth band, a final step, is not compared." : "The root’s starting rows are not scored."} The chart values are an AI agent’s transcription, unchecked by a person.</p>
+    <p className="dv-note">Figures and first alignment supplied ({c.setup.figures} figures, {cages} cages): the digit counting is not rebuilt. {op === "div" ? "The chart’s twelfth band, a final step, is not compared." : "The root’s starting rows are not scored."} The chart values are an AI agent’s transcription.</p>
   </figure>;
 }
 

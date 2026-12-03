@@ -3989,5 +3989,294 @@
         "note": "src/sketch.rs (the machine, configurations 1843 and 1843-B), control/note-g-*.txt, tests/note_g.rs, formal/Babbage/Note43.lean and Multi.lean, scripts/lean-diff.sh, docs/published-control-1843.md."
       }
     ]
+  },
+  {
+    "id": "N-BABBAGE-DRUMS",
+    "version": "1.2",
+    "recordHash": "0f39d7a7f31c42fb1b5c39cf25f82b2c08ce950e93458dbf158f164ac6dc5ba8",
+    "revision": {
+      "kind": "clarification",
+      "summary": "Rewritten for readability with no change of result: each act now opens with a question or observation and reads as a short narrative, with technical terms explained on first use; dates, quotations, theorem names and qualifications stay in the strips and sources. A repeated disclaimer about review of the readings is removed; the readings are still attributed to an AI agent",
+      "previous": "1.1"
+    },
+    "sources": [
+      {
+        "title": "C. Babbage, Scribbling Book Vol. XIII (BAB/S/1/13), pp 138–141 (23–24 July 1835), and the history of the engine, images 86–90, the Babbage Papers, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110069630",
+        "note": "The great drum; “backs and recommences”; the gains of cards. Read in sources/notes/super-barrels-1834-1836.md and super-barrels-2-1835-1836.md."
+      },
+      {
+        "title": "C. Babbage, Scribbling Book Vol. II (BAB/S/1/02, 1835–1837), pp 5, 65, 120, 128–129, 146–150, 178–179, the Babbage Papers, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+        "note": "The drums of 1836, the sizing of p 129, the cards, the lever and the sets. Read in the three surveys and sources/notes/card-sets-july-1836.md."
+      },
+      {
+        "title": "C. Babbage, notations BAB/F/061x (26 July 1836), F/062x (marked “1”, read as No 1) and F/063x (29 July 1836), F/064x “No 5” (31 July 1836), the Babbage Papers, Science Museum Group",
+        "note": "Read in sources/notes/f061-063-july-1836.md and card-sets-july-1836.md. That F/064x is the “No 5 Not.n” of p 178 is this project’s identification."
+      },
+      {
+        "title": "C. Babbage, history sheets BAB/N/002 and N/003, and the general arrangements A/018–A/020, A/026, A/027, the Babbage Papers, Science Museum Group",
+        "note": "Read in sources/notes/n003-dating-check.md and general-arrangements-drums-1835-1836.md."
+      },
+      {
+        "title": "A. G. Bromley, “Difference and Analytical Engines”, in W. Aspray (ed.), Computing Before Computers, 1990, p 76",
+        "note": "The “super barrels”. Bromley 1987 and his 1980 reports were not read."
+      },
+      {
+        "title": "M. L. Minsky, Computation: Finite and Infinite Machines, Prentice-Hall, 1967",
+        "note": "Counter machines are universal. Cited, not formalised."
+      },
+      {
+        "title": "R. Rojas, “How to make Zuse’s Z3 a universal computer”, IEEE Annals of the History of Computing 20(3), 1998, pp 51–54",
+        "url": "https://doi.org/10.1109/85.707574",
+        "note": "The technique: one loop of arithmetic ended by an operation the machine cannot do."
+      },
+      {
+        "title": "chrishayuk/analytical-engine, commit aec7f6c",
+        "url": "https://github.com/chrishayuk/analytical-engine/tree/aec7f6c",
+        "note": "src/drum.rs, src/cardsets.rs, src/minsky.rs, control/drum/, control/cardsets/, formal/Babbage/ (Drum, DrumTrap, CardSets, Straight, LeverFixed, Tower, Trap), docs/super-barrels.md, docs/card-sets-1836.md, docs/priority-register.md (C8)."
+      }
+    ]
+  },
+  {
+    "id": "N-BABBAGE-ARITHMETIC",
+    "version": "1.2",
+    "recordHash": "369dee91cbd8aa0cda6969dc92141df95a186872e27399176571542c3bf199b3",
+    "revision": {
+      "kind": "clarification",
+      "summary": "Rewritten for readability with no change of result: each act now opens with a question or observation and reads as a short narrative, with technical terms explained on first use; dates, quotations, theorem names and qualifications stay in the strips and sources. A repeated disclaimer about review of the readings is removed; the readings are still attributed to an AI agent",
+      "previous": "1.1"
+    },
+    "sources": [
+      {
+        "title": "Babbage Papers, BAB/F/018–020: Multiplication without table, 11 January 1836, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+        "note": "Read from the Science Museum Group’s images at full resolution."
+      },
+      {
+        "title": "Babbage Papers, BAB/F/021–029: Division without table, 13 January 1836, and Square root, 15 January 1836, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505",
+        "note": "The link is to F/021, sheet 1 of 4 of division."
+      },
+      {
+        "title": "Babbage Papers, Scribbling Book Vol. XIII (BAB/S/1/13), Sketch of the history of the new calculating engine, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110069630",
+        "note": "History images 89–94: the 1834 feelers (image 91), the comparison of two numbers of 7 March 1835 (p 22), foreseeing carriage (image 92); pp 30–31, “History of contrivances for Division”, 13 March 1835. Read in sources/notes/carriage-drawings-and-chart-method-1834-1836.md and carriage-drawings-2-1834-1835.md."
+      },
+      {
+        "title": "Babbage Papers, Scribbling Book Vol. II (BAB/S/1/02, 1835–1837), Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+        "note": "pp. 14–15 (30 Nov 1835) and 46–47 (31 Dec 1835): division by subtracting until a running up; p. 50 (1 Jan 1836): a subtraction written “without Car.” with its pending carriages 11110."
+      },
+      {
+        "title": "C. Hay, analytical-engine (GitHub)",
+        "url": "https://github.com/chrishayuk/analytical-engine",
+        "note": "The controllers, checks, proofs and results."
+      }
+    ]
+  },
+  {
+    "id": "N-BABBAGE-CONTROL",
+    "version": "1.2",
+    "recordHash": "9145da6cb23e48f1bea2172f8d4ab09e7a90050c3baf1929bfbc487a8276a84a",
+    "revision": {
+      "kind": "clarification",
+      "summary": "Rewritten for readability with no change of result: each act now opens with a question or observation and reads as a short narrative, with technical terms explained on first use; dates, quotations, theorem names and qualifications stay in the strips and sources. A repeated disclaimer about review of the readings is removed; the readings are still attributed to an AI agent",
+      "previous": "1.1"
+    },
+    "sources": [
+      {
+        "title": "C. Babbage, Scribbling Book Vol. II (1835–1837), p. 84, 7 March 1836, BAB/S/1/02, the Babbage Papers, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+        "note": "“a given variable number of repetitions … put on an axis”. Transcribed at full resolution in the repository (sources/notes/repetition-count-1836-1842.md)."
+      },
+      {
+        "title": "C. Babbage, Scribbling Book Vol. III, pp. 161–165 (December 1837) and reverse pp. 74–75 (“30 May”, the year inferred as 1838), the Babbage Papers, Science Museum Group",
+        "note": "The combinatorial wheels and cards, counted and unconditional backing, and backing to any card. Transcribed in sources/notes/sketchbooks-control.md."
+      },
+      {
+        "title": "L. F. Menabrea, “Sketch of the Analytical Engine invented by Charles Babbage”, trans. and with notes by A. A. Lovelace, Scientific Memoirs 3 (1843), pp. 666–731",
+        "url": "https://www.fourmilab.ch/babbage/sketch.html",
+        "note": "The bell at “the passage through zero or infinity” (p. 685); “the mill will order other cards” (p. 687); Note G (pp. 728–731). Read in sources/notes/menabrea-lovelace-1843-control.md."
+      },
+      {
+        "title": "R. Rojas, “How to make Zuse’s Z3 a universal computer”, IEEE Annals of the History of Computing 20(3), 1998, pp. 51–54",
+        "url": "https://doi.org/10.1109/85.707574",
+        "note": "One loop of arithmetic, ended by an operation the machine cannot do."
+      },
+      {
+        "title": "R. Rojas, “Unconventional universal computation in Babbage’s Analytical Engine”, arXiv:2408.03334, 2024",
+        "url": "https://arxiv.org/abs/2408.03334",
+        "note": "Universality from a backing that depends on a computed result: the step the 1836–1838 arrangements lack."
+      },
+      {
+        "title": "M. L. Minsky, Computation: Finite and Infinite Machines, Prentice-Hall, 1967",
+        "note": "Two counters suffice. Cited, not formalised, and not read for this note."
+      },
+      {
+        "title": "A. R. Meyer and D. M. Ritchie, “The complexity of loop programs”, Proc. ACM National Meeting, 1967; A. Grzegorczyk, “Some classes of recursive functions”, Rozprawy Matematyczne 4, 1953",
+        "note": "The bounds on loops whose count is fixed at entry. Meyer and Ritchie read; Grzegorczyk cited, not read."
+      },
+      {
+        "title": "The literature review",
+        "url": "https://github.com/chrishayuk/analytical-engine/blob/a9093f5/docs/literature-expressiveness.md",
+        "note": "What was read, what was not, and what was not found."
+      },
+      {
+        "title": "chrishayuk/analytical-engine, commit a9093f5",
+        "url": "https://github.com/chrishayuk/analytical-engine/tree/a9093f5",
+        "note": "src/sketch.rs (the machine), control/ (the decks), formal/ (Lean: Termination, Growth, Separation, Tower, GrowthStore, RatSize, Minsky, Trap, Classes), scripts/lean-diff.sh, docs/semantics.md, docs/expressiveness.md, docs/growth-classes.md."
+      }
+    ]
+  },
+  {
+    "id": "N-BABBAGE-SERIES-F",
+    "version": "1.2",
+    "recordHash": "45eb109f38daa41b783f89ad9890dc1a049fda4d2cce8640ac88cda4ba01707c",
+    "revision": {
+      "kind": "clarification",
+      "summary": "Rewritten for readability with no change of result: each act now opens with a question or observation and reads as a short narrative, with technical terms explained on first use; dates, quotations, theorem names and qualifications stay in the strips and sources. A repeated disclaimer about review of the readings is removed; the readings are still attributed to an AI agent",
+      "previous": "1.1"
+    },
+    "sources": [
+      {
+        "title": "Babbage Papers, Series F: mechanical notations, BAB/F/013–033 (January–March 1836), Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505",
+        "note": "Read from the Science Museum Group’s photographs, at full resolution. BAB/F/013 (aa110000497), F/021 (aa110000505), F/026 (aa110000510)."
+      },
+      {
+        "title": "Babbage Papers, Scribbling Book Vol. II (BAB/S/1/02, 1835–1837), Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+        "note": "Travelling platforms from 30 Nov 1835; “Lock … to Pl. 4”, p. 42, December 1835. Read in sources/notes/bolting-plates-sources.md §3.7."
+      },
+      {
+        "title": "Babbage Papers, BAB/A/029, Method of bolting to platforms for vertical motion of axes, 4 February 1836, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000163",
+        "note": "The title, read at full resolution; the whole sheet has not been read at full resolution. Read in sources/notes/bolting-plates-sources.md §4.1."
+      },
+      {
+        "title": "Babbage Papers, Scribbling Book Vol. XIII (BAB/S/1/13), Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110069630",
+        "note": "The history of the engine, written from May 1836: locking axes to travelling platforms, 1835. Read in sources/notes/platforms-1835-1836.md."
+      },
+      {
+        "title": "C. Hay, analytical-engine (GitHub), commit fa29a6a",
+        "url": "https://github.com/chrishayuk/analytical-engine",
+        "note": "The predictions, transcriptions, scorer, results and simulator."
+      }
+    ]
+  },
+  {
+    "id": "N-BABBAGE-NOTE-G",
+    "version": "1.2",
+    "recordHash": "a7bd7f18cd5bc0a99f0c46c12adbc4ac411a930e85be7a6e3f5afc046e3d0b97",
+    "revision": {
+      "kind": "clarification",
+      "summary": "Rewritten for readability with no change of result: each act now opens with a question or observation and reads as a short narrative, with technical terms explained on first use; dates, quotations, theorem names and qualifications stay in the strips and sources. A repeated disclaimer about review of the readings is removed; the readings are still attributed to an AI agent",
+      "previous": "1.1"
+    },
+    "sources": [
+      {
+        "title": "L. F. Menabrea, “Sketch of the Analytical Engine invented by Charles Babbage”, trans. and with notes by A. A. Lovelace, Scientific Memoirs 3 (1843), pp. 666–731",
+        "url": "https://www.fourmilab.ch/babbage/sketch.html",
+        "note": "“the mill will order other cards” (p. 687); Note G, the two courses (p. 728) and V₁₀ (pp. 730–731). Read in sources/notes/menabrea-lovelace-1843-control.md."
+      },
+      {
+        "title": "A. A. Lovelace, Note G, “Diagram for the computation by the Engine of the Numbers of Bernoulli”, folding plate after p. 722, Scientific Memoirs 3 (1843)",
+        "url": "https://commons.wikimedia.org/wiki/File:Diagram_for_the_computation_of_Bernoulli_numbers.jpg",
+        "note": "Transcribed from the Natural History Museum copy on archive.org (scientificmemoir03memo), leaf 0754; sources/notes/note-g-table.md. Since 1.1 the crops in this note are from that copy’s original camera images (leaves 754, 760 and 762: the plate, pp 728 and 730); 1.0 showed the public-domain scan on Wikimedia Commons, not the copy transcribed."
+      },
+      {
+        "title": "C. Babbage, Scribbling Book Vol. III, p. 162 (December 1837), the Babbage Papers, Science Museum Group",
+        "note": "The card that “always orders the backing”, which Reading B needs. Transcribed in sources/notes/codesign-L023.md §1.2."
+      },
+      {
+        "title": "R. Rojas, “Unconventional universal computation in Babbage’s Analytical Engine”, arXiv:2408.03334, 2024",
+        "url": "https://arxiv.org/abs/2408.03334",
+        "note": "Universality from a conditional backing, after Bromley (2000). The general result is his."
+      },
+      {
+        "title": "A. G. Bromley, “Babbage’s Analytical Engine plans 28 and 28a: the programmer’s interface”, IEEE Annals of the History of Computing 22(4), 2000",
+        "note": "Not read (paywalled); known only through Rojas (2024) and Wikipedia."
+      },
+      {
+        "title": "M. L. Minsky, Computation: Finite and Infinite Machines, Prentice-Hall, 1967",
+        "note": "Two counters suffice. Cited, not formalised."
+      },
+      {
+        "title": "Note G, “Error”, Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Note_G",
+        "note": "Secondary: reports the swapped division of Operation 4. Its figure for the uncorrected program, −25621/630, was not reproduced."
+      },
+      {
+        "title": "chrishayuk/analytical-engine, commit a9a0b50",
+        "url": "https://github.com/chrishayuk/analytical-engine/tree/a9a0b50",
+        "note": "src/sketch.rs (the machine, configurations 1843 and 1843-B), control/note-g-*.txt, tests/note_g.rs, formal/Babbage/Note43.lean and Multi.lean, scripts/lean-diff.sh, docs/published-control-1843.md."
+      }
+    ]
+  },
+  {
+    "id": "N-BABBAGE-MILL",
+    "version": "1.2",
+    "recordHash": "04e3acd2fbd7705d5288dcd5462c731ac2df88d858af6ee02f98f91417a5c415",
+    "revision": {
+      "kind": "clarification",
+      "summary": "A repeated disclaimer about review of the readings is removed; the readings are still attributed to a coding agent. No other change",
+      "previous": "1.1"
+    },
+    "sources": [
+      {
+        "title": "Babbage Papers, BAB/F/018–020: Multiplication without table, 11 January 1836, and Bolting plates, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+        "note": "Read from the Science Museum Group’s images at full resolution: F/018 (aa110000502), F/019 (aa110000503), F/020 (aa110000504). The image in this note is from F/018."
+      },
+      {
+        "title": "Babbage Papers, Scribbling Book Vol. II (BAB/S/1/02, 1835–1837), Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+        "note": "p. 24 (5 Dec 1835: “Simple Mult … S + n = time”), pp. 14–15 (30 Nov 1835), pp. 46–47 (31 Dec 1835: “To mult.y without table”), p. 42 (21–23 Dec 1835), p. 68 (about 18–20 Feb 1836), p. 84 (7 March 1836), p. 88 (11 March 1836); also pp. 92, 94. Read in sources/notes/bolting-plates-sources.md, repetition-count-1836-1842.md, counting-running-up-1836.md, running-up-designs-1836.md and next-running-up-1836-1837.md."
+      },
+      {
+        "title": "Babbage Papers, BAB/F/021–032: division, square root and the ordinary cycle, January 1836, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000505",
+        "note": "The held-out sheets of the engagement test; the link is to F/021, sheet 1 of 4 of division."
+      },
+      {
+        "title": "C. Hay, analytical-engine (GitHub)",
+        "url": "https://github.com/chrishayuk/analytical-engine",
+        "note": "The rules, runs, controller, checks and results."
+      }
+    ]
+  },
+  {
+    "id": "N-BABBAGE-201",
+    "version": "1.1",
+    "recordHash": "4c7d08f67ed5f487b1fc7a67c9442f9f0f21e625b6cb68a9afb1c97fc9d71947",
+    "revision": {
+      "kind": "clarification",
+      "summary": "A repeated disclaimer about review of the readings is removed; the readings are still attributed to a coding agent. No other change",
+      "previous": "1.0"
+    },
+    "sources": [
+      {
+        "title": "Babbage Papers, BAB/F/018–029: Multiplication, division and square root without table, 11–15 January 1836, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000502",
+        "note": "Covers of F/018 and F/021 read for their operands; the square root’s radicand decoded from the table."
+      },
+      {
+        "title": "Babbage Papers, BAB/F/007: Extraction of square root, 8 April 1835, with a pasted working, Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110000014",
+        "note": "The link is to Series F; the cover image 216/388 was read at full resolution in part."
+      },
+      {
+        "title": "Babbage Papers, Scribbling Books Vols. II–IV (BAB/S/1/02–04), Science Museum Group",
+        "url": "https://collection.sciencemuseumgroup.org.uk/documents/aa110001323",
+        "note": "The hand-worked examples, 1835–1839; the link is to Vol. II."
+      },
+      {
+        "title": "C. Hay, analytical-engine (GitHub)",
+        "url": "https://github.com/chrishayuk/analytical-engine",
+        "note": "The survey, its readings and its counts."
+      }
+    ]
   }
 ]

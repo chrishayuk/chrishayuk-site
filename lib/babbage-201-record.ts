@@ -58,7 +58,7 @@ export const babbage201Record: PublicationRecord = {
       "That Babbage chose 201, 1021 or 999999 as tests, or chose them for what they make the mill do. Small numbers with a zero are also easy to work and check.",
       "That the January division and root were constructed backwards from 201. Their arithmetic is consistent with it.",
       "A difference between mechanical and hand-worked examples. Two or three observations cannot establish one, and the comparison is confounded with date, operation and length.",
-      "That the readings are final. They are by a coding agent (an AI model) from the Science Museum Group’s images; no person has verified them.",
+      "That the readings are final. They are by a coding agent (an AI model) from the Science Museum Group’s images.",
     ], principle: "Report the inconclusive result as found; do not drop the example that does not fit." },
     { kind: "question", text: "Did Babbage choose worked examples for what they would make the mill do?", status: "OPEN", detail: "Open here: the operands in the tables of the later notations (F/034 on), the operand of F/007’s own chart, and any page in which Babbage says why he chose an example." },
   ],

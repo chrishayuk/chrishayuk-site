@@ -1,6 +1,6 @@
 /** Crops of the Science Museum Group's scans used by the collection page,
  * made with the analytical-engine repository's scripts/smg_cache.py crop().
- * What each shows is an AI agent's reading, unchecked by a person. */
+ * What each shows is an AI agent's reading. */
 /** credit replaces the Science Museum Group line for an image from elsewhere. */
 export type Crop = { file: string; width: number; height: number; shelfmark: string; shows: string; url?: string; credit?: string };
 export const CROPS: Record<string, Crop> = {

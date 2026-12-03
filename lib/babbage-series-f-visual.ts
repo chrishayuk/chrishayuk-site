@@ -5,7 +5,7 @@
  * repository at fa29a6a: F/013's platform heads (sources/notes/F013.md §2,
  * scripts/f_sim.py), F/021's labels (sources/notes/F021-F033-inputs.md §2) and
  * the row-1 marks of a reader shown neither rules nor predictions (sources/notes/F021-F033-arrows.md, F021).
- * The readings of the sheets are an AI agent's, unchecked by a person. */
+ * The readings of the sheets are an AI agent's. */
 import type { Folio } from "./babbage-drums-visual.ts";
 
 export const REPO = "https://github.com/chrishayuk/analytical-engine";

@@ -67,7 +67,7 @@ export const babbageMillRecord: PublicationRecord = {
       "That Babbage’s engine of January 1836 multiplied this way. The controller multiplies correctly; that is a property of the controller. Its order (highest figure first, one addition of the multiplicand per unit of the figure, until all figures are used) is the order Babbage describes on 31 December 1835; its band-by-band sequence, its count-down, running up and reset, and the bolting it writes are this project’s.",
       "Which part counted, or how. R2 is not identified as the counter.",
       "The physical gearing. The rule that platform 5 or 6 chooses the wheel is a correlation between labels and marks on a few sheets, not a mechanism.",
-      "That the transcriptions are final. They are readings by a coding agent (an AI model) from the Science Museum Group’s images; no person has verified them against the images or the originals.",
+      "That the transcriptions are final. They are readings by a coding agent (an AI model) from the Science Museum Group’s images.",
     ], principle: "Let the mechanism compute; check the answer only afterwards." },
     { kind: "question", text: "Could the January 1836 mill have chosen its own additions, and with which part?", status: "OPEN", detail: "Open here: the digit-counting apparatus; which column of the chart, if any, is the apparatus “below” that is gathered up; the extra turn in Babbage’s time of 31 December; how a running up gives notice; the gearing geometry; F/020’s third block." },
   ],
