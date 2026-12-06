@@ -1,21 +1,24 @@
 // FIND is not READ: an interactive study. No framework.
 //
-//   mountPlayground(host, { panels = ["toy", "lily", "qlm", "gpt2"], theme = "auto" })
+//   mountPlayground(host, { panels = ["toy", "lily", "qlm", "gpt2", "learned"], theme = "auto" })
 //
-// toy, lily and qlm run findread.wasm (Rust, compiled for WASI) in a worker: the numbers drawn
-// are the numbers it returned. gpt2 replays recorded LARQL runs of GPT-2 small (gpt2-recorded.json):
-// nothing here runs GPT-2, and it shows nothing for an arm that was never run.
+// toy, lily, qlm and learned run findread.wasm (Rust, compiled for WASI) in a worker: the numbers
+// drawn are the numbers it returned. learned also fetches Q-LM's BC-100k checkpoint (learned.json
+// lists its files), which the engine verifies and loads. gpt2 replays recorded LARQL runs of
+// GPT-2 small (gpt2-recorded.json): nothing here runs GPT-2, and it shows nothing for an arm that
+// was never run.
 
 let worker = null;
 let nextId = 0;
 const pending = new Map();
 
-function call(request) {
+function call(request, { checkpoint, onprogress } = {}) {
   if (!worker) {
     worker = new Worker(new URL("worker.js", import.meta.url), { type: "module" });
     worker.onmessage = (e) => {
-      const { id, answer, error } = e.data;
+      const { id, answer, error, progress } = e.data;
       const p = pending.get(id);
+      if (progress) { p?.onprogress?.(progress); return; }
       pending.delete(id);
       if (!p) return;
       if (error) p.reject(new Error(error));
@@ -25,8 +28,8 @@ function call(request) {
   }
   const id = ++nextId;
   return new Promise((resolve, reject) => {
-    pending.set(id, { resolve, reject });
-    worker.postMessage({ id, wasmUrl: new URL("findread.wasm", import.meta.url).href, request });
+    pending.set(id, { resolve, reject, onprogress });
+    worker.postMessage({ id, wasmUrl: new URL("findread.wasm", import.meta.url).href, request, checkpoint });
   });
 }
 
@@ -85,12 +88,40 @@ const FACTS = [["animal", "dog"], ["name", "Lily"], ["colour", "brown"]];
 const WORDS = ["dog", "Lily", "brown", "Max"];
 const onehot = (i, n, s = 1) => Array.from({ length: n }, (_, j) => (j === i ? s : 0));
 
+// One colour per fact, on its card and on its share of what is read.
+const FACT_COLOURS = ["var(--fr-c1)", "var(--fr-c2)", "var(--fr-c3)"];
+const pct1 = (x) => `${(100 * x).toFixed(1)}%`;
+
 function toyPanel() {
-  const state = { query: "name", key3name: false, max: false };
-  const cards = el("div", { class: "fr-cards" });
-  const read = el("div", { class: "fr-read", role: "status", "aria-live": "polite" });
-  const sums = el("div", { class: "fr-sums" });
+  const START = { query: "name", key3name: false, max: false };
+  const state = { ...START };
   const ask = latest(call);
+  const sums = el("div", { class: "fr-sums" });
+  const headline = el("strong", {});
+  const reset = el("button", { type: "button", class: "fr-reset", onclick: () => { Object.assign(state, START); drawQuery(); update(); } }, "Reset");
+  // The value of the second fact and the key of the third are buttons: click one to change it.
+  const swap = (kind, flip) => el("button", { type: "button", class: `fr-edit fr-edit-${kind}`, onclick: () => { flip(); update(); } },
+    el("span", { class: "fr-edit-text" }), el("span", { class: "fr-swap", "aria-hidden": "true" }, "⇄"));
+  const plain = () => el("span", { class: "fr-fixed" }, el("span", { class: "fr-edit-text" }));
+  const cards = FACTS.map((_, i) => {
+    const key = i === 2 ? swap("key", () => { state.key3name = !state.key3name; }) : plain();
+    const value = i === 1 ? swap("value", () => { state.max = !state.max; }) : plain();
+    const bar = el("span");
+    const num = el("div", { class: "fr-pct" });
+    const was = el("div", { class: "fr-was" });
+    const card = el("div", { class: "fr-card", style: `--c:${FACT_COLOURS[i]};--w:0` },
+      el("div", { class: "fr-key" }, el("small", {}, "KEY"), key),
+      el("div", { class: "fr-value" }, el("small", {}, "VALUE"), value),
+      el("div", { class: "fr-bar" }, bar), num, was);
+    return { card, key, value, bar, num, was };
+  });
+  const segments = FACTS.map((_, i) => el("span", { style: `--c:${FACT_COLOURS[i]};flex:0` }));
+  let queryBar = el("div");
+  function drawQuery() {
+    const next = choice([["animal", "animal"], ["name", "name"], ["colour", "colour"]], state.query, (v) => { state.query = v; update(); });
+    queryBar.replaceWith(next);
+    queryBar = next;
+  }
   async function update() {
     const labels = FACTS.map(([k]) => k);
     if (state.key3name) labels[2] = "name";
@@ -99,30 +130,47 @@ function toyPanel() {
     const keyVec = (label) => onehot(["animal", "name", "colour"].indexOf(label), 3, 2);
     let a;
     try { a = await ask({ cmd: "toy", q: keyVec(state.query), keys: labels.map(keyVec), values: contents.map((w) => onehot(WORDS.indexOf(w), 4)) }); } catch { return; }
-    cards.replaceChildren(...labels.map((label, i) => el("div", { class: "fr-card", style: `--w:${a.weights[i]}` },
-      el("div", { class: "fr-key" }, el("small", {}, "KEY"), label),
-      el("div", { class: "fr-value" }, el("small", {}, "VALUE"), contents[i]),
-      el("div", { class: "fr-bar" }, el("span", { style: `width:${100 * a.weights[i]}%` })),
-      el("div", { class: "fr-num" }, `score ${a.scores[i].toFixed(1)} · weight ${a.weights[i].toFixed(3)}`))));
-    const mix = WORDS.map((w, i) => [w, a.read[i]]).filter(([, x]) => x > 0.001);
+    cards.forEach((c, i) => {
+      c.card.style.setProperty("--w", a.weights[i]);
+      c.key.querySelector(".fr-edit-text").textContent = labels[i];
+      c.value.querySelector(".fr-edit-text").textContent = contents[i];
+      c.bar.style.width = `${100 * a.weights[i]}%`;
+      c.num.textContent = pct1(a.weights[i]);
+    });
+    const [third, second] = [cards[2], cards[1]];
+    third.key.classList.toggle("changed", state.key3name);
+    third.key.setAttribute("aria-pressed", String(state.key3name));
+    third.key.setAttribute("aria-label", `Key: ${labels[2]}. Click to change it to ${state.key3name ? "colour" : "name"}.`);
+    second.value.classList.toggle("changed", state.max);
+    second.value.setAttribute("aria-pressed", String(state.max));
+    second.value.setAttribute("aria-label", `Value: ${contents[1]}. Click to change it to ${state.max ? "Lily" : "Max"}.`);
+    third.was.textContent = state.key3name ? "key changed (was colour)" : "";
+    second.was.textContent = state.max ? "value changed (was Lily)" : "";
+    // What is read, from the engine's blend: each fact's share is the share of the word it holds.
+    const share = contents.map((w) => a.read[WORDS.indexOf(w)]);
+    segments.forEach((s, i) => {
+      s.style.flex = String(share[i]);
+      s.title = `${contents[i]} ${pct1(share[i])}`;
+      s.textContent = share[i] > 0.12 ? `${contents[i]} ${pct1(share[i])}` : "";
+    });
     // The headline names the blend when no single value dominates it.
-    const big = mix.filter(([, x]) => x > 0.25).sort((p, q) => q[1] - p[1]).map(([w]) => w);
-    read.replaceChildren(el("small", {}, "READ"), el("strong", {}, big.length > 1 ? `a blend of ${big.join(" and ")}` : WORDS[a.read_index]),
-      el("div", { class: "fr-mix" }, mix.map(([w, x]) => el("span", { style: `flex:${x}`, title: `${w} ${x.toFixed(3)}` }, x > 0.12 ? `${w} ${pct(x)}` : ""))));
+    const big = contents.map((w, i) => [w, share[i]]).filter(([, x]) => x > 0.25).sort((p, q) => q[1] - p[1]).map(([w]) => w);
+    headline.textContent = big.length > 1 ? `a blend of ${big.join(" and ")}` : WORDS[a.read_index];
     sums.textContent = `scores = keys · query = [${a.scores.map((x) => x.toFixed(1)).join(", ")}]   weights = softmax(scores) = [${a.weights.map((x) => x.toFixed(3)).join(", ")}]`;
+    reset.disabled = state.query === START.query && !state.key3name && !state.max;
   }
   const panel = el("section", { class: "fr-panel", "data-panel": "toy" },
     el("p", { class: "fr-label" }, "01 / FIND, THEN READ"),
-    el("p", { class: "fr-lede" }, "Three facts. Each has a key, what it is about, and a value, what it holds. Ask a question, the query. Every key is scored against it, the scores become weights, and you read a blend of the values."),
-    el("div", { class: "fr-row" },
-      el("span", { class: "fr-hint" }, "Query"),
-      choice([["animal", "animal"], ["name", "name"], ["colour", "colour"]], state.query, (v) => { state.query = v; update(); })),
-    el("div", { class: "fr-row" },
-      el("label", {}, el("input", { type: "checkbox", onchange: (e) => { state.key3name = e.target.checked; update(); } }), " change a key: the third fact's key also says ", el("code", {}, "name")),
-      el("label", {}, el("input", { type: "checkbox", onchange: (e) => { state.max = e.target.checked; update(); } }), " change a value: the second fact holds ", el("code", {}, "Max"))),
-    cards, read, el("pre", { class: "fr-sums-pre" }, sums),
-    el("p", { class: "fr-label" }, "THE CODE RUNNING THIS PANEL: RUST, COMPILED TO WEBASSEMBLY"),
-    code("attention", "softmax"));
+    el("p", { class: "fr-lede" }, "Three pieces of information. Each has a key, how it is found, and a value, what you get back. The query is what you are looking for."),
+    el("div", { class: "fr-row" }, el("span", { class: "fr-hint" }, "What are you looking for?"), queryBar, reset),
+    el("div", { class: "fr-cards" }, cards.map((c) => c.card)),
+    el("div", { class: "fr-read", role: "status", "aria-live": "polite" }, el("small", {}, "WHAT YOU READ BACK"), headline, el("div", { class: "fr-mix" }, segments)),
+    el("p", { class: "fr-try" }, "Click ", el("b", {}, "Lily"), " or the third card's key to change them. Notice which change moves the weights."),
+    el("details", { class: "fr-impl" }, el("summary", {}, "View implementation"),
+      el("pre", { class: "fr-sums-pre" }, sums),
+      el("p", { class: "fr-label" }, "THE CODE RUNNING THIS PANEL: RUST, COMPILED TO WEBASSEMBLY"),
+      code("attention", "softmax")));
+  drawQuery();
   update();
   return panel;
 }
@@ -186,7 +234,7 @@ function qlmPanel() {
       last ? el("div", {}, el("small", {}, "PREDICTS THE NEXT WORD"), answer.identity.top.slice(0, 3).map((t) => el("span", { class: "fr-pill predict" }, `${t.token} ${pct(t.p)}`))) : null);
   }
   const panel = el("section", { class: "fr-panel", "data-panel": "qlm" },
-    el("p", { class: "fr-label" }, "03 / Q-LM: A GRAPH, NO NEURAL NETWORK"),
+    el("p", { class: "fr-label" }, "03 / Q-LM: A GRAPH, AND A LIFT TABLE LEARNED BY COUNTING"),
     el("p", { class: "fr-lede" }, "Q-LM reads a story into a graph, one node per word. One learned operation looks back from the current word using a table of counted lifts: how much likelier the word that followed an earlier node is to come next. Then it reads either that node's word, or the word that came after it."),
     el("div", { class: "fr-row" }, input, choice([["w", "read the word"], ["succ", "read what came after"]], value, (v) => { value = v; run(); }),
       el("button", { type: "button", class: "fr-go", onclick: run }, "Run")),
@@ -195,7 +243,7 @@ function qlmPanel() {
     graph, detail, problem,
     el("p", { class: "fr-label" }, "THE ENGINE'S OWN CODE: HOW IT FINDS, AND WHAT IT READS"),
     code("qlm_score", "qlm_strength", "qlm_read"),
-    el("p", { class: "fr-note" }, "Line widths are each match's score relative to the best match, not probabilities. Runs Q-LM's working graph (qlm-graph at release trace-golden-v1, compiled to WebAssembly) with WG-001's lift table: 40,182 pairs counted from 300 TinyStories stories. Lower-case words from its vocabulary only; a full stop ends a sentence."));
+    el("p", { class: "fr-note" }, "Line widths are each match's score relative to the best match, not probabilities. Runs Q-LM's working graph (qlm-graph at release trace-golden-v1, compiled to WebAssembly) with WG-001's lift table: 40,182 pairs counted from 300 TinyStories stories, learned by counting alone, with no gradients. Lower-case words from its vocabulary only; a full stop ends a sentence."));
   run();
   return panel;
 }
@@ -236,6 +284,167 @@ function gpt2Panel() {
   return panel;
 }
 
+// ---------- 05 / Q-LM's learned attention, the whole prediction ----------
+// Numbers as the qlm command prints them: Rust's {:.N} is the exact decimal value rounded half to
+// even, and keeps the sign of a negative zero; toFixed rounds an exact tie up. The tests check that
+// every number this panel shows equals the command's printout.
+export function fixed(x, d) {
+  const neg = x < 0 || Object.is(x, -0);
+  const a = Math.abs(x);
+  let s = a.toFixed(d);
+  const exact = a.toFixed(Math.min(100, d + 40));
+  if (/^50*$/.test(exact.slice(exact.length - 40))) { // an exact tie: round half to even
+    const digits = BigInt(exact.slice(0, exact.length - 40).replace(".", "") || "0");
+    const n = digits % 2n === 0n ? digits : digits + 1n;
+    const t = n.toString().padStart(d + 1, "0");
+    s = d ? `${t.slice(0, t.length - d)}.${t.slice(t.length - d)}` : t;
+  }
+  return (neg ? "-" : "") + s;
+}
+export const signed = (x, d) => (x < 0 || Object.is(x, -0) ? "" : "+") + fixed(x, d);
+export const percent = (p, d) => `${fixed(100 * p, d)}%`;
+
+function learnedPanel({ autoload = false } = {}) {
+  let info = null, loaded = false, explained = null;
+  const status = el("p", { class: "fr-hint", role: "status", "aria-live": "polite" });
+  const prompt = el("input", { class: "fr-text", value: "once upon a time", spellcheck: "false", "aria-label": "Prompt" });
+  const seed = el("input", { class: "fr-num-in", type: "number", min: "0", step: "1", value: "1", "aria-label": "Seed" });
+  const samples = el("input", { class: "fr-num-in", type: "number", min: "1", max: "10", step: "1", value: "3", "aria-label": "Samples" });
+  const lines = el("ol", { class: "fr-gen" });
+  const genCmd = el("code", { class: "fr-cmd" });
+  const genProblem = el("p", { class: "fr-problem" });
+  const prefix = el("input", { class: "fr-text", value: "the dog wanted to play with the cat , so the dog ran to the", spellcheck: "false", "aria-label": "Prefix" });
+  const row = el("div", { class: "fr-sentence" });
+  const stages = el("div", { class: "fr-stages" });
+  const expCmd = el("code", { class: "fr-cmd" });
+  const expProblem = el("p", { class: "fr-problem" });
+  const askGen = latest(call), askExp = latest(call);
+  onResize(row, () => explained && drawArcs());
+  const mb = (n) => `${(n / 1e6).toFixed(1)} MB`;
+  const options = () => ({ checkpoint: { url: new URL(info.checkpoint, import.meta.url).href, files: info.files },
+    onprogress: ({ loaded: n, total }) => { if (!loaded) status.textContent = `Downloading the checkpoint: ${mb(n)} of ${mb(total)}…`; } });
+  const quote = (t) => `"${t.replace(/["\\$`]/g, "\\$&")}"`;
+  const tokenLine = (ws) => ws.join(" ");
+
+  async function generate() {
+    genProblem.textContent = "";
+    const s = Number(seed.value), n = Number(samples.value);
+    if (!Number.isSafeInteger(s) || s < 0) { genProblem.textContent = "the seed is a whole number from 0"; return; }
+    if (!Number.isInteger(n) || n < 1 || n > 10) { genProblem.textContent = "between 1 and 10 samples"; return; }
+    genCmd.textContent = `qlm block generate CKPT --prompt ${quote(prompt.value)} --seed ${s} --samples ${n}`;
+    let a;
+    try { a = await askGen({ cmd: "generate", prompt: prompt.value, seed: s, samples: n }, options()); } catch (e) { if (e.message !== "superseded") genProblem.textContent = e.message; return; }
+    ready();
+    lines.replaceChildren(...a.lines.map((ws) => el("li", {}, ws.map((w, i) => el("button", { type: "button", class: "fr-wordbtn" + (i < a.prompt.length ? " given" : ""),
+      title: `inspect the word after “${tokenLine(ws.slice(0, i + 1))}”`, onclick: () => { prefix.value = tokenLine(ws.slice(0, i + 1)); explain(); prefix.scrollIntoView({ block: "nearest", behavior: "smooth" }); } }, w)))));
+  }
+
+  function stage(letter, title, sub, ...body) {
+    return el("section", { class: "fr-stage" }, el("p", { class: "fr-stage-head" }, el("span", { class: "fr-stage-letter" }, letter), el("strong", {}, title), el("span", { class: "fr-hint" }, sub)), ...body);
+  }
+  const table = (head, rows, cls = "") => el("div", { class: "fr-table-wrap" }, el("table", { class: "fr-table " + cls },
+    el("thead", {}, el("tr", {}, head.map((h) => el("th", {}, h)))), el("tbody", {}, rows)));
+
+  function drawArcs() {
+    const a = explained;
+    const weights = a.prefix.map((_, i) => a.candidates.find((c) => c.pos === i + 1)?.weight ?? 0);
+    arcs(row, a.prefix.length - 1, weights, { min: 0.005 });
+  }
+
+  async function explain() {
+    expProblem.textContent = "";
+    expCmd.textContent = `qlm block explain CKPT ${quote(prefix.value)} --top 5`;
+    let a;
+    try { a = await askExp({ cmd: "explain", text: prefix.value, top: 5 }, options()); } catch (e) { if (e.message !== "superseded") expProblem.textContent = e.message; return; }
+    ready();
+    explained = a;
+    const last = a.prefix.length - 1;
+    const w = (c) => a.candidates.find((x) => x.pos === c + 1);
+    row.replaceChildren(...a.prefix.map((t, i) => el("div", { class: "fr-chip" + (i === last ? " query" : "") + (w(i) && w(i).weight >= 0.1 ? " found" : "") },
+      el("span", { class: "fr-word" }, t), el("small", {}, i === last ? "query" : w(i) ? percent(w(i).weight, 1) : "·"))),
+      el("div", { class: "fr-chip next" }, el("span", { class: "fr-word" }, "?"), el("small", {}, `word ${a.t + 1}`)));
+    requestAnimationFrame(drawArcs);
+    const maxW = Math.max(...a.candidates.map((c) => c.weight), 1e-9);
+    const top = a.top[0];
+    stages.replaceChildren(
+      stage("a", "Where to look", "each earlier word's score = content + distance + by-query",
+        a.candidates.length ? table(["pos", "word", "dist", "band", "content", "distance", "by-query", "score"], a.candidates.map((c) =>
+          el("tr", {}, el("td", {}, c.pos), el("td", { class: "w" }, c.word), el("td", {}, c.dist), el("td", {}, c.band),
+            ...[c.content, c.distance, c.by_query].map((x) => el("td", { class: x < 0 ? "neg" : "pos" }, signed(x, 3))), el("td", { class: "sum" }, signed(c.score, 3)))))
+          : el("p", { class: "fr-mute" }, "no earlier word to look at yet"),
+        el("p", { class: "fr-note" }, "content: how this query word relates to that word (q M k). distance: the learned preference for the distance band, the same for every query. by-query: how this query word shifts that band's preference.")),
+      stage("b", "How much of each", `the engine's ${a.weighting} over the scores`,
+        a.candidates.length ? el("div", { class: "fr-weights" }, a.candidates.map((c) => el("div", { class: "fr-wrow" },
+          el("span", { class: "w" }, c.word), el("span", { class: "fr-bar" }, el("span", { style: `width:${(100 * c.weight / maxW).toFixed(2)}%` })), el("code", {}, percent(c.weight, 1)))))
+          : el("p", { class: "fr-mute" }, "—"),
+        a.candidates.length ? el("p", { class: "fr-note" }, `${a.candidates.length} candidates; effective reads ${fixed(a.effective_reads, 2)} (entropy ${fixed(a.entropy_bits, 2)} bits). Bars are relative to the largest weight.`) : null),
+      stage("c", "What it reads", "the weighted blend of those words' vectors",
+        a.nearest.length ? el("div", { class: "fr-detail" },
+          el("div", {}, el("small", {}, "LENGTH OF THE READ"), el("code", {}, fixed(a.read_length, 3))),
+          el("div", {}, el("small", {}, "NEAREST WORDS (COSINE)"), a.nearest.map((n) => el("span", { class: "fr-pill read" }, `${n.word} ${fixed(n.cos, 2)}`))))
+          : el("p", { class: "fr-mute" }, "nothing: there is no earlier word to read")),
+      stage("d", "How it is used", "each word's logit = current word + read + bias; p is the softmax over all words",
+        table(["word", "p", "current", "read", "bias"], a.top.map((r) => el("tr", {}, el("td", { class: "w" }, r.word), el("td", { class: "sum" }, percent(r.p, 2)),
+          ...[r.current, r.read, r.bias].map((x, k) => el("td", { class: (k === 1 ? "rd " : "") + (x < 0 ? "neg" : "pos") }, signed(x, 3))))))),
+      stage("e", "Without the read", "recomputed by the engine: the state rebuilt with the read set to zero, then decoded again",
+        el("div", { class: "fr-compare" },
+          el("p", {}, el("strong", {}, top.word), ` ${percent(top.p, 2)} with the read → `, el("strong", {}, percent(top.p_without_read, 2)), " without it"),
+          table(["word", "with the read", "without"], a.top.map((r) => el("tr", {}, el("td", { class: "w" }, r.word), el("td", {}, percent(r.p, 2)), el("td", {}, percent(r.p_without_read, 2))))),
+          el("div", { class: "fr-detail" }, el("div", {}, el("small", {}, "ITS OWN TOP WORDS"), a.without_read.map((r) => el("span", { class: "fr-pill" }, `${r.word} ${percent(r.p, 2)}`)))))));
+  }
+
+  function ready() {
+    if (loaded) return;
+    loaded = true;
+    status.textContent = `Checkpoint ${info.id.slice(0, 8)}… verified and loaded (${mb(info.bytes)}, f64, unchanged).`;
+  }
+  function start() {
+    load.remove();
+    status.textContent = `Downloading the checkpoint (${mb(info.bytes)})…`;
+    generate();
+    explain();
+  }
+  const load = el("button", { type: "button", class: "fr-go", onclick: start }, "Load the model");
+  const panel = el("section", { class: "fr-panel", "data-panel": "learned" },
+    el("p", { class: "fr-label" }, "05 / Q-LM'S LEARNED ATTENTION: ONE PREDICTION, STAGE BY STAGE"),
+    el("p", { class: "fr-badge" }, "Sentence-level model: it reads one sentence at a time, from its start."),
+    el("p", { class: "fr-lede" }, "The first version of Q-LM's block model (BC-100k): its word vectors are built from 100,000 TinyStories sentences, and its attention and prediction table are fitted on 15,000 of them. It is built from explicit operations, each learned on its own; where to look is a learned relevance, fitted with local gradients rather than end-to-end backpropagation. Generate a sentence, then inspect how it predicts the word after any prefix: where it looks, how much of each word it takes, what that reads, and how the read changes the prediction."),
+    el("div", { class: "fr-row" }, load, status),
+    el("p", { class: "fr-label" }, "GENERATE"),
+    el("div", { class: "fr-row" }, prompt,
+      el("label", { class: "fr-hint" }, "seed ", seed), el("label", { class: "fr-hint" }, "samples ", samples),
+      el("button", { type: "button", class: "fr-go", onclick: () => { load.isConnected ? start() : generate(); } }, "Generate")),
+    lines, genProblem, el("p", { class: "fr-note" }, "The same as ", genCmd, ": the command's splitmix64 generator, one draw per word. Click a word to inspect the prediction after it."),
+    el("p", { class: "fr-label" }, "INSPECT THE NEXT WORD"),
+    el("div", { class: "fr-row" }, prefix, el("button", { type: "button", class: "fr-go", onclick: () => { load.isConnected ? start() : explain(); } }, "Explain")),
+    row, stages, expProblem, el("p", { class: "fr-note" }, "The same as ", expCmd, "."),
+    el("p", { class: "fr-label" }, "THE ENGINE'S OWN CODE: THE READ, AND THE PREDICTION WITHOUT IT"),
+    code("block_read"),
+    el("p", { class: "fr-note" }, "Runs Q-LM's block engine (qlm-block, compiled to WebAssembly) on checkpoint ATTENTION-SCALE-001 BC-100k, fetched unchanged (f64) and verified by its sha256 hashes before use. Text is lower-cased and split as the training data was; words outside its 8,525-word vocabulary become <unk>. Trained on TinyStories (Eldan & Li, 2023; CDLA-Sharing-1.0)."));
+  // The checkpoint is not published yet: it is served only where a developer has put a copy.
+  genCmd.textContent = `qlm block generate CKPT --prompt ${quote(prompt.value)} --seed ${seed.value} --samples ${samples.value}`;
+  expCmd.textContent = `qlm block explain CKPT ${quote(prefix.value)} --top 5`;
+  const unpublished = (why) => {
+    load.remove();
+    row.hidden = true;
+    for (const c of panel.querySelectorAll("input, button")) c.disabled = true;
+    status.replaceChildren(el("span", { class: "fr-unpublished" }, el("strong", {}, "This model is not published yet. "), why,
+      " A developer with the checkpoint enables this panel with ", el("code", {}, "QLM_BC_CKPT=/path/to/fblock-F1-100k-att-learnBC node web/build.mjs"),
+      ", which checks every file against learned.json and copies it to web/ckpt/ (kept out of git)."));
+  };
+  fetch(new URL("learned.json", import.meta.url)).then((r) => r.json()).then(async (d) => {
+    info = d;
+    load.textContent = `Load the model (${mb(d.bytes)})`;
+    panel.querySelector(".fr-note:last-of-type").append(` Checkpoint ${d.id}.`);
+    let manifest = null;
+    try { const r = await fetch(new URL(`${d.checkpoint}manifest.json`, import.meta.url)); if (r.ok) manifest = await r.json(); } catch { /* not served here */ }
+    if (!manifest) return unpublished(`Its checkpoint (${d.id.slice(0, 8)}…) is not on this server.`);
+    if (manifest.checkpoint_id !== d.id) return unpublished(`The checkpoint on this server is ${String(manifest.checkpoint_id).slice(0, 8)}…, not ${d.id.slice(0, 8)}….`);
+    if (autoload) start();
+  });
+  return panel;
+}
+
 // The functions the page runs, cut from the compiled source at build time (source.json).
 let sourcePromise = null;
 const source = () => (sourcePromise ??= fetch(new URL("source.json", import.meta.url)).then((r) => r.json()));
@@ -258,10 +467,13 @@ function onResize(node, redraw) {
   new ResizeObserver((entries) => { const nw = entries[0].contentRect.width; if (Math.abs(nw - w) > 1) { w = nw; redraw(); } }).observe(node);
 }
 
-const PANELS = { toy: toyPanel, lily: lilyPanel, qlm: qlmPanel, gpt2: gpt2Panel };
+const PANELS = { toy: toyPanel, lily: lilyPanel, qlm: qlmPanel, gpt2: gpt2Panel, learned: learnedPanel };
 
-export function mountPlayground(host, { panels = Object.keys(PANELS), theme = "auto" } = {}) {
-  const root = el("div", { class: "fr" + (theme === "light" ? " fr-light" : "") }, panels.map((p) => PANELS[p]()));
+// learned downloads its checkpoint (about 14 MB) by itself only when it is asked for by name;
+// in the full page it waits for a click.
+export function mountPlayground(host, { panels, theme = "auto" } = {}) {
+  const chosen = panels ?? Object.keys(PANELS);
+  const root = el("div", { class: "fr" + (theme === "light" ? " fr-light" : "") }, chosen.map((p) => PANELS[p]({ autoload: panels != null })));
   host.replaceChildren(root);
   return { destroy: () => host.replaceChildren() };
 }
