@@ -23,7 +23,6 @@ export const attentionRecord: PublicationRecord = {
   version: "0.8",
   status: "OPEN",
   publication: "draft",
-  visibility: "unlisted",
   authors: ["Chris Hay"],
   lineage: "THREE FACTS BY HAND → ATTENTION THAT LEARNS → THE NAME IT DID NOT COPY → THE SAME CHANGES INSIDE GPT-2",
   concepts: ["attention", "language-models", "causal-intervention", "model-representation", "induction-heads", "activation-patching"],
