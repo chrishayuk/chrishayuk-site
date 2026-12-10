@@ -5,7 +5,7 @@ import { Acts } from "./Acts";
 import Link from "next/link";
 
 /** The representation note: word vectors from the company words keep, the same word in two jobs, and a name whose
- * identity is in its vector but not used. Every figure is from study 02's results documents. */
+ * name-specific information is in its vector and contributes, but is overwhelmed. Every figure is from study 02's results documents. */
 export function RepresentationNotebook({ record }: { record: PublicationRecord }) {
   const act = (index: number) => <Acts acts={[record.body[index]]} anchored offset={index} staticRefusals/>;
   return <NotebookEntry record={record} className="qsystems-notebook" chapters={[
@@ -50,18 +50,18 @@ export function RepresentationNotebook({ record }: { record: PublicationRecord }
       {act(5)}
       <StudyMeasures label="THE 54 NAME VECTORS" items={[
         { label: "COSINE TO THE AVERAGE NAME", value: "0.91", detail: "The median. Very similar." },
-        { label: "DEVIATION FROM THE AVERAGE NAME", value: "29–41%", detail: "Of each vector’s length, minimum to median." },
-        { label: "INDEPENDENT DIRECTIONS", value: "53 of 53", detail: "Every deviation can be told apart." },
+        { label: "DEVIATION’S LENGTH ÷ VECTOR’S LENGTH", value: "0.29 / 0.41 / 1.00", detail: "Minimum, median, maximum (teddy). A ratio of lengths, not of information." },
+        { label: "INDEPENDENT DIRECTIONS", value: "53", detail: "Spanned by the 54 centred vectors: the most possible, since they sum to zero." },
       ]} note="E6, its protocol frozen before the run."/>
     </> },
     { label: "Represented is not used", kind: "evidence", children: <>
       {act(6)}
-      <StudyMeasures label="READ BACK THROUGH THE MODEL’S PREDICTION TABLE" items={[
+      <StudyMeasures label="THE READ’S PUSH, RANKED AMONG THE 54 NAMES (NOT THE FULL PREDICTION)" items={[
         { label: "LILY’S DEVIATION ALONE", value: "lily 2nd", detail: "Of 54 names." },
-        { label: "LILY’S WHOLE VECTOR", value: "max", detail: "lily 26th of 54." },
+        { label: "LILY’S WHOLE VECTOR", value: "lily 26th", detail: "Of 54; the read favours max." },
         { label: "DEVIATION’S PUSH, ALL 54", value: "+0.49", detail: "[+0.33, +0.67] logits for the right name. First for 3 of 54." },
         { label: "THE SHARED PART’S SPREAD", value: "0.94", detail: "Logits, across names; max favoured most. First for 0 of 54." },
-      ]} note="E6. A contributing mechanism, not a full account of name recall."/>
+      ]} note="E6. The deviation contributes, and is overwhelmed. A contributing mechanism, not a full account of name recall."/>
       <p className="qsystems-play-link record-voice"><Link href="/demos/representation?panel=identity">OPEN THE PANEL ↗</Link><span>Pick any of the 54 names and read it back.</span></p>
     </> },
     { label: "What comes next", children: <>{act(7)}</> },
