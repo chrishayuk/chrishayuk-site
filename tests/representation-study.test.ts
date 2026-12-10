@@ -40,6 +40,6 @@ test("the hidden-word game is E7's registered draw 0, and its readout table is t
 test("the bat panel's data is the study's twelve sentences, and Python's answers are cave: bird, ball: stick", () => {
   const bat = JSON.parse(readFileSync(new URL("bat.json", dir), "utf8"));
   assert.equal(bat.corpus.length, 12);
-  assert.equal(bat.python["into the cave flew the bat"][0], "bird");
+  assert.equal(bat.python["the bird flew with the bat"][0], "bird");
   assert.equal(bat.python["lily hit the ball with the bat"][0], "stick");
 });
