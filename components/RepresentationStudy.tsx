@@ -9,18 +9,18 @@ import { useEffect, useRef } from "react";
  *
  * The study is public/demos/representation/study.js, copied from
  * chrishayuk/transformer-series, studies/02-representation/web/, with
- * compute.js, data.json and fr-embed.f32 beside it; its styles are
+ * compute.js, data.json, fr-embed.f32, game.json and fr-readout-word.f32 beside it; its styles are
  * app/representation-demo.css (study 02's additions) on top of
  * app/attention-demo.css. It has no framework; this component loads it and
  * gives it an element. Rebuild it there (python3 web/export.py,
- * sh tests/run.sh) and copy it across, rather than editing it here.
+ * python3 web/export_game.py, sh tests/run.sh) and copy it across, rather than editing it here.
  */
 
 type Mounted = { destroy: () => void };
 type Module = { mountStudy: (host: HTMLElement, options: object) => Mounted };
 
 const MODULE = "/demos/representation/study.js";
-const PANELS = ["company", "learned", "play", "identity"];
+const PANELS = ["company", "learned", "play", "identity", "game"];
 
 export function RepresentationStudy() {
   const host = useRef<HTMLDivElement | null>(null);
@@ -32,8 +32,10 @@ export function RepresentationStudy() {
     const address = new URL(MODULE, window.location.origin).href;
     import(/* webpackIgnore: true */ /* @vite-ignore */ address).then((module: Module) => {
       if (gone || !host.current) return;
-      const asked = new URLSearchParams(window.location.search).get("panel")?.split(",").filter(p => PANELS.includes(p));
-      mounted = module.mountStudy(host.current, { panels: asked?.length ? asked : PANELS, theme: "light" });
+      const query = new URLSearchParams(window.location.search);
+      const asked = query.get("panel")?.split(",").filter(p => PANELS.includes(p));
+      // ?cinema: panel 05 large, without its notes, for recording
+      mounted = module.mountStudy(host.current, { panels: asked?.length ? asked : PANELS, theme: "light", cinema: query.has("cinema") });
     }).catch(() => {
       if (host.current) host.current.textContent = "The study could not be loaded.";
     });
