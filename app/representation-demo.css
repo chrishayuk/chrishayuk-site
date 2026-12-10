@@ -1,0 +1,109 @@
+/* Copied from chrishayuk/transformer-series, studies/02-representation/web/study.css (its study-02 additions only: the shared .fr look is app/attention-demo.css). Rebuild it there and copy it across. */
+/* ---------- study 02 additions ---------- */
+.fr .fr-corpus { width: 100%; min-height: 14em; font: 13px/1.5 var(--fr-mono); background: var(--fr-card); color: var(--fr-ink); border: 1px solid var(--fr-rule); border-radius: 6px; padding: 8px 10px; resize: vertical; }
+.fr .fr-two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+@media (max-width: 760px) { .fr .fr-two { grid-template-columns: 1fr; } }
+.fr .fr-scatter { width: 100%; height: auto; background: var(--fr-card); border: 1px solid var(--fr-rule); border-radius: 8px; }
+.fr .fr-scatter text { font: 11px var(--fr-mono); fill: var(--fr-ink); }
+.fr .fr-scatter circle { fill: var(--fr-find); }
+.fr .fr-scatter .sel circle { fill: var(--fr-accent); }
+.fr .fr-scatter .near circle { fill: var(--fr-read); }
+.fr .fr-scatter .axis { stroke: var(--fr-rule); }
+.fr .fr-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.fr .fr-chips button.on { background: color-mix(in srgb, var(--fr-accent) 20%, var(--fr-card)); border-color: var(--fr-accent); font-weight: 600; }
+.fr .fr-strip { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); height: 18px; border-radius: 4px; overflow: hidden; border: 1px solid var(--fr-rule); }
+.fr .fr-strip > span { display: block; }
+.fr .fr-jobrow { display: grid; grid-template-columns: 9em minmax(0, 1fr); gap: 4px 12px; align-items: center; margin: 10px 0; }
+.fr .fr-jobrow .fr-sentence { padding-top: 0; margin: 0; }
+.fr .fr-jobrow .fr-next { grid-column: 2; font: 12px var(--fr-mono); color: var(--fr-mute); }
+.fr .fr-jobrow .fr-strip { grid-column: 2; }
+.fr .fr-tag { font: 11px var(--fr-mono); color: var(--fr-mute); letter-spacing: .06em; }
+.fr .fr-tag strong { display: block; font-size: 12px; color: var(--fr-ink); letter-spacing: 0; }
+.fr .fr-meters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 14px 0 4px; }
+@media (max-width: 760px) { .fr .fr-meters { grid-template-columns: 1fr; } .fr .fr-jobrow { grid-template-columns: 1fr; } .fr .fr-jobrow > * { grid-column: 1 !important; } }
+.fr .fr-meter { background: var(--fr-card); border: 1px solid var(--fr-rule); border-radius: 8px; padding: 10px 12px; }
+.fr .fr-meter .fr-pct { font-size: 22px; }
+.fr .fr-split { display: flex; height: 22px; border-radius: 5px; overflow: hidden; font: 11px/22px var(--fr-mono); color: #fff; margin: 6px 0; }
+.fr .fr-split > span { text-align: center; white-space: nowrap; overflow: hidden; }
+.fr .fr-split .shared { background: var(--fr-find); }
+.fr .fr-split .own { background: var(--fr-accent); }
+.fr select { font: 13px var(--fr-mono); background: var(--fr-card); color: var(--fr-ink); border: 1px solid var(--fr-rule); border-radius: 6px; padding: 5px 8px; }
+.fr .fr-big { font-size: 22px; margin: 6px 0 2px; }
+.fr .fr-big strong { color: var(--fr-red); }
+.fr .fr-big em { font-style: normal; color: var(--fr-accent); font-weight: 600; }
+.fr [data-panel="identity"] .fr-two .fr-label:not(:first-child) { margin-top: 16px; }
+
+/* The site's own: the space around the study. */
+.representation-study { margin: 24px var(--margin) 0; }
+
+/* Bar rows, from study 01's newer playground.css (the site's attention-demo.css predates them). */
+.fr .fr-weights { display: grid; gap: 3px; max-height: 26em; overflow-y: auto; }
+.fr .fr-wrow { display: grid; grid-template-columns: 7em minmax(0, 18em) 4.5em; align-items: center; gap: 8px; font: 12.5px var(--fr-mono); }
+.fr .fr-wrow .fr-bar { margin: 0; height: 10px; }
+.fr .fr-wrow code { text-align: right; }
+@media (max-width: 760px) { .fr .fr-wrow { grid-template-columns: 5.5em minmax(0, 1fr) 4em; } }
+
+/* The site's own: light by default, dark when the reader picks dark (the site's data-mode, never the OS setting). */
+:root[data-mode="dark"] .representation-study .fr.fr-light { --fr-paper: #14120f; --fr-ink: #eee6d6; --fr-mute: #9c917e; --fr-rule: #3a352c; --fr-card: #1d1a16;
+  --fr-find: #7fb4ea; --fr-read: #79c48a; --fr-red: #e0877b; --fr-accent: #d1a64a;
+  --fr-c1: #b99ae0; --fr-c2: #79c48a; --fr-c3: #e0a860; }
+.fr .fr-badge { display: inline-block; font: 12px var(--fr-mono); color: var(--fr-accent); border: 1px solid var(--fr-accent); border-radius: 6px; padding: 3px 9px; margin: 0 0 10px; }
+.fr .fr-badge-recorded { color: var(--fr-find); border-color: var(--fr-find); }
+/* panel 01: count → weight → squeeze */
+.fr .fr-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2em; margin: 1em 0; }
+.fr .fr-steps .fr-hint { display: block; margin: 0 0 .5em; }
+@media (max-width: 720px) { .fr .fr-steps { grid-template-columns: 1fr; } }
+
+/* panel 05: you vs my AI */
+.fr .fr-game-title { font: 600 1.5em/1.2 var(--fr-sans, inherit); margin: .6em 0; }
+.fr .fr-wug { color: var(--fr-accent); }
+.fr .fr-clues { margin: 0 0 1em 1.4em; padding: 0; list-style: decimal; }
+.fr .fr-clues li { display: list-item; }
+.fr .fr-clues li { margin: .3em 0; color: var(--fr-mute); }
+.fr .fr-clues li.new { color: var(--fr-ink); }
+.fr .fr-versus { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2em; margin: 1em 0; }
+.fr .fr-versus > div { border: 1px solid var(--fr-rule); border-radius: 8px; padding: .8em 1em; background: var(--fr-card); }
+.fr .fr-ai-word { font: 700 2.2em/1.1 var(--fr-mono); margin: .2em 0; }
+.fr .fr-ai.right { border-color: var(--fr-find); }
+.fr .fr-ai.right .fr-ai-word { color: var(--fr-find); }
+.fr .fr-your { width: 100%; font-size: 1.4em; }
+.fr .fr-button { font: 13px var(--fr-mono); padding: 6px 12px; border: 1px solid var(--fr-rule); border-radius: 6px; background: var(--fr-card); color: var(--fr-ink); cursor: pointer; margin-right: .5em; }
+.fr .fr-button[disabled] { opacity: .4; cursor: default; }
+.fr .fr-quiet { color: var(--fr-mute); }
+.fr .fr-answer { font-size: 1.2em; margin: .8em 0; }
+.fr .fr-uses { margin-top: 1em; }
+.fr .fr-three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1em; }
+.fr .fr-cinema { font-size: 1.35em; }
+.fr .fr-cinema .fr-clues li { font-size: 1.1em; }
+.fr .fr-cinema .fr-ai-word { font-size: 3em; }
+.fr .fr-cinema-strap { font: 600 13px var(--fr-mono); letter-spacing: .08em; color: var(--fr-accent); }
+@media (max-width: 720px) { .fr .fr-versus, .fr .fr-three { grid-template-columns: 1fr; } }
+
+.fr .fr-clue-now { min-height: 6.5em; margin: .5em 0 1em; }
+.fr .fr-clue-text { font-size: 1.25em; line-height: 1.45; margin: .2em 0; }
+.fr .fr-you.right, .fr .fr-ai.right { border-color: var(--fr-find); box-shadow: 0 0 0 2px color-mix(in srgb, var(--fr-find) 35%, transparent); }
+.fr .fr-ai.wrong .fr-ai-word { color: var(--fr-mute); }
+.fr .fr-answer { margin: 1em 0; padding: .8em 1em; border-radius: 8px; background: color-mix(in srgb, var(--fr-find) 12%, var(--fr-card)); }
+.fr .fr-answer-word { font: 800 2.6em/1 var(--fr-mono); color: var(--fr-find); margin: .1em 0 .3em; letter-spacing: .02em; }
+.fr .fr-primary { border-color: var(--fr-find); color: var(--fr-find); font-weight: 600; }
+.fr .fr-predict { margin: .8em 0; }
+.fr details.fr-note summary { cursor: pointer; }
+.fr .fr-cinema .fr-clue-text { font-size: 1.9em; }
+.fr .fr-cinema .fr-answer-word { font-size: 3.6em; }
+.fr .fr-cinema .fr-game-title { font-size: 1.3em; color: var(--fr-mute); }
+.fr .fr-answer-word, .fr .fr-ai-word { overflow-wrap: normal; word-break: keep-all; }
+.fr .fr-answer-word { font-size: clamp(1.6em, 9vw, 2.6em); }
+.fr .fr-cinema .fr-answer-word { font-size: clamp(2em, 9vw, 4.5em); }
+.fr .fr-cinema .fr-answer { padding: 1.4em 1.6em; }
+.fr .fr-match { color: var(--fr-find); }
+.fr .fr-cinema .fr-uses .fr-ai-word { font-size: 4em; }
+/* panel 00 and 06 */
+.fr .fr-short { width: 8em; margin-right: .5em; }
+.fr .fr-wide { width: 100%; max-width: 32em; }
+.fr .fr-ids { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1em; margin: .8em 0; }
+.fr .fr-grid { border-collapse: collapse; margin: .4em 0 .6em; font: 13px var(--fr-mono); }
+.fr .fr-grid th, .fr .fr-grid td { padding: .45em .8em; text-align: center; border: 1px solid var(--fr-rule); }
+.fr .fr-grid td.same { color: var(--fr-mute); }
+.fr .fr-mute { color: var(--fr-mute); }
+@media (max-width: 720px) { .fr .fr-ids { grid-template-columns: 1fr; } }
+.fr [data-panel="bat"] .fr-three { margin-top: 1.2em; }
