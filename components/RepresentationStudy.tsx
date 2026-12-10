@@ -9,7 +9,7 @@ import { useEffect, useRef } from "react";
  *
  * The study is public/demos/representation/study.js, copied from
  * chrishayuk/transformer-series, studies/02-representation/web/, with
- * compute.js, data.json, fr-embed.f32, game.json and fr-readout-word.f32 beside it; its styles are
+ * compute.js, data.json, fr-embed.f32, game.json, fr-readout-word.f32 and bat.json beside it; its styles are
  * app/representation-demo.css (study 02's additions) on top of
  * app/attention-demo.css. It has no framework; this component loads it and
  * gives it an element. Rebuild it there (python3 web/export.py,
@@ -20,7 +20,7 @@ type Mounted = { destroy: () => void };
 type Module = { mountStudy: (host: HTMLElement, options: object) => Mounted };
 
 const MODULE = "/demos/representation/study.js";
-const PANELS = ["company", "learned", "play", "identity", "game"];
+const PANELS = ["numbers", "company", "learned", "play", "identity", "bat", "game"];
 
 export function RepresentationStudy() {
   const host = useRef<HTMLDivElement | null>(null);

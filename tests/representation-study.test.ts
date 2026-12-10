@@ -7,7 +7,7 @@ const dir = new URL("../public/demos/representation/", import.meta.url);
 const data = JSON.parse(readFileSync(new URL("data.json", dir), "utf8"));
 
 test("every file the representation study loads is present", () => {
-  for (const f of ["study.js", "compute.js", "data.json", "fr-embed.f32", "game.json", "fr-readout-word.f32"]) assert.ok(existsSync(new URL(f, dir)), f);
+  for (const f of ["study.js", "compute.js", "data.json", "fr-embed.f32", "game.json", "fr-readout-word.f32", "bat.json"]) assert.ok(existsSync(new URL(f, dir)), f);
 });
 
 test("the word vectors file is the size data.json says", () => {
@@ -35,4 +35,11 @@ test("the hidden-word game is E7's registered draw 0, and its readout table is t
   assert.equal(first("important"), 3);
   assert.equal(game.uses.taught[0][0], "to");
   assert.equal(readFileSync(new URL(game.uses.file, dir)).length, game.uses.rows * game.uses.unk.length * 4);
+});
+
+test("the bat panel's data is the study's twelve sentences, and Python's answers are cave: bird, ball: stick", () => {
+  const bat = JSON.parse(readFileSync(new URL("bat.json", dir), "utf8"));
+  assert.equal(bat.corpus.length, 12);
+  assert.equal(bat.python["into the cave flew the bat"][0], "bird");
+  assert.equal(bat.python["lily hit the ball with the bat"][0], "stick");
 });
