@@ -41,6 +41,7 @@ import "./babbage-mill-visual.css";
 import "./absys-demo.css";
 import "./q-systems-demo.css";
 import "./attention-demo.css";
+import "./representation-demo.css";
 import "./nine-chapters-demo.css";
 import "./iplv-demo.css";
 import "./turing-ace-demo.css";
