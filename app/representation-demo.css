@@ -49,3 +49,7 @@
   --fr-c1: #b99ae0; --fr-c2: #79c48a; --fr-c3: #e0a860; }
 .fr .fr-badge { display: inline-block; font: 12px var(--fr-mono); color: var(--fr-accent); border: 1px solid var(--fr-accent); border-radius: 6px; padding: 3px 9px; margin: 0 0 10px; }
 .fr .fr-badge-recorded { color: var(--fr-find); border-color: var(--fr-find); }
+/* panel 01: count → weight → squeeze */
+.fr .fr-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2em; margin: 1em 0; }
+.fr .fr-steps .fr-hint { display: block; margin: 0 0 .5em; }
+@media (max-width: 720px) { .fr .fr-steps { grid-template-columns: 1fr; } }
